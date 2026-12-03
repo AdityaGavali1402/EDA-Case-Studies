@@ -51,7 +51,7 @@ Every case study folder contains the same four files: a notebook, a dataset, a P
 
 ---
 
-## What You Will Learn
+## What i Learned
 
 Every notebook follows the same workflow:
 
@@ -140,12 +140,6 @@ Every notebook follows the same workflow:
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
-
----
-
-## Note
-
-All datasets are **synthetic** and created for learning purposes only. They do not represent real people, companies or transactions.
 
 ---
 
