@@ -1,0 +1,196 @@
+student_id,gender,age,parental_education,attendance_pct,study_hours_per_week,math_score,result
+S178,Male,15,Graduate,75.0,22.8,88.0,Pass
+S113,Male,15,Graduate,95.0,12.3,54.0,Pass
+S183,Male,15,Graduate,98.0,13.0,53.0,Pass
+S149,Female,16,High School,73.0,20.4,67.0,Pass
+S184,Male,17,High School,100.0,24.8,75.0,Pass
+S172,Female,15,Graduate,77.0,9.5,34.0,Fail
+S136,Female,15,High School,65.0,14.2,64.0,Pass
+S090,Male,16,High School,83.0,16.9,62.0,Pass
+S038,Female,15,High School,81.0,20.7,71.0,Pass
+S035,Male,15,High School,66.0,16.4,54.0,Pass
+S148,Female,15,High School,84.0,19.8,91.0,Pass
+S066,Female,16,High School,62.0,14.1,84.0,Pass
+S079,Female,15,Graduate,71.0,12.5,70.0,Pass
+S155,Female,16,High School,89.0,5.0,42.0,Fail
+S143,Female,17,Graduate,66.0,10.4,56.0,Pass
+S067,Male,18,Graduate,100.0,10.3,34.0,Fail
+S086,Male,17,High School,87.0,15.0,64.0,Pass
+S176,Female,16,High School,85.0,17.6,59.0,Pass
+S032,Female,16,High School,63.0,16.2,72.0,Pass
+S092,Male,16,High School,86.0,9.0,56.0,Pass
+S043,Male,15,Post Graduate,78.0,14.9,65.0,Pass
+S042,Female,18,Graduate,60.0,11.5,49.0,Fail
+S156,Female,15,High School,81.0,15.9,72.0,Pass
+S055,Female,15,High School,88.0,13.9,50.0,Pass
+S170,Female,17,High School,67.0,8.7,44.0,Fail
+S049,Male,17,High School,81.0,19.2,78.0,Pass
+S051,Female,18,High School,92.0,16.2,55.0,Pass
+S161,Male,18,High School,87.0,13.1,52.0,Pass
+S164,Female,18,High School,73.0,21.2,79.0,Pass
+S160,Female,18,High School,79.0,12.2,46.0,Fail
+S026,Male,17,High School,61.0,20.0,70.0,Pass
+S056,Male,17,Graduate,95.0,15.3,64.0,Pass
+S003,Female,17,High School,74.0,18.9,67.0,Pass
+S013,Female,18,Graduate,99.0,10.9,48.0,Fail
+S140,Female,15,Graduate,90.0,16.7,54.0,Pass
+S150,Male,18,Post Graduate,88.0,20.4,67.0,Pass
+S023,Male,15,Post Graduate,75.0,17.7,59.0,Pass
+S134,Female,16,High School,73.0,10.8,60.0,Pass
+S040,Male,15,High School,90.0,8.3,70.0,Pass
+S033,Female,17,High School,67.0,8.0,41.0,Fail
+S146,Male,17,Graduate,92.0,16.7,66.0,Pass
+S075,Female,15,Graduate,75.0,6.3,57.0,Pass
+S197,Female,18,High School,91.0,8.9,47.0,Fail
+S120,Male,18,Graduate,97.0,14.2,71.0,Pass
+S017,Male,18,Post Graduate,70.0,16.3,74.0,Pass
+S151,Male,18,High School,72.0,23.8,79.0,Pass
+S199,Male,15,Post Graduate,89.0,18.5,79.0,Pass
+S097,Male,18,Graduate,72.0,18.0,81.0,Pass
+S019,Female,15,Post Graduate,81.0,9.7,50.0,Pass
+S062,Male,18,High School,64.0,20.2,65.0,Pass
+S175,Male,15,High School,62.0,13.4,71.0,Pass
+S005,Male,15,Post Graduate,66.0,18.9,79.0,Pass
+S016,Male,15,High School,68.0,19.7,76.0,Pass
+S002,Female,17,High School,81.0,13.6,52.0,Pass
+S044,Male,16,Graduate,69.0,17.9,67.0,Pass
+S187,Female,17,High School,67.0,9.1,46.0,Fail
+S180,Male,17,High School,69.0,11.4,46.0,Fail
+S010,Male,17,Post Graduate,93.0,16.5,68.0,Pass
+S162,Male,15,High School,98.0,18.2,69.0,Pass
+S037,Male,17,High School,94.0,15.3,62.0,Pass
+S091,Male,16,High School,96.0,10.8,59.0,Pass
+S034,Male,15,Post Graduate,95.0,15.0,59.0,Pass
+S046,Male,16,Graduate,81.0,16.4,53.0,Pass
+S191,Male,16,Graduate,65.0,8.3,53.0,Pass
+S054,Female,16,Graduate,70.0,12.8,66.0,Pass
+S094,Male,17,Graduate,99.0,15.8,50.0,Pass
+S101,Female,17,Graduate,65.0,11.4,50.0,Pass
+S130,Female,16,Graduate,99.0,9.3,61.0,Pass
+S124,Male,15,Graduate,73.0,15.4,42.0,Fail
+S110,Male,17,High School,100.0,16.1,64.0,Pass
+S065,Female,15,High School,84.0,14.9,66.0,Pass
+S135,Female,15,Post Graduate,70.0,13.9,50.0,Pass
+S025,Male,16,Graduate,85.0,12.2,66.0,Pass
+S081,Male,15,Graduate,67.0,15.7,53.0,Pass
+S173,Male,18,Post Graduate,87.0,15.2,73.0,Pass
+S014,Female,16,High School,83.0,20.2,60.0,Pass
+S053,Male,18,High School,98.0,15.1,62.0,Pass
+S119,Male,17,Graduate,79.0,17.0,73.0,Pass
+S128,Male,16,Graduate,66.0,17.3,53.0,Pass
+S057,Male,16,Graduate,83.0,19.7,80.0,Pass
+S103,Male,15,High School,96.0,7.1,50.0,Pass
+S105,Female,17,High School,99.0,24.9,75.0,Pass
+S153,Male,18,Graduate,72.0,19.0,76.0,Pass
+S166,Female,15,Graduate,62.0,19.8,69.0,Pass
+S168,Male,18,Post Graduate,71.0,11.5,53.0,Pass
+S190,Male,15,Post Graduate,81.0,19.1,67.0,Pass
+S028,Male,17,High School,61.0,12.6,54.0,Pass
+S157,Female,17,Post Graduate,75.0,15.5,65.0,Pass
+S115,Female,18,High School,62.0,25.0,70.0,Pass
+S095,Male,18,High School,81.0,16.2,77.0,Pass
+S188,Female,18,High School,64.0,12.1,62.0,Pass
+S109,Male,16,Graduate,77.0,16.1,64.0,Pass
+S022,Female,18,Graduate,67.0,14.6,55.0,Pass
+S142,Male,17,Post Graduate,94.0,9.5,47.0,Fail
+S030,Female,16,Post Graduate,71.0,9.6,46.0,Fail
+S118,Female,16,Graduate,84.0,19.5,61.0,Pass
+S132,Female,18,High School,66.0,14.9,53.0,Pass
+S047,Male,18,High School,66.0,20.7,70.0,Pass
+S078,Female,16,Post Graduate,62.0,12.4,58.0,Pass
+S058,Female,15,High School,82.0,14.0,48.0,Fail
+S083,Male,15,High School,90.0,20.0,70.0,Pass
+S068,Female,16,High School,81.0,8.0,47.0,Fail
+S099,Male,18,Graduate,73.0,14.1,39.0,Fail
+S080,Male,17,Post Graduate,88.0,11.9,46.0,Fail
+S036,Male,17,Post Graduate,91.0,13.1,49.0,Fail
+S024,Female,16,High School,88.0,13.4,70.0,Pass
+S069,Male,17,Post Graduate,92.0,11.2,45.0,Fail
+S154,Female,15,Graduate,66.0,17.8,54.0,Pass
+S159,Male,15,Graduate,74.0,13.1,47.0,Fail
+S194,Male,17,High School,79.0,11.8,54.0,Pass
+S102,Female,18,High School,86.0,14.7,43.0,Fail
+S145,Female,16,Post Graduate,94.0,12.0,63.0,Pass
+S052,Female,16,High School,73.0,13.0,53.0,Pass
+S121,Male,15,High School,94.0,10.8,57.0,Pass
+S126,Male,15,High School,81.0,16.4,65.0,Pass
+S196,Male,18,Post Graduate,66.0,12.3,68.0,Pass
+S122,Female,18,Graduate,82.0,14.6,53.0,Pass
+S070,Male,15,High School,76.0,10.8,54.0,Pass
+S152,Female,16,Graduate,94.0,16.0,67.0,Pass
+S015,Male,15,High School,92.0,20.7,58.0,Pass
+S085,Male,15,High School,60.0,15.9,73.0,Pass
+S189,Female,16,High School,76.0,18.5,74.0,Pass
+S004,Male,18,Graduate,67.0,11.0,65.0,Pass
+S167,Female,16,High School,90.0,23.0,74.0,Pass
+S114,Female,16,High School,94.0,15.4,64.0,Pass
+S093,Male,16,Graduate,86.0,17.9,57.0,Pass
+S059,Male,18,High School,81.0,17.5,77.0,Pass
+S131,Male,17,Graduate,84.0,16.5,66.0,Pass
+S048,Male,17,Post Graduate,92.0,16.5,62.0,Pass
+S174,Male,15,High School,64.0,15.9,65.0,Pass
+S027,Female,16,Graduate,85.0,13.9,70.0,Pass
+S123,Male,17,Graduate,77.0,13.5,43.0,Fail
+S087,Female,17,Graduate,71.0,11.9,55.0,Pass
+S171,Male,15,Graduate,61.0,5.0,44.0,Fail
+S021,Female,15,Graduate,73.0,14.1,60.0,Pass
+S185,Female,18,Graduate,71.0,13.5,57.0,Pass
+S011,Male,18,Post Graduate,64.0,13.5,69.0,Pass
+S031,Female,17,High School,98.0,14.2,55.0,Pass
+S179,Male,18,Graduate,86.0,9.2,35.0,Fail
+S125,Male,16,Post Graduate,75.0,16.8,74.0,Pass
+S098,Male,15,High School,81.0,18.0,68.0,Pass
+S018,Female,16,Graduate,70.0,17.2,57.0,Pass
+S192,Male,17,Graduate,88.0,23.7,94.0,Pass
+S107,Male,18,Graduate,96.0,22.0,79.0,Pass
+S117,Female,16,Post Graduate,80.0,13.3,59.0,Pass
+S001,Male,18,Graduate,91.0,16.4,51.0,Pass
+S181,Male,16,High School,85.0,12.5,64.0,Pass
+S144,Female,18,Graduate,97.0,6.3,48.0,Fail
+S182,Female,16,High School,96.0,12.3,69.0,Pass
+S072,Male,18,High School,62.0,17.4,63.0,Pass
+S147,Male,15,Graduate,64.0,20.9,68.0,Pass
+S074,Female,18,High School,98.0,19.4,64.0,Pass
+S039,Male,17,Post Graduate,67.0,12.1,45.0,Fail
+S104,Female,18,High School,73.0,13.9,51.0,Pass
+S177,Male,16,Post Graduate,88.0,16.5,50.0,Pass
+S008,Female,15,High School,98.0,12.9,64.0,Pass
+S029,Female,15,Graduate,66.0,7.0,54.0,Pass
+S100,Female,18,High School,89.0,17.4,68.0,Pass
+S165,Female,17,High School,75.0,10.0,39.0,Fail
+S063,Female,18,High School,77.0,16.4,67.0,Pass
+S009,Female,17,High School,96.0,18.9,64.0,Pass
+S106,Male,15,High School,81.0,17.9,76.0,Pass
+S129,Female,17,Graduate,90.0,16.9,63.0,Pass
+S108,Female,15,Graduate,100.0,17.5,66.0,Pass
+S077,Male,16,High School,89.0,16.4,60.0,Pass
+S139,Female,16,Graduate,93.0,13.9,63.0,Pass
+S127,Male,15,High School,76.0,11.5,52.0,Pass
+S020,Male,15,High School,81.0,13.7,53.0,Pass
+S045,Male,18,Post Graduate,87.0,18.6,62.0,Pass
+S163,Female,16,Post Graduate,75.0,17.1,71.0,Pass
+S060,Female,16,Graduate,95.0,10.1,50.0,Pass
+S186,Male,16,Graduate,88.0,17.7,70.0,Pass
+S158,Male,16,High School,83.0,16.8,67.0,Pass
+S116,Male,15,High School,96.0,17.2,63.0,Pass
+S137,Male,16,Post Graduate,73.0,10.2,58.0,Pass
+S112,Female,18,Graduate,88.0,18.1,58.0,Pass
+S084,Male,18,High School,84.0,16.6,53.0,Pass
+S050,Female,16,Graduate,84.0,16.5,65.0,Pass
+S200,Female,16,Graduate,96.0,19.5,79.0,Pass
+S141,Male,15,High School,70.0,11.1,59.0,Pass
+S006,Female,16,High School,70.0,15.6,60.0,Pass
+S111,Male,15,Graduate,81.0,13.6,54.0,Pass
+S193,Female,15,Graduate,99.0,16.7,67.0,Pass
+S061,Male,18,High School,74.0,13.9,60.0,Pass
+S169,Female,18,High School,88.0,15.5,59.0,Pass
+S133,Male,15,Graduate,66.0,16.7,89.0,Pass
+S041,Female,16,Graduate,85.0,13.6,72.0,Pass
+S138,Male,16,Graduate,94.0,17.2,71.0,Pass
+S076,Female,18,Graduate,77.0,13.9,48.0,Fail
+S088,Male,16,High School,99.0,15.5,60.0,Pass
+S064,Female,17,High School,92.0,7.8,55.0,Pass
+S071,Female,17,High School,68.0,17.9,60.0,Pass
+S082,Male,16,Graduate,73.0,14.8,66.0,Pass
+S012,Female,16,Graduate,60.0,15.6,69.0,Pass
+S096,Female,18,High School,73.0,11.6,53.0,Pass
