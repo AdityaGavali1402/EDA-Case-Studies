@@ -103,7 +103,7 @@ EDA-CaseStudy/
 
 ## How to Run
 ```bash
-git clone https://github.com/YOUR-USERNAME/EDA-CaseStudy.git
+git clone https://github.com/AdityaGavali1405/EDA-CaseStudy.git
 cd EDA-CaseStudy
 pip install -r requirements.txt
 jupyter notebook
