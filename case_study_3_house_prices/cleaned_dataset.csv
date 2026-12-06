@@ -1,0 +1,846 @@
+house_id,city,locality_type,property_type,bedrooms,bathrooms,area_sqft,age_years,parking,furnishing,distance_to_city_km,price_lakhs,price_per_sqft
+H396,Pune,Suburban,Apartment,1,1.0,2847.0,9,No,Unfurnished,17.0,117.8,4137.688795223042
+H086,Mumbai,Urban,Row House,4,4.0,2272.0,17,Yes,Furnished,2.0,145.2,6390.845070422534
+H202,Nashik,Urban,Apartment,4,3.0,1491.0,28,No,Semi-Furnished,25.0,74.7,5010.060362173038
+H543,Pune,Rural,Villa,3,3.0,503.0,25,No,Semi-Furnished,16.0,66.2,13161.0337972167
+H702,Mumbai,Suburban,Row House,4,4.0,720.0,19,No,Furnished,9.0,85.8,11916.666666666666
+H052,Nashik,Suburban,Apartment,1,1.0,1520.0,19,Yes,Semi-Furnished,2.0,73.2,4815.789473684211
+H238,Nagpur,Urban,Apartment,3,3.0,1124.0,26,Yes,Furnished,1.0,70.2,6245.551601423487
+H549,Nagpur,Rural,Row House,2,2.0,2627.0,25,No,Furnished,14.0,114.0,4339.550818424058
+H528,Nagpur,Rural,Villa,2,1.0,1452.0,2,Yes,Semi-Furnished,25.0,89.1,6136.363636363636
+H145,Nashik,Suburban,Row House,2,2.0,2962.0,2,Yes,Unfurnished,16.0,132.4,4469.952734638758
+H049,Mumbai,Urban,Row House,3,3.0,1127.0,10,No,Furnished,5.0,95.1,8438.331854480923
+H122,Pune,Suburban,Apartment,2,2.0,2557.0,13,Yes,Furnished,22.0,115.8,4528.744622604615
+H240,Nagpur,Urban,Apartment,4,4.0,2689.0,20,Yes,Furnished,6.0,121.3,4510.970621048717
+H271,Pune,Rural,Villa,4,3.0,1169.0,13,Yes,Semi-Furnished,15.0,103.5,8853.721129170232
+H576,Pune,Urban,Apartment,2,1.0,689.0,3,Yes,Semi-Furnished,6.0,48.6,7053.701015965167
+H628,Nagpur,Rural,Apartment,3,2.0,1439.0,4,No,Semi-Furnished,5.0,84.7,5886.0319666435025
+H165,Pune,Urban,Row House,3,2.0,2129.0,20,Yes,Semi-Furnished,13.0,110.2,5176.139032409582
+H526,Pune,Rural,Row House,3,2.0,1508.0,26,No,Furnished,11.0,83.3,5523.872679045093
+H499,Pune,Suburban,Row House,3,3.0,1410.0,13,No,Semi-Furnished,12.0,93.4,6624.113475177305
+H028,Mumbai,Urban,Apartment,2,2.0,2620.0,1,No,Semi-Furnished,12.0,137.7,5255.725190839694
+H726,Nagpur,Suburban,Villa,2,2.0,1744.6548780487806,6,Yes,Semi-Furnished,15.0,92.9,5324.835368236222
+H082,Nashik,Urban,Apartment,3,3.0,2882.0,30,Yes,Unfurnished,19.0,122.8,4260.929909784872
+H137,Pune,Rural,Apartment,1,1.0,1058.0,9,Yes,Unfurnished,13.0,64.8,6124.76370510397
+H695,Nashik,Suburban,Villa,2,2.0,2647.0,15,Yes,Furnished,1.0,138.3,5224.782772950511
+H621,Pune,Urban,Apartment,3,2.0,2260.0,13,Yes,Unfurnished,23.0,109.8,4858.407079646017
+H190,Nashik,Urban,Apartment,2,2.0,1579.0,5,No,Semi-Furnished,13.0,83.6,5294.490183660544
+H247,Pune,Suburban,Apartment,1,1.0,2252.0,3,Yes,Furnished,19.0,103.0,4573.712255772646
+H382,Mumbai,Urban,Apartment,3,2.0,1009.0,0,No,Furnished,23.0,76.6,7591.674925668978
+H394,Mumbai,Urban,Row House,3,2.0,2621.0,27,Yes,Furnished,13.0,146.2,5578.023655093475
+H534,Nashik,Suburban,Row House,4,4.0,2113.0,23,Yes,Semi-Furnished,13.0,108.2,5120.681495504023
+H797,Pune,Urban,Apartment,4,3.0,2243.0,28,No,Furnished,6.0,108.6,4841.729826125725
+H717,Nagpur,Suburban,Apartment,2,1.0,1687.0,19,No,Unfurnished,24.0,63.5,3764.0782454060463
+H822,Mumbai,Urban,Row House,4,3.0,695.0,16,Yes,Furnished,12.0,88.4,12719.424460431655
+H455,Pune,Urban,Row House,1,1.0,2624.0,24,No,Furnished,20.0,112.3,4279.725609756098
+H353,Nashik,Urban,Apartment,4,3.0,594.0,3,No,Semi-Furnished,12.0,55.4,9326.599326599327
+H066,Nashik,Suburban,Villa,2,1.0,1769.0,10,Yes,Furnished,13.0,103.5,5850.763143018655
+H215,Mumbai,Suburban,Apartment,1,1.0,2097.0,26,Yes,Unfurnished,1.0,114.3,5450.643776824034
+H295,Nashik,Rural,Apartment,2,1.0,2568.0,8,Yes,Furnished,25.0,104.7,4077.1028037383176
+H320,Nagpur,Suburban,Apartment,3,3.0,2286.0,27,Yes,Furnished,8.0,99.3,4343.832020997375
+H104,Nagpur,Suburban,Apartment,2,2.0,619.0,22,Yes,Unfurnished,18.0,36.7,5928.917609046851
+H207,Nashik,Urban,Row House,2,1.0,1467.0,23,Yes,Unfurnished,11.0,75.8,5167.007498295842
+H217,Nagpur,Urban,Apartment,4,4.0,743.0,9,No,Unfurnished,14.0,59.4,7994.616419919246
+H615,Mumbai,Rural,Row House,2,1.0,1744.6548780487806,20,No,Furnished,22.0,72.2,4138.354290491445
+H681,Nagpur,Suburban,Apartment,3,3.0,1848.0,11,Yes,Semi-Furnished,13.0,84.2,4556.2770562770565
+H358,Nashik,Rural,Villa,4,3.0,1375.0,6,No,Furnished,13.0,108.4,7883.636363636364
+H830,Pune,Suburban,Row House,3,2.0,1701.0,3,No,Unfurnished,17.0,98.8,5808.348030570252
+H062,Nashik,Suburban,Apartment,2,1.0,1744.6548780487806,16,No,Unfurnished,21.0,103.3,5920.941803431666
+H473,Nashik,Rural,Apartment,2,1.0,987.0,21,No,Semi-Furnished,2.0,53.9,5460.992907801418
+H127,Nashik,Urban,Villa,1,1.0,1476.0,21,No,Unfurnished,3.0,84.9,5752.032520325203
+H011,Nagpur,Rural,Row House,4,4.0,619.0,15,Yes,Furnished,18.0,55.1,8901.45395799677
+H641,Nagpur,Urban,Apartment,3,2.0,2299.0,6,Yes,Unfurnished,14.0,99.3,4319.269247498913
+H401,Nashik,Suburban,Row House,3,3.0,926.0,7,Yes,Unfurnished,2.0,73.0,7883.369330453564
+H746,Nagpur,Urban,Apartment,4,4.0,1392.0,13,No,Furnished,25.0,77.6,5574.71264367816
+H595,Nagpur,Suburban,Row House,4,4.0,2605.0,25,Yes,Furnished,16.0,120.0,4606.525911708253
+H181,Mumbai,Suburban,Villa,2,2.0,1066.0,23,No,Unfurnished,10.0,98.9,9277.673545966229
+H529,Nagpur,Urban,Villa,2,2.0,2878.0,21,No,Unfurnished,4.0,142.2,4940.9312022237655
+H074,Nagpur,Urban,Apartment,3,3.0,1049.0,0,Yes,Unfurnished,25.0,64.1,6110.581506196377
+H675,Nagpur,Urban,Villa,4,3.0,1744.6548780487806,12,Yes,Unfurnished,5.0,152.1,8718.056614733363
+H029,Mumbai,Rural,Apartment,2,2.0,1378.0,21,Yes,Semi-Furnished,3.0,96.7,7017.416545718433
+H031,Nashik,Suburban,Row House,4,3.0,670.0,1,No,Furnished,8.0,67.6,10089.552238805969
+H727,Nagpur,Urban,Row House,3,3.0,1722.0,5,No,Furnished,23.0,86.6,5029.036004645761
+H569,Nashik,Rural,Row House,1,1.0,1504.0,3,No,Semi-Furnished,12.0,82.5,5485.372340425532
+H450,Pune,Urban,Row House,4,4.0,1273.0,23,Yes,Semi-Furnished,11.0,88.4,6944.226237234879
+H347,Nagpur,Suburban,Apartment,3,3.0,541.0,13,Yes,Semi-Furnished,19.0,40.5,7486.136783733827
+H453,Pune,Urban,Apartment,4,3.0,1744.6548780487806,14,Yes,Semi-Furnished,1.0,81.8,4688.606384518009
+H378,Pune,Suburban,Villa,2,2.0,2256.0,5,No,Furnished,24.0,129.2,5726.950354609929
+H558,Mumbai,Urban,Row House,3,2.0,2253.0,12,Yes,Unfurnished,19.0,135.5,6014.203284509543
+H100,Nashik,Rural,Villa,1,1.0,1744.6548780487806,27,Yes,Unfurnished,11.0,100.2,5743.256231402255
+H372,Mumbai,Rural,Villa,2,2.0,1604.0,6,No,Unfurnished,1.0,125.9,7849.127182044887
+H540,Nashik,Urban,Apartment,2,2.0,2355.0,9,No,Unfurnished,20.0,103.7,4403.3970276008495
+H716,Mumbai,Urban,Row House,4,4.0,2716.0,20,Yes,Unfurnished,9.0,157.2,5787.923416789396
+H804,Nashik,Suburban,Apartment,1,1.0,1656.0,1,No,Furnished,23.0,72.6,4384.057971014492
+H616,Nagpur,Suburban,Apartment,2,1.0,506.0,23,Yes,Unfurnished,9.0,33.3,6581.027667984189
+H740,Nagpur,Rural,Apartment,3,2.0,1760.0,21,No,Semi-Furnished,21.0,72.9,4142.045454545455
+H315,Nashik,Urban,Apartment,2,2.0,2548.0,22,No,Semi-Furnished,10.0,108.5,4258.241758241758
+H410,Mumbai,Suburban,Villa,1,1.0,1462.0,14,Yes,Unfurnished,22.0,107.5,7352.941176470588
+H462,Pune,Suburban,Apartment,2,1.0,1092.0,15,No,Furnished,20.0,67.5,6181.318681318681
+H428,Nashik,Urban,Apartment,3,3.0,1456.0,22,No,Unfurnished,6.0,78.5,5391.483516483517
+H239,Pune,Suburban,Row House,2,1.0,555.0,5,No,Unfurnished,3.0,65.8,11855.855855855856
+H669,Pune,Rural,Apartment,2,1.0,2978.0,1,No,Semi-Furnished,1.0,138.0,4633.982538616521
+H092,Pune,Suburban,Villa,2,1.0,2770.0,22,No,Unfurnished,5.0,141.2,5097.472924187725
+H325,Pune,Urban,Row House,2,1.0,2500.0,15,No,Furnished,18.0,109.4,4376.0
+H785,Nagpur,Rural,Apartment,1,1.0,620.0,6,No,Semi-Furnished,22.0,34.5,5564.5161290322585
+H198,Nashik,Urban,Row House,1,1.0,652.0,5,Yes,Semi-Furnished,22.0,44.3,6794.478527607362
+H195,Nagpur,Suburban,Apartment,1,1.0,721.0,27,No,Unfurnished,5.0,36.3,5034.674063800277
+H087,Mumbai,Rural,Apartment,3,2.0,617.0,24,Yes,Furnished,13.0,71.2,11539.708265802268
+H102,Nashik,Rural,Villa,1,1.0,2084.0,9,No,Unfurnished,4.0,117.4,5633.397312859885
+H686,Nashik,Rural,Apartment,4,3.0,2541.0,12,No,Furnished,13.0,118.2,4651.711924439197
+H522,Mumbai,Urban,Villa,3,2.0,1939.0,26,Yes,Unfurnished,23.0,129.6,6683.8576585869005
+H466,Pune,Urban,Apartment,2,2.0,1818.0,19,Yes,Furnished,10.0,95.3,5242.024202420242
+H267,Mumbai,Urban,Villa,2,1.0,1860.0,6,No,Semi-Furnished,5.0,132.7,7134.408602150536
+H771,Nashik,Urban,Apartment,1,1.0,502.0,22,Yes,Furnished,1.0,33.8,6733.067729083665
+H408,Nagpur,Suburban,Row House,2,1.0,2973.0,8,No,Unfurnished,16.0,128.9,4335.6878573831145
+H601,Nashik,Rural,Apartment,1,1.0,1749.0,24,No,Semi-Furnished,20.0,72.1,4122.355631789594
+H636,Nagpur,Urban,Apartment,3,3.0,738.0,29,Yes,Semi-Furnished,14.0,42.5,5758.807588075881
+H178,Mumbai,Rural,Apartment,1,1.0,766.0,26,No,Unfurnished,3.0,60.4,7885.117493472585
+H236,Nagpur,Urban,Row House,2,2.0,1012.0,14,Yes,Unfurnished,2.0,63.1,6235.177865612648
+H265,Nashik,Urban,Apartment,3,3.0,1229.0,30,No,Unfurnished,21.0,60.7,4938.974776240846
+H081,Nagpur,Urban,Row House,2,1.0,1672.0,2,No,Semi-Furnished,10.0,93.6,5598.086124401914
+H735,Nagpur,Suburban,Apartment,1,1.0,2929.0,1,No,Furnished,22.0,106.7,3642.8815295322634
+H714,Nashik,Urban,Apartment,4,3.0,2205.0,23,No,Furnished,21.0,101.5,4603.174603174603
+H360,Pune,Rural,Apartment,3,3.0,1557.0,15,No,Furnished,22.0,83.1,5337.186897880539
+H146,Mumbai,Urban,Apartment,2,1.0,2793.0,5,Yes,Furnished,13.0,148.1,5302.542069459363
+H459,Mumbai,Urban,Apartment,2,2.0,2151.0,27,Yes,Furnished,16.0,119.3,5546.257554625756
+H294,Pune,Urban,Apartment,4,3.0,1255.0,23,Yes,Furnished,19.0,79.7,6350.597609561753
+H359,Mumbai,Urban,Row House,3,2.0,2700.0,1,No,Furnished,21.0,145.5,5388.888888888889
+H402,Mumbai,Urban,Apartment,2,1.0,1127.0,15,Yes,Furnished,14.0,77.4,6867.79059449867
+H611,Mumbai,Rural,Villa,2,2.0,558.0,26,No,Semi-Furnished,3.0,87.5,15681.003584229391
+H109,Pune,Suburban,Villa,2,2.0,2733.0,20,Yes,Semi-Furnished,5.0,145.1,5309.18404683498
+H212,Mumbai,Suburban,Apartment,2,2.0,2461.0,25,No,Unfurnished,25.0,124.4,5054.855749695246
+H655,Nashik,Urban,Apartment,2,2.0,521.0,29,No,Semi-Furnished,13.0,32.3,6199.61612284069
+H379,Pune,Suburban,Apartment,2,1.0,2476.0,17,No,Furnished,4.0,190.10000000000002,7677.705977382877
+H801,Mumbai,Urban,Villa,2,2.0,751.0,7,Yes,Semi-Furnished,14.0,92.0,12250.332889480693
+H305,Nashik,Suburban,Row House,2,1.0,2966.0,19,No,Unfurnished,18.0,131.3,4426.83749157114
+H125,Mumbai,Urban,Apartment,4,3.0,1728.0,19,No,Unfurnished,18.0,111.9,6475.694444444444
+H084,Mumbai,Suburban,Row House,1,1.0,630.0,17,No,Semi-Furnished,3.0,78.9,12523.809523809525
+H059,Nashik,Suburban,Row House,1,1.0,1939.0,19,No,Unfurnished,14.0,86.2,4445.59051057246
+H156,Mumbai,Urban,Apartment,1,1.0,1423.0,22,No,Furnished,12.0,85.1,5980.323260716796
+H723,Pune,Urban,Apartment,4,3.0,2989.0,11,No,Semi-Furnished,22.0,138.9,4647.039143526263
+H042,Pune,Suburban,Apartment,4,4.0,2360.0,16,Yes,Unfurnished,2.0,121.9,5165.254237288135
+H176,Nashik,Suburban,Villa,3,2.0,2799.0,23,Yes,Semi-Furnished,6.0,131.8,4708.824580207218
+H093,Nagpur,Urban,Apartment,2,1.0,1106.0,10,No,Semi-Furnished,6.0,62.1,5614.828209764919
+H119,Pune,Suburban,Apartment,1,1.0,976.0,13,No,Unfurnished,1.0,61.8,6331.9672131147545
+H625,Pune,Suburban,Row House,4,3.0,2150.0,8,No,Furnished,21.0,118.4,5506.976744186047
+H700,Nashik,Urban,Row House,1,1.0,560.0,28,No,Furnished,17.0,39.1,6982.142857142857
+H502,Nagpur,Suburban,Apartment,3,3.0,2233.0,11,Yes,Semi-Furnished,10.0,107.8,4827.586206896552
+H046,Pune,Urban,Apartment,1,1.0,2294.0,29,Yes,Furnished,15.0,101.5,4424.585876198779
+H438,Nashik,Urban,Apartment,4,4.0,2037.0,20,No,Unfurnished,22.0,99.1,4864.997545409917
+H704,Nashik,Urban,Apartment,2,1.0,916.0,11,Yes,Semi-Furnished,24.0,44.1,4814.410480349345
+H248,Pune,Suburban,Apartment,4,3.0,1429.0,11,No,Semi-Furnished,13.0,90.9,6361.091672498251
+H270,Mumbai,Suburban,Row House,4,3.0,1996.0,23,No,Semi-Furnished,6.0,127.1,6367.735470941884
+H200,Nashik,Urban,Row House,1,1.0,725.0,4,No,Unfurnished,22.0,48.1,6634.482758620689
+H363,Nagpur,Suburban,Apartment,4,3.0,1453.0,1,Yes,Furnished,19.0,81.6,5615.966964900206
+H774,Pune,Urban,Apartment,4,4.0,2109.0,9,Yes,Furnished,10.0,113.6,5386.439070649597
+H722,Pune,Rural,Apartment,1,1.0,1655.0,24,No,Unfurnished,2.0,80.9,4888.2175226586105
+H262,Pune,Suburban,Apartment,3,3.0,2092.0,9,No,Semi-Furnished,10.0,104.2,4980.879541108987
+H759,Nagpur,Urban,Apartment,1,1.0,2982.0,13,Yes,Furnished,25.0,112.4,3769.2823608316567
+H652,Nashik,Urban,Row House,1,1.0,2567.0,1,Yes,Unfurnished,11.0,113.2,4409.816906895208
+H488,Mumbai,Urban,Villa,1,1.0,1390.0,10,Yes,Unfurnished,12.0,107.9,7762.589928057554
+H444,Pune,Urban,Row House,4,4.0,2274.0,28,Yes,Unfurnished,16.0,119.3,5246.262093227792
+H544,Mumbai,Urban,Apartment,3,3.0,671.0,30,No,Unfurnished,13.0,69.7,10387.481371087928
+H418,Mumbai,Urban,Apartment,4,4.0,1753.0,14,No,Unfurnished,16.0,114.2,6514.546491728465
+H725,Mumbai,Urban,Row House,4,3.0,2936.0,12,No,Unfurnished,20.0,162.1,5521.117166212534
+H079,Nashik,Suburban,Apartment,1,1.0,1325.0,16,No,Furnished,10.0,64.0,4830.188679245283
+H110,Nagpur,Suburban,Villa,4,3.0,2664.0,26,No,Semi-Furnished,10.0,190.10000000000002,7135.885885885888
+H330,Nagpur,Suburban,Apartment,1,1.0,1055.0,10,No,Semi-Furnished,13.0,49.7,4710.90047393365
+H144,Mumbai,Urban,Row House,3,2.0,1744.6548780487806,12,No,Furnished,20.0,95.5,5473.861977035083
+H855,Mumbai,Urban,Apartment,2,2.0,1046.0,27,Yes,Unfurnished,11.0,77.4,7399.61759082218
+H193,Nagpur,Urban,Apartment,1,1.0,1172.0,3,Yes,Furnished,17.0,51.2,4368.600682593857
+H103,Pune,Suburban,Apartment,4,4.0,2345.0,23,Yes,Unfurnished,21.0,123.1,5249.466950959489
+H047,Nashik,Suburban,Row House,4,4.0,1476.0,9,Yes,Semi-Furnished,25.0,86.3,5846.883468834689
+H005,Nagpur,Urban,Apartment,3,2.0,2946.0,28,Yes,Semi-Furnished,6.0,126.5,4293.957909029192
+H507,Nagpur,Rural,Apartment,1,1.0,671.0,23,Yes,Unfurnished,20.0,25.9,3859.9105812220564
+H288,Mumbai,Suburban,Apartment,2,1.0,984.0,9,No,Furnished,3.0,73.4,7459.349593495936
+H302,Mumbai,Urban,Villa,3,2.0,2770.0,20,No,Semi-Furnished,18.0,154.5,5577.617328519856
+H631,Mumbai,Urban,Villa,2,2.0,741.0,14,No,Unfurnished,9.0,88.5,11943.319838056681
+H280,Nashik,Urban,Villa,4,4.0,2398.0,13,No,Furnished,16.0,128.4,5354.462051709758
+H392,Mumbai,Suburban,Apartment,3,3.0,2802.0,27,No,Semi-Furnished,11.0,146.1,5214.1327623126335
+H662,Nashik,Suburban,Apartment,2,2.0,1070.0,11,Yes,Furnished,1.0,62.4,5831.77570093458
+H780,Mumbai,Urban,Apartment,1,1.0,863.0,29,No,Furnished,9.0,65.5,7589.803012746234
+H770,Mumbai,Rural,Row House,1,1.0,2899.0,12,Yes,Semi-Furnished,12.0,143.7,4956.881683339082
+H138,Nagpur,Suburban,Apartment,2,1.0,1251.0,0,No,Semi-Furnished,6.0,60.5,4836.131095123901
+H387,Nagpur,Urban,Villa,2,1.0,2538.0,4,No,Unfurnished,2.0,133.9,5275.807722616233
+H350,Nashik,Suburban,Apartment,2,1.0,1075.0,23,No,Unfurnished,24.0,50.3,4679.069767441861
+H449,Nagpur,Urban,Row House,2,2.0,1580.0,0,Yes,Semi-Furnished,5.0,81.9,5183.544303797469
+H017,Nashik,Urban,Row House,1,1.0,835.0,9,No,Unfurnished,4.0,53.7,6431.137724550898
+H840,Pune,Suburban,Apartment,4,3.0,2429.0,11,No,Semi-Furnished,5.0,133.1,5479.6212433100045
+H135,Pune,Rural,Row House,2,1.0,724.0,26,Yes,Unfurnished,13.0,56.8,7845.303867403315
+H688,Nagpur,Suburban,Apartment,4,4.0,2384.0,11,No,Unfurnished,13.0,113.0,4739.932885906041
+H593,Mumbai,Rural,Apartment,4,3.0,1970.0,24,Yes,Semi-Furnished,22.0,115.1,5842.63959390863
+H331,Mumbai,Rural,Apartment,3,2.0,2612.0,1,Yes,Furnished,14.0,142.0,5436.447166921899
+H147,Pune,Urban,Row House,1,1.0,1923.0,21,No,Semi-Furnished,19.0,101.0,5252.210088403536
+H196,Nashik,Rural,Row House,3,3.0,1798.0,14,No,Unfurnished,24.0,95.7,5322.580645161291
+H832,Nashik,Urban,Villa,3,2.0,868.0,13,Yes,Unfurnished,19.0,67.3,7753.4562211981565
+H291,Mumbai,Urban,Apartment,4,4.0,1251.0,21,No,Semi-Furnished,7.0,106.3,8497.202238209433
+H352,Nashik,Urban,Apartment,2,2.0,522.0,28,Yes,Semi-Furnished,12.0,31.3,5996.168582375479
+H646,Mumbai,Suburban,Apartment,4,4.0,2492.0,27,Yes,Semi-Furnished,19.0,139.5,5597.913322632424
+H244,Mumbai,Urban,Apartment,1,1.0,1744.6548780487806,26,Yes,Unfurnished,11.0,139.8,8013.0461192618295
+H579,Pune,Urban,Apartment,2,1.0,2492.0,24,Yes,Furnished,6.0,111.9,4490.369181380417
+H828,Nashik,Urban,Apartment,3,2.0,2792.0,28,No,Semi-Furnished,24.0,115.6,4140.401146131805
+H629,Nagpur,Suburban,Apartment,4,4.0,1482.0,14,No,Unfurnished,8.0,81.1,5472.334682860998
+H106,Pune,Rural,Apartment,4,4.0,1162.0,13,Yes,Unfurnished,1.0,82.7,7117.039586919105
+H164,Mumbai,Urban,Villa,1,1.0,1744.6548780487806,23,Yes,Furnished,2.0,161.0,9228.186160237155
+H724,Pune,Suburban,Apartment,2,1.0,1428.0,3,No,Furnished,11.0,82.1,5749.299719887955
+H416,Mumbai,Suburban,Apartment,2,1.0,661.0,23,No,Furnished,13.0,60.0,9077.155824508322
+H129,Pune,Urban,Apartment,1,1.0,2290.0,18,Yes,Furnished,13.0,96.3,4205.240174672489
+H596,Pune,Suburban,Apartment,1,1.0,747.0,27,No,Unfurnished,13.0,48.5,6492.637215528782
+H753,Pune,Suburban,Apartment,4,3.0,1373.0,17,No,Unfurnished,11.0,86.0,6263.656227239621
+H433,Nagpur,Urban,Apartment,1,1.0,1006.0,24,No,Furnished,4.0,52.0,5168.986083499006
+H637,Nagpur,Urban,Villa,3,2.0,1237.0,29,No,Semi-Furnished,4.0,73.7,5957.962813257882
+H386,Mumbai,Suburban,Apartment,1,1.0,2653.0,17,No,Furnished,12.0,127.9,4820.957406709385
+H720,Nashik,Urban,Row House,4,3.0,1888.0,20,Yes,Furnished,10.0,107.5,5693.85593220339
+H767,Pune,Suburban,Apartment,2,2.0,1364.0,27,No,Unfurnished,1.0,80.7,5916.422287390029
+H324,Mumbai,Suburban,Row House,3,2.0,792.0,1,Yes,Semi-Furnished,18.0,90.7,11452.020202020201
+H040,Nashik,Urban,Apartment,2,1.0,2214.0,26,Yes,Furnished,21.0,90.3,4078.5907859078593
+H032,Nagpur,Urban,Row House,2,1.0,1744.6548780487806,20,No,Unfurnished,10.0,123.3,7067.300332653673
+H618,Mumbai,Urban,Row House,1,1.0,2390.0,26,No,Semi-Furnished,14.0,129.4,5414.225941422595
+H756,Pune,Suburban,Apartment,4,4.0,2264.0,1,No,Unfurnished,3.0,126.3,5578.621908127208
+H649,Nashik,Suburban,Apartment,4,3.0,1761.0,22,Yes,Furnished,25.0,89.3,5070.982396365701
+H550,Pune,Urban,Apartment,1,1.0,1676.0,13,Yes,Semi-Furnished,19.0,76.5,4564.439140811456
+H113,Mumbai,Rural,Row House,4,3.0,1541.0,30,No,Furnished,23.0,104.6,6787.800129785854
+H713,Nagpur,Suburban,Apartment,3,3.0,821.0,5,No,Furnished,5.0,54.1,6589.52496954933
+H133,Pune,Urban,Row House,1,1.0,636.0,5,No,Semi-Furnished,25.0,48.7,7657.232704402516
+H096,Nagpur,Urban,Apartment,2,2.0,2419.0,0,Yes,Unfurnished,22.0,102.3,4229.020256304258
+H264,Nagpur,Suburban,Apartment,3,3.0,1340.0,12,Yes,Semi-Furnished,16.0,72.1,5380.597014925373
+H556,Nagpur,Urban,Row House,2,1.0,2153.0,26,No,Unfurnished,12.0,95.5,4435.671156525778
+H677,Mumbai,Urban,Apartment,4,4.0,2982.0,29,No,Furnished,14.0,160.9,5395.70757880617
+H191,Nagpur,Rural,Row House,1,1.0,1162.0,6,Yes,Unfurnished,5.0,68.5,5895.008605851979
+H857,Mumbai,Suburban,Apartment,4,3.0,1057.0,11,No,Semi-Furnished,23.0,87.0,8230.842005676443
+H233,Mumbai,Suburban,Apartment,4,3.0,2723.0,25,No,Semi-Furnished,18.0,147.0,5398.457583547558
+H519,Pune,Urban,Apartment,2,2.0,1172.0,2,No,Furnished,22.0,67.1,5725.2559726962445
+H004,Nashik,Suburban,Row House,4,3.0,1361.0,26,No,Unfurnished,17.0,78.7,5782.5128581925055
+H355,Nagpur,Suburban,Apartment,3,3.0,973.0,22,No,Semi-Furnished,2.0,61.2,6289.825282631038
+H698,Nashik,Suburban,Row House,2,2.0,1420.0,18,No,Semi-Furnished,2.0,81.3,5725.352112676056
+H361,Pune,Urban,Row House,3,2.0,1514.0,17,Yes,Unfurnished,8.0,99.5,6571.994715984148
+H510,Nagpur,Suburban,Row House,3,3.0,1668.0,11,No,Semi-Furnished,13.0,93.7,5617.505995203837
+H006,Nagpur,Rural,Apartment,1,1.0,718.0,9,No,Unfurnished,17.0,45.6,6350.9749303621165
+H775,Nagpur,Suburban,Apartment,2,1.0,1562.0,7,Yes,Furnished,18.0,71.5,4577.4647887323945
+H210,Mumbai,Urban,Apartment,4,4.0,2568.0,30,No,Unfurnished,4.0,146.3,5697.0404984423685
+H594,Pune,Urban,Villa,1,1.0,888.0,2,Yes,Unfurnished,1.0,80.8,9099.0990990991
+H340,Nashik,Urban,Apartment,3,2.0,1702.0,21,No,Semi-Furnished,9.0,80.4,4723.854289071681
+H289,Pune,Urban,Apartment,2,2.0,2097.0,14,No,Unfurnished,7.0,106.8,5092.989985693848
+H597,Nashik,Suburban,Apartment,4,3.0,1414.0,28,Yes,Semi-Furnished,10.0,81.7,5777.934936350778
+H733,Mumbai,Urban,Villa,2,2.0,2162.0,24,Yes,Furnished,18.0,132.6,6133.209990749307
+H525,Pune,Urban,Villa,2,1.0,2686.0,14,Yes,Furnished,18.0,143.9,5357.40878629933
+H160,Nagpur,Rural,Apartment,2,1.0,2496.0,20,Yes,Furnished,4.0,102.2,4094.551282051282
+H457,Nashik,Urban,Row House,2,1.0,1637.0,8,Yes,Unfurnished,24.0,81.2,4960.293219303604
+H523,Nagpur,Suburban,Row House,4,3.0,1340.0,9,No,Semi-Furnished,14.0,83.3,6216.417910447762
+H098,Mumbai,Urban,Apartment,2,2.0,1744.6548780487806,27,No,Semi-Furnished,4.0,119.4,6843.760419455381
+H815,Mumbai,Urban,Apartment,1,1.0,1744.6548780487806,12,No,Unfurnished,2.0,138.0,7909.873851631848
+H794,Nagpur,Rural,Villa,3,2.0,1871.0,11,No,Semi-Furnished,13.0,115.2,6157.13522180652
+H447,Nagpur,Urban,Row House,4,3.0,2089.0,2,No,Furnished,18.0,114.9,5500.239348970799
+H533,Nashik,Suburban,Apartment,1,1.0,2193.0,13,No,Semi-Furnished,20.0,87.6,3994.5280437756496
+H758,Nagpur,Urban,Apartment,3,2.0,996.0,29,No,Furnished,13.0,55.4,5562.248995983936
+H789,Nashik,Suburban,Apartment,3,2.0,995.0,28,No,Furnished,25.0,49.8,5005.025125628141
+H187,Mumbai,Rural,Apartment,4,4.0,1777.0,3,No,Furnished,11.0,121.8,6854.248733821047
+H128,Nagpur,Urban,Apartment,1,1.0,670.0,1,No,Semi-Furnished,23.0,35.2,5253.731343283583
+H826,Mumbai,Urban,Apartment,3,2.0,2662.0,22,Yes,Semi-Furnished,23.0,131.3,4932.3816679188585
+H754,Nashik,Suburban,Row House,2,1.0,2429.0,22,Yes,Furnished,13.0,110.3,4540.963359407164
+H065,Mumbai,Urban,Row House,4,4.0,2790.0,13,Yes,Furnished,23.0,162.0,5806.451612903225
+H225,Mumbai,Urban,Row House,2,2.0,852.0,3,No,Furnished,13.0,85.2,10000.0
+H015,Mumbai,Suburban,Apartment,2,2.0,2731.0,26,Yes,Unfurnished,6.0,135.7,4968.875869644818
+H710,Pune,Suburban,Row House,2,2.0,2667.0,17,Yes,Furnished,10.0,131.0,4911.886014248219
+H171,Nagpur,Urban,Row House,2,2.0,1109.0,15,No,Semi-Furnished,17.0,56.5,5094.67989179441
+H634,Pune,Rural,Apartment,3,3.0,2339.0,29,Yes,Semi-Furnished,15.0,107.9,4613.082513894827
+H388,Pune,Suburban,Apartment,3,3.0,2014.0,13,Yes,Semi-Furnished,4.0,110.5,5486.5938430983115
+H116,Nashik,Suburban,Apartment,1,1.0,2776.0,23,No,Furnished,24.0,102.8,3703.170028818444
+H559,Nashik,Suburban,Villa,1,1.0,1059.0,15,No,Unfurnished,6.0,72.0,6798.866855524079
+H536,Nashik,Suburban,Row House,4,3.0,2783.0,27,Yes,Semi-Furnished,9.0,128.9,4631.692418253683
+H020,Mumbai,Suburban,Row House,1,1.0,2711.0,25,Yes,Semi-Furnished,7.0,139.9,5160.45739579491
+H108,Nagpur,Suburban,Apartment,3,3.0,1581.0,21,No,Unfurnished,17.0,75.3,4762.80834914611
+H377,Nashik,Rural,Apartment,2,1.0,527.0,18,Yes,Unfurnished,13.0,34.0,6451.612903225807
+H613,Nagpur,Urban,Villa,4,4.0,1937.0,12,Yes,Semi-Furnished,18.0,114.6,5916.36551368095
+H237,Nashik,Urban,Apartment,4,4.0,2231.0,30,Yes,Unfurnished,6.0,104.5,4683.998207082026
+H813,Nagpur,Urban,Apartment,3,3.0,2731.0,20,Yes,Unfurnished,11.0,115.0,4210.911753936287
+H234,Nashik,Urban,Apartment,2,1.0,2404.0,13,Yes,Furnished,8.0,105.2,4376.03993344426
+H230,Nashik,Suburban,Apartment,4,3.0,512.0,13,No,Unfurnished,6.0,50.4,9843.75
+H357,Nashik,Suburban,Villa,1,1.0,1286.0,19,Yes,Semi-Furnished,22.0,71.7,5575.42768273717
+H440,Pune,Urban,Villa,4,3.0,1993.0,19,No,Semi-Furnished,13.0,130.3,6537.882589061717
+H638,Nashik,Suburban,Apartment,4,3.0,1744.6548780487806,1,No,Semi-Furnished,8.0,64.8,3714.2016346793025
+H323,Nagpur,Urban,Apartment,2,1.0,1379.0,8,No,Semi-Furnished,13.0,69.4,5032.632342277013
+H580,Pune,Suburban,Row House,1,1.0,1341.0,12,No,Unfurnished,4.0,77.4,5771.8120805369135
+H412,Nagpur,Suburban,Villa,3,2.0,2527.0,16,No,Furnished,9.0,131.6,5207.75623268698
+H684,Nashik,Urban,Row House,4,3.0,2073.0,20,Yes,Unfurnished,2.0,113.9,5494.452484322238
+H762,Pune,Urban,Apartment,3,3.0,2198.0,7,Yes,Furnished,8.0,116.6,5304.822565969062
+H117,Pune,Urban,Apartment,2,2.0,523.0,30,No,Semi-Furnished,2.0,41.5,7934.990439770554
+H069,Nashik,Urban,Row House,4,4.0,1263.0,22,Yes,Unfurnished,24.0,76.7,6072.842438638163
+H374,Nagpur,Suburban,Apartment,2,1.0,2209.0,22,Yes,Semi-Furnished,7.0,90.4,4092.3494794024446
+H795,Nashik,Suburban,Apartment,3,2.0,1961.0,6,No,Semi-Furnished,12.0,103.9,5298.317185109638
+H329,Mumbai,Suburban,Row House,4,4.0,1131.0,1,No,Unfurnished,19.0,98.9,8744.47391688771
+H639,Pune,Urban,Apartment,2,2.0,1744.6548780487806,2,Yes,Furnished,2.0,67.6,3874.691828770383
+H038,Nashik,Urban,Apartment,3,2.0,2302.0,14,No,Semi-Furnished,23.0,95.9,4165.942658557776
+H620,Pune,Suburban,Villa,2,1.0,2149.0,27,No,Furnished,24.0,110.4,5137.273150302466
+H107,Pune,Suburban,Row House,1,1.0,2704.0,30,Yes,Unfurnished,1.0,125.9,4656.065088757397
+H513,Mumbai,Rural,Row House,2,2.0,2646.0,26,Yes,Semi-Furnished,3.0,141.5,5347.694633408919
+H252,Pune,Urban,Row House,2,2.0,963.0,20,No,Unfurnished,25.0,55.7,5784.008307372794
+H844,Nagpur,Suburban,Row House,1,1.0,544.0,2,No,Semi-Furnished,19.0,38.4,7058.823529411765
+H398,Nashik,Suburban,Apartment,1,1.0,1744.6548780487806,26,No,Unfurnished,12.0,104.3,5978.259729892767
+H216,Pune,Rural,Apartment,2,2.0,2733.0,30,No,Unfurnished,1.0,126.1,4613.977314306623
+H057,Nashik,Urban,Apartment,3,3.0,2127.0,12,No,Unfurnished,14.0,95.9,4508.697696285849
+H530,Nagpur,Urban,Row House,4,3.0,2879.0,10,Yes,Furnished,11.0,148.8,5168.4612712747485
+H304,Pune,Urban,Apartment,4,3.0,1475.0,11,No,Semi-Furnished,2.0,92.9,6298.3050847457625
+H170,Nashik,Suburban,Apartment,2,1.0,1862.0,29,Yes,Unfurnished,24.0,75.8,4070.891514500537
+H292,Mumbai,Urban,Apartment,3,2.0,2177.0,23,Yes,Semi-Furnished,10.0,119.7,5498.3922829582
+H627,Nagpur,Urban,Apartment,2,1.0,1385.0,12,Yes,Semi-Furnished,23.0,190.10000000000002,13725.631768953072
+H054,Nashik,Suburban,Apartment,4,4.0,1098.0,27,Yes,Semi-Furnished,18.0,61.3,5582.87795992714
+H337,Pune,Urban,Apartment,1,1.0,2987.0,26,No,Unfurnished,21.0,119.2,3990.626046200201
+H776,Nashik,Suburban,Row House,2,1.0,1410.0,15,No,Semi-Furnished,23.0,73.8,5234.04255319149
+H666,Nagpur,Urban,Row House,2,1.0,2720.0,1,Yes,Unfurnished,7.0,119.2,4382.35294117647
+H152,Mumbai,Urban,Apartment,1,1.0,1452.0,15,No,Unfurnished,9.0,93.1,6411.845730027549
+H231,Nagpur,Urban,Villa,1,1.0,2253.0,0,Yes,Furnished,4.0,123.9,5499.334221038615
+H692,Pune,Urban,Apartment,3,3.0,1744.6548780487806,26,No,Furnished,3.0,121.1,6941.200894439252
+H575,Pune,Urban,Apartment,4,3.0,2127.0,14,Yes,Unfurnished,16.0,110.5,5195.110484250117
+H768,Nagpur,Urban,Apartment,1,1.0,1952.0,20,Yes,Unfurnished,5.0,79.6,4077.868852459016
+H189,Nagpur,Urban,Apartment,3,3.0,2630.0,4,Yes,Semi-Furnished,24.0,116.3,4422.053231939163
+H803,Mumbai,Suburban,Row House,2,2.0,965.0,17,No,Furnished,18.0,83.5,8652.849740932643
+H701,Mumbai,Rural,Apartment,2,1.0,2350.0,7,Yes,Semi-Furnished,18.0,123.4,5251.063829787234
+H186,Mumbai,Rural,Row House,2,2.0,1328.0,25,Yes,Furnished,8.0,92.5,6965.361445783133
+H044,Mumbai,Urban,Apartment,2,1.0,1744.6548780487806,25,No,Semi-Furnished,16.0,73.2,4195.672216952546
+H653,Nashik,Urban,Villa,2,2.0,2369.0,9,No,Unfurnished,8.0,122.4,5166.737019839595
+H143,Mumbai,Suburban,Row House,2,2.0,1872.0,16,No,Semi-Furnished,19.0,117.6,6282.051282051282
+H400,Pune,Rural,Apartment,4,4.0,1058.0,27,Yes,Unfurnished,25.0,62.7,5926.275992438564
+H707,Mumbai,Suburban,Row House,1,1.0,1005.0,1,Yes,Unfurnished,14.0,83.0,8258.706467661692
+H318,Mumbai,Suburban,Row House,3,2.0,715.0,30,Yes,Furnished,9.0,71.3,9972.027972027972
+H446,Nashik,Rural,Villa,1,1.0,947.0,0,No,Furnished,11.0,62.2,6568.109820485744
+H389,Pune,Urban,Apartment,1,1.0,1434.0,4,No,Semi-Furnished,5.0,74.5,5195.2580195258015
+H752,Nashik,Urban,Apartment,2,2.0,2416.0,24,Yes,Semi-Furnished,14.0,102.1,4225.9933774834435
+H839,Nagpur,Urban,Villa,2,2.0,1619.0,29,No,Semi-Furnished,19.0,82.0,5064.85484867202
+H151,Nagpur,Urban,Apartment,2,1.0,1887.0,2,No,Furnished,12.0,89.7,4753.577106518283
+H068,Pune,Urban,Apartment,1,1.0,1744.6548780487806,0,No,Furnished,9.0,95.9,5496.789147619524
+H588,Mumbai,Suburban,Apartment,4,3.0,2196.0,30,Yes,Semi-Furnished,23.0,120.5,5487.249544626594
+H348,Nashik,Suburban,Villa,2,2.0,906.0,4,Yes,Semi-Furnished,13.0,74.8,8256.0706401766
+H800,Pune,Urban,Villa,4,4.0,782.0,27,Yes,Unfurnished,14.0,87.1,11138.107416879795
+H334,Nagpur,Urban,Villa,3,3.0,815.0,6,Yes,Semi-Furnished,22.0,72.9,8944.78527607362
+H632,Pune,Rural,Apartment,2,1.0,2606.0,1,No,Unfurnished,8.0,120.7,4631.619339984651
+H328,Nagpur,Urban,Apartment,2,1.0,1541.0,17,Yes,Semi-Furnished,23.0,65.2,4231.018818948734
+H535,Nagpur,Rural,Row House,4,3.0,2886.0,21,No,Unfurnished,4.0,136.6,4733.194733194733
+H555,Nashik,Suburban,Villa,2,2.0,1943.0,4,No,Semi-Furnished,11.0,110.9,5707.66855378281
+H500,Mumbai,Suburban,Apartment,3,2.0,1417.0,26,No,Semi-Furnished,16.0,92.5,6527.87579393084
+H587,Nashik,Suburban,Apartment,1,1.0,2229.0,19,No,Unfurnished,7.0,86.7,3889.636608344549
+H537,Nagpur,Suburban,Row House,2,2.0,1042.0,17,Yes,Unfurnished,22.0,55.1,5287.907869481766
+H531,Nashik,Rural,Apartment,2,1.0,1635.0,25,Yes,Semi-Furnished,16.0,67.9,4152.905198776759
+H132,Pune,Urban,Apartment,4,3.0,546.0,9,Yes,Semi-Furnished,3.0,68.8,12600.732600732601
+H697,Mumbai,Suburban,Apartment,3,2.0,1263.0,20,Yes,Semi-Furnished,13.0,89.7,7102.137767220903
+H297,Mumbai,Urban,Villa,3,3.0,1793.0,27,No,Furnished,21.0,117.9,6575.571667596208
+H284,Pune,Urban,Apartment,4,3.0,700.0,3,Yes,Unfurnished,13.0,68.0,9714.285714285714
+H744,Nagpur,Urban,Row House,3,3.0,2627.0,18,Yes,Unfurnished,8.0,134.4,5116.102017510469
+H650,Mumbai,Urban,Villa,2,2.0,1976.0,11,No,Furnished,3.0,132.6,6710.526315789473
+H131,Mumbai,Urban,Villa,4,3.0,1972.0,3,No,Furnished,20.0,138.8,7038.539553752536
+H515,Mumbai,Rural,Villa,1,1.0,1943.0,15,No,Unfurnished,13.0,117.1,6026.762738033968
+H351,Pune,Suburban,Apartment,1,1.0,2507.0,9,Yes,Furnished,10.0,111.2,4435.580374950139
+H115,Mumbai,Urban,Apartment,3,3.0,2537.0,14,Yes,Unfurnished,12.0,135.3,5333.070555774538
+H458,Nashik,Suburban,Apartment,3,3.0,1857.0,26,No,Semi-Furnished,16.0,82.7,4453.419493807216
+H792,Mumbai,Urban,Row House,2,1.0,522.0,7,No,Unfurnished,23.0,59.5,11398.467432950192
+H465,Pune,Urban,Apartment,4,3.0,1221.0,6,Yes,Furnished,20.0,78.8,6453.726453726454
+H731,Nashik,Suburban,Apartment,4,4.0,1209.0,8,Yes,Unfurnished,10.0,80.1,6625.310173697269
+H272,Pune,Urban,Apartment,4,4.0,2555.0,8,No,Furnished,25.0,134.6,5268.1017612524465
+H314,Nagpur,Urban,Row House,2,1.0,1016.0,14,Yes,Unfurnished,3.0,67.9,6683.070866141733
+H782,Nashik,Urban,Row House,3,3.0,1875.0,1,No,Furnished,20.0,104.0,5546.666666666667
+H285,Nashik,Urban,Row House,3,3.0,1369.0,14,Yes,Semi-Furnished,13.0,83.7,6113.951789627466
+H130,Nagpur,Suburban,Row House,1,1.0,1694.0,16,No,Unfurnished,3.0,83.6,4935.064935064935
+H773,Nagpur,Urban,Row House,4,3.0,1108.0,27,No,Semi-Furnished,6.0,71.6,6462.093862815884
+H817,Pune,Suburban,Villa,2,1.0,1633.0,14,Yes,Unfurnished,5.0,99.4,6086.95652173913
+H843,Nashik,Urban,Villa,1,1.0,2777.0,25,Yes,Furnished,15.0,128.8,4638.098667626936
+H211,Nashik,Urban,Apartment,4,3.0,1006.0,4,Yes,Unfurnished,6.0,76.2,7574.552683896621
+H856,Mumbai,Suburban,Apartment,2,1.0,2089.0,27,No,Semi-Furnished,10.0,114.3,5471.517472474869
+H547,Pune,Rural,Apartment,1,1.0,1744.6548780487806,23,Yes,Unfurnished,17.0,71.5,4098.231741968675
+H429,Nagpur,Urban,Apartment,2,1.0,1233.0,1,No,Semi-Furnished,3.0,61.8,5012.165450121654
+H799,Nagpur,Rural,Apartment,2,1.0,2502.0,28,Yes,Semi-Furnished,16.0,97.4,3892.8856914468424
+H041,Pune,Suburban,Apartment,4,4.0,1357.0,0,Yes,Unfurnished,13.0,93.3,6875.460574797347
+H307,Pune,Suburban,Apartment,1,1.0,2738.0,26,No,Semi-Furnished,17.0,113.0,4127.100073046019
+H585,Pune,Urban,Apartment,2,1.0,2527.0,5,No,Semi-Furnished,20.0,117.3,4641.867827463396
+H205,Mumbai,Urban,Apartment,3,2.0,989.0,26,Yes,Semi-Furnished,6.0,74.9,7573.30637007078
+H273,Mumbai,Suburban,Apartment,1,1.0,2738.0,20,No,Unfurnished,5.0,137.1,5007.304601899196
+H009,Nagpur,Urban,Apartment,2,1.0,2051.0,24,No,Furnished,25.0,82.7,4032.1794246708923
+H356,Pune,Suburban,Row House,2,2.0,606.0,25,Yes,Unfurnished,4.0,56.5,9323.432343234323
+H568,Pune,Suburban,Apartment,1,1.0,2243.0,14,No,Semi-Furnished,11.0,103.4,4609.897458760588
+H071,Nagpur,Urban,Villa,3,3.0,1415.0,16,No,Furnished,10.0,99.9,7060.070671378092
+H140,Pune,Suburban,Row House,3,2.0,1111.0,23,Yes,Semi-Furnished,1.0,76.7,6903.690369036904
+H706,Pune,Suburban,Row House,2,1.0,2704.0,30,Yes,Unfurnished,10.0,123.1,4552.514792899408
+H008,Nagpur,Urban,Row House,4,4.0,1077.0,29,Yes,Semi-Furnished,17.0,69.1,6415.970287836582
+H743,Nashik,Urban,Villa,3,2.0,2447.0,14,No,Unfurnished,5.0,129.4,5288.107887208827
+H506,Nagpur,Suburban,Row House,1,1.0,1626.0,1,Yes,Unfurnished,8.0,84.8,5215.252152521525
+H679,Pune,Suburban,Apartment,1,1.0,2333.0,5,Yes,Furnished,13.0,103.8,4449.207029575654
+H094,Pune,Urban,Row House,3,3.0,2814.0,3,Yes,Semi-Furnished,8.0,144.2,5124.378109452736
+H491,Pune,Urban,Row House,1,1.0,2450.0,16,Yes,Furnished,5.0,116.8,4767.34693877551
+H816,Mumbai,Urban,Apartment,2,2.0,2324.0,16,Yes,Unfurnished,15.0,127.8,5499.139414802065
+H080,Nashik,Urban,Apartment,1,1.0,2901.0,11,Yes,Unfurnished,8.0,116.6,4019.303688383316
+H479,Nashik,Suburban,Apartment,2,1.0,966.0,18,Yes,Semi-Furnished,25.0,48.3,5000.0
+H343,Nashik,Urban,Apartment,1,1.0,1855.0,12,Yes,Semi-Furnished,19.0,80.3,4328.840970350404
+H050,Nagpur,Suburban,Apartment,4,4.0,1187.0,1,Yes,Semi-Furnished,18.0,65.7,5534.962089300759
+H251,Nashik,Urban,Villa,2,2.0,1566.0,26,No,Semi-Furnished,9.0,101.5,6481.481481481482
+H148,Pune,Urban,Apartment,2,1.0,708.0,13,No,Semi-Furnished,3.0,55.5,7838.983050847458
+H391,Mumbai,Urban,Apartment,1,1.0,1999.0,2,No,Furnished,19.0,102.1,5107.553776888444
+H847,Pune,Urban,Row House,2,1.0,548.0,24,Yes,Unfurnished,9.0,56.4,10291.970802919708
+H058,Nashik,Suburban,Row House,2,2.0,524.0,21,Yes,Semi-Furnished,14.0,41.4,7900.763358778626
+H480,Pune,Urban,Villa,2,2.0,1804.0,6,No,Unfurnished,21.0,190.10000000000002,10537.694013303771
+H489,Pune,Suburban,Row House,2,2.0,2720.0,12,Yes,Furnished,4.0,135.7,4988.970588235294
+H441,Mumbai,Urban,Row House,3,2.0,1744.6548780487806,12,No,Unfurnished,24.0,70.9,4063.840986092015
+H056,Pune,Suburban,Villa,4,4.0,2957.0,6,No,Unfurnished,18.0,163.2,5519.107203246533
+H478,Nashik,Suburban,Apartment,2,2.0,2543.0,5,Yes,Semi-Furnished,4.0,108.0,4246.952418403461
+H834,Nashik,Urban,Apartment,3,3.0,1054.0,10,No,Unfurnished,21.0,59.5,5645.1612903225805
+H708,Pune,Suburban,Row House,3,2.0,1929.0,21,No,Furnished,23.0,102.8,5329.186106791083
+H432,Nashik,Urban,Apartment,3,3.0,2041.0,21,No,Semi-Furnished,2.0,94.2,4615.384615384615
+H339,Pune,Rural,Row House,1,1.0,778.0,25,No,Unfurnished,25.0,48.7,6259.640102827763
+H470,Nashik,Suburban,Row House,3,3.0,1744.6548780487806,13,Yes,Semi-Furnished,17.0,80.7,4625.556665410798
+H571,Nashik,Urban,Apartment,4,4.0,2950.0,28,No,Semi-Furnished,9.0,128.8,4366.1016949152545
+H383,Nagpur,Suburban,Apartment,2,1.0,621.0,9,No,Unfurnished,19.0,28.7,4621.578099838969
+H026,Nagpur,Urban,Apartment,3,3.0,2344.0,24,No,Unfurnished,9.0,105.9,4517.918088737201
+H048,Nashik,Rural,Apartment,4,3.0,1744.6548780487806,10,Yes,Furnished,16.0,118.1,6769.247115055951
+H175,Mumbai,Urban,Apartment,1,1.0,911.0,20,No,Unfurnished,5.0,73.0,8013.172338090011
+H492,Nashik,Urban,Apartment,3,2.0,1744.6548780487806,21,No,Semi-Furnished,11.0,56.3,3226.9992597599494
+H060,Pune,Suburban,Row House,3,3.0,1737.0,19,Yes,Unfurnished,3.0,109.8,6321.243523316062
+H390,Pune,Urban,Villa,2,2.0,636.0,12,Yes,Semi-Furnished,17.0,65.3,10267.295597484277
+H154,Pune,Suburban,Row House,1,1.0,1569.0,18,Yes,Semi-Furnished,15.0,73.7,4697.259400892288
+H672,Nagpur,Suburban,Apartment,3,3.0,940.0,26,No,Furnished,25.0,43.3,4606.382978723404
+H640,Mumbai,Rural,Row House,2,2.0,1876.0,16,Yes,Semi-Furnished,19.0,113.8,6066.098081023454
+H162,Nagpur,Urban,Apartment,3,2.0,558.0,28,Yes,Furnished,10.0,39.1,7007.1684587813625
+H245,Nashik,Suburban,Row House,3,2.0,669.0,16,Yes,Unfurnished,2.0,60.4,9028.400597907324
+H760,Nashik,Urban,Villa,2,1.0,1587.0,8,No,Unfurnished,10.0,93.2,5872.715816005041
+H159,Nagpur,Rural,Villa,3,3.0,595.0,17,No,Semi-Furnished,7.0,60.5,10168.067226890757
+H750,Mumbai,Suburban,Apartment,2,1.0,918.0,21,No,Semi-Furnished,18.0,69.8,7603.485838779957
+H327,Mumbai,Urban,Apartment,1,1.0,2986.0,11,No,Unfurnished,6.0,146.9,4919.624916275954
+H467,Nagpur,Rural,Apartment,4,3.0,587.0,26,Yes,Unfurnished,3.0,48.1,8194.207836456559
+H371,Mumbai,Urban,Apartment,1,1.0,2902.0,3,No,Furnished,9.0,139.1,4793.246037215713
+H411,Mumbai,Suburban,Apartment,2,2.0,1651.0,14,Yes,Semi-Furnished,2.0,102.4,6202.301635372502
+H607,Nagpur,Urban,Apartment,3,2.0,2422.0,5,No,Furnished,9.0,114.4,4723.3691164327
+H592,Nagpur,Urban,Row House,2,1.0,1021.0,11,Yes,Furnished,10.0,63.0,6170.421155729677
+H670,Mumbai,Urban,Row House,3,3.0,2488.0,5,No,Furnished,7.0,146.2,5876.2057877813495
+H180,Mumbai,Suburban,Apartment,3,2.0,694.0,13,No,Unfurnished,22.0,60.7,8746.397694524496
+H693,Nashik,Urban,Villa,4,4.0,947.0,29,No,Unfurnished,23.0,78.7,8310.454065469905
+H769,Mumbai,Rural,Villa,3,2.0,1805.0,4,No,Unfurnished,8.0,139.6,7734.072022160665
+H055,Mumbai,Urban,Row House,4,3.0,2478.0,23,Yes,Semi-Furnished,7.0,190.10000000000002,7671.509281678775
+H805,Nashik,Rural,Apartment,1,1.0,842.0,22,No,Furnished,13.0,40.7,4833.72921615202
+H448,Mumbai,Urban,Villa,2,1.0,1152.0,15,No,Furnished,23.0,99.6,8645.833333333334
+H169,Nagpur,Urban,Apartment,1,1.0,1653.0,7,Yes,Semi-Furnished,9.0,77.5,4688.445251058682
+H657,Nagpur,Urban,Row House,1,1.0,1935.0,17,No,Semi-Furnished,11.0,94.1,4863.049095607235
+H645,Nashik,Suburban,Apartment,1,1.0,2581.0,24,No,Semi-Furnished,24.0,100.3,3886.0906625339017
+H563,Nagpur,Urban,Apartment,4,4.0,1214.0,27,Yes,Furnished,23.0,66.0,5436.5733113673805
+H451,Mumbai,Urban,Villa,1,1.0,1743.0,3,No,Furnished,1.0,130.0,7458.4050487664945
+H025,Nagpur,Urban,Apartment,2,2.0,1328.0,8,Yes,Semi-Furnished,15.0,66.7,5022.590361445783
+H299,Mumbai,Suburban,Apartment,1,1.0,1879.0,3,No,Unfurnished,23.0,93.4,4970.729111229377
+H734,Mumbai,Urban,Apartment,4,3.0,562.0,13,No,Furnished,1.0,74.3,13220.640569395018
+H703,Nagpur,Urban,Apartment,2,2.0,1311.0,3,Yes,Unfurnished,10.0,75.6,5766.590389016018
+H019,Nagpur,Suburban,Apartment,2,1.0,2550.0,18,Yes,Furnished,7.0,103.6,4062.7450980392155
+H699,Pune,Suburban,Apartment,2,2.0,2986.0,11,Yes,Semi-Furnished,12.0,132.3,4430.676490288011
+H313,Pune,Urban,Row House,4,4.0,2395.0,27,No,Furnished,7.0,134.1,5599.1649269311065
+H255,Nashik,Urban,Row House,2,2.0,2034.0,0,No,Unfurnished,23.0,101.8,5004.916420845624
+H226,Nashik,Urban,Villa,2,2.0,1384.0,15,No,Unfurnished,13.0,85.1,6148.843930635838
+H088,Nagpur,Suburban,Apartment,1,1.0,2029.0,5,Yes,Semi-Furnished,17.0,88.7,4371.61163134549
+H823,Mumbai,Rural,Apartment,3,2.0,1925.0,24,Yes,Semi-Furnished,19.0,109.5,5688.311688311688
+H420,Mumbai,Suburban,Apartment,1,1.0,2394.0,10,No,Furnished,13.0,122.7,5125.31328320802
+H527,Nagpur,Rural,Row House,4,3.0,1744.6548780487806,12,No,Furnished,11.0,99.3,5691.6700975872645
+H223,Nashik,Suburban,Apartment,3,2.0,917.0,30,Yes,Semi-Furnished,13.0,45.4,4950.92693565976
+H590,Nagpur,Urban,Apartment,2,2.0,2628.0,21,Yes,Furnished,22.0,108.0,4109.58904109589
+H841,Mumbai,Rural,Apartment,3,2.0,2661.0,20,Yes,Furnished,5.0,137.9,5182.262307403232
+H425,Mumbai,Suburban,Apartment,4,4.0,717.0,11,Yes,Semi-Furnished,9.0,86.9,12119.944211994421
+H219,Mumbai,Urban,Row House,3,3.0,2919.0,7,No,Unfurnished,16.0,161.3,5525.865022267901
+H712,Pune,Suburban,Row House,3,3.0,1724.0,24,Yes,Unfurnished,23.0,99.3,5759.860788863109
+H476,Nashik,Suburban,Row House,3,2.0,1190.0,11,No,Semi-Furnished,1.0,78.5,6596.638655462185
+H524,Mumbai,Suburban,Row House,4,3.0,1146.0,11,No,Semi-Furnished,13.0,107.6,9389.179755671903
+H853,Mumbai,Suburban,Row House,3,3.0,1990.0,26,Yes,Furnished,4.0,130.6,6562.814070351758
+H443,Nagpur,Urban,Apartment,1,1.0,1873.0,16,No,Furnished,22.0,68.0,3630.539241857982
+H553,Nagpur,Suburban,Row House,1,1.0,2983.0,9,Yes,Furnished,9.0,127.7,4280.9252430439155
+H194,Mumbai,Suburban,Apartment,4,4.0,2194.0,19,Yes,Furnished,23.0,126.8,5779.398359161349
+H287,Nashik,Suburban,Row House,3,2.0,2914.0,14,Yes,Semi-Furnished,22.0,133.2,4571.036376115305
+H067,Pune,Urban,Villa,4,3.0,2933.0,29,Yes,Unfurnished,6.0,161.5,5506.307534947153
+H454,Nagpur,Suburban,Apartment,3,2.0,2488.0,30,No,Semi-Furnished,1.0,109.5,4401.12540192926
+H829,Mumbai,Rural,Apartment,3,3.0,1740.0,11,No,Unfurnished,6.0,108.7,6247.126436781609
+H072,Nagpur,Suburban,Apartment,1,1.0,1483.0,5,No,Furnished,6.0,65.8,4436.952124072825
+H430,Nashik,Suburban,Row House,2,1.0,547.0,25,No,Furnished,19.0,40.1,7330.895795246801
+H413,Nagpur,Urban,Villa,1,1.0,1744.6548780487806,17,No,Unfurnished,8.0,113.9,6528.51182391933
+H083,Pune,Urban,Apartment,1,1.0,2178.0,6,Yes,Furnished,15.0,102.9,4724.517906336088
+H808,Nagpur,Urban,Apartment,4,3.0,2812.0,19,Yes,Unfurnished,15.0,123.4,4388.3357041251775
+H367,Mumbai,Rural,Villa,3,3.0,1318.0,25,Yes,Semi-Furnished,16.0,110.8,8406.676783004552
+H736,Nashik,Rural,Apartment,1,1.0,1089.0,0,No,Semi-Furnished,4.0,59.5,5463.728191000918
+H016,Mumbai,Urban,Villa,2,2.0,1598.0,13,No,Semi-Furnished,8.0,121.0,7571.964956195244
+H814,Mumbai,Urban,Apartment,2,2.0,724.0,28,No,Furnished,20.0,58.2,8038.674033149171
+H538,Nashik,Urban,Apartment,3,2.0,1178.0,25,Yes,Unfurnished,10.0,59.2,5025.466893039049
+H407,Nagpur,Urban,Apartment,1,1.0,2642.0,11,Yes,Semi-Furnished,2.0,110.3,4174.867524602574
+H452,Nagpur,Suburban,Apartment,4,4.0,1346.0,9,No,Semi-Furnished,22.0,74.2,5512.630014858841
+H256,Nagpur,Rural,Apartment,3,2.0,2671.0,3,Yes,Semi-Furnished,24.0,115.7,4331.710969674279
+H742,Nashik,Suburban,Row House,3,2.0,2669.0,8,No,Semi-Furnished,16.0,124.4,4660.921693518171
+H136,Nagpur,Suburban,Row House,2,2.0,2861.0,24,No,Unfurnished,2.0,123.3,4309.681929395317
+H791,Nashik,Urban,Apartment,1,1.0,2306.0,9,No,Furnished,22.0,93.1,4037.2940156114482
+H417,Pune,Suburban,Villa,4,4.0,1246.0,1,Yes,Furnished,21.0,108.2,8683.788121990368
+H030,Nashik,Suburban,Row House,3,2.0,1012.0,17,No,Furnished,7.0,73.4,7252.964426877471
+H182,Mumbai,Urban,Apartment,1,1.0,1367.0,21,Yes,Semi-Furnished,12.0,84.7,6196.049743964887
+H228,Nagpur,Urban,Row House,1,1.0,2778.0,14,Yes,Furnished,25.0,120.3,4330.453563714903
+H405,Nashik,Urban,Apartment,2,1.0,1810.0,10,Yes,Furnished,1.0,78.8,4353.591160220994
+H365,Nagpur,Rural,Row House,1,1.0,1744.6548780487806,23,No,Semi-Furnished,25.0,61.2,3507.8570994193415
+H827,Mumbai,Suburban,Apartment,1,1.0,2908.0,21,Yes,Semi-Furnished,17.0,131.3,4515.130674002751
+H460,Nagpur,Urban,Villa,4,3.0,626.0,9,No,Semi-Furnished,3.0,67.6,10798.722044728433
+H105,Mumbai,Rural,Villa,1,1.0,1478.0,0,Yes,Unfurnished,4.0,115.2,7794.316644113667
+H469,Mumbai,Urban,Row House,1,1.0,2332.0,2,Yes,Unfurnished,5.0,132.0,5660.377358490566
+H322,Nashik,Rural,Apartment,2,2.0,953.0,24,Yes,Semi-Furnished,13.0,54.3,5697.796432318993
+H269,Nagpur,Urban,Apartment,2,1.0,1373.0,19,No,Semi-Furnished,12.0,67.1,4887.108521485797
+H846,Pune,Urban,Apartment,4,3.0,829.0,19,Yes,Furnished,2.0,71.6,8636.911942098914
+H765,Nashik,Urban,Villa,4,4.0,2940.0,21,Yes,Unfurnished,4.0,155.8,5299.3197278911575
+H796,Nagpur,Urban,Apartment,3,2.0,2636.0,19,No,Semi-Furnished,7.0,115.7,4389.226100151745
+H393,Nashik,Rural,Villa,1,1.0,2414.0,15,Yes,Semi-Furnished,15.0,123.0,5095.277547638774
+H566,Nashik,Rural,Row House,4,3.0,953.0,13,No,Unfurnished,13.0,69.2,7261.280167890871
+H564,Mumbai,Urban,Row House,4,3.0,720.0,15,No,Unfurnished,11.0,90.6,12583.333333333334
+H242,Pune,Urban,Apartment,4,4.0,1744.6548780487806,18,Yes,Furnished,12.0,58.2,3335.9033200360404
+H431,Nashik,Rural,Apartment,1,1.0,582.0,30,No,Semi-Furnished,11.0,27.6,4742.268041237114
+H860,Nashik,Suburban,Row House,2,1.0,1326.0,28,Yes,Furnished,24.0,61.6,4645.550527903469
+H204,Nagpur,Suburban,Row House,1,1.0,630.0,30,No,Furnished,22.0,39.6,6285.714285714285
+H097,Mumbai,Rural,Apartment,3,3.0,2878.0,2,Yes,Unfurnished,13.0,150.0,5211.952744961779
+H468,Pune,Rural,Row House,3,3.0,2765.0,19,Yes,Semi-Furnished,11.0,140.7,5088.607594936708
+H737,Pune,Urban,Apartment,1,1.0,2290.0,5,Yes,Furnished,2.0,109.2,4768.558951965066
+H493,Mumbai,Urban,Villa,1,1.0,2953.0,11,No,Unfurnished,22.0,155.1,5252.285811039621
+H167,Mumbai,Urban,Apartment,1,1.0,2012.0,4,No,Semi-Furnished,14.0,110.0,5467.196819085487
+H572,Nashik,Urban,Row House,4,3.0,1187.0,24,Yes,Semi-Furnished,8.0,83.7,7051.390058972199
+H738,Pune,Urban,Apartment,4,4.0,2068.0,29,Yes,Semi-Furnished,14.0,102.2,4941.972920696325
+H316,Pune,Suburban,Apartment,4,4.0,1981.0,27,No,Semi-Furnished,5.0,106.6,5381.1206461383135
+H362,Pune,Urban,Apartment,4,3.0,863.0,30,Yes,Semi-Furnished,2.0,66.6,7717.265353418307
+H139,Mumbai,Suburban,Apartment,1,1.0,1123.0,22,Yes,Unfurnished,11.0,71.2,6340.160284951024
+H277,Pune,Suburban,Apartment,1,1.0,1744.6548780487806,26,No,Furnished,25.0,108.4,6213.263228383277
+H385,Nashik,Rural,Villa,3,2.0,1356.0,25,Yes,Unfurnished,8.0,89.1,6570.796460176991
+H709,Pune,Rural,Villa,3,3.0,2244.0,1,Yes,Unfurnished,21.0,131.4,5855.614973262032
+H089,Mumbai,Urban,Villa,4,4.0,2676.0,3,No,Furnished,14.0,168.0,6278.026905829596
+H711,Nashik,Urban,Row House,4,4.0,1405.0,3,No,Unfurnished,3.0,96.1,6839.857651245552
+H281,Nashik,Urban,Apartment,4,4.0,898.0,4,Yes,Semi-Furnished,8.0,72.0,8017.817371937639
+H461,Pune,Urban,Row House,2,2.0,2662.0,5,No,Semi-Furnished,1.0,141.9,5330.578512396694
+H557,Nashik,Suburban,Row House,4,3.0,2966.0,25,Yes,Semi-Furnished,13.0,138.8,4679.7033041132845
+H779,Pune,Urban,Row House,2,2.0,2188.0,1,No,Unfurnished,20.0,116.8,5338.208409506398
+H810,Pune,Suburban,Row House,3,3.0,1683.0,13,Yes,Semi-Furnished,8.0,101.4,6024.955436720143
+H203,Nashik,Suburban,Row House,3,3.0,761.0,9,No,Furnished,13.0,63.1,8291.721419185282
+H403,Nashik,Urban,Apartment,1,1.0,2791.0,3,No,Furnished,9.0,122.3,4381.9419562880685
+H341,Nagpur,Urban,Row House,3,3.0,1763.0,3,No,Semi-Furnished,21.0,86.7,4917.7538287010775
+H366,Pune,Suburban,Apartment,3,2.0,1524.0,30,Yes,Unfurnished,9.0,79.4,5209.97375328084
+H024,Nagpur,Suburban,Row House,3,2.0,799.0,26,Yes,Semi-Furnished,6.0,53.4,6683.354192740926
+H346,Mumbai,Suburban,Apartment,1,1.0,1863.0,27,Yes,Furnished,10.0,95.9,5147.611379495437
+H833,Pune,Suburban,Row House,2,2.0,1744.6548780487806,26,No,Furnished,5.0,95.4,5468.130184388973
+H335,Pune,Urban,Row House,1,1.0,854.0,5,Yes,Semi-Furnished,11.0,60.9,7131.147540983607
+H311,Nashik,Rural,Apartment,3,3.0,2529.0,20,Yes,Furnished,23.0,110.3,4361.407671016212
+H807,Pune,Urban,Villa,1,1.0,2964.0,29,Yes,Semi-Furnished,6.0,136.4,4601.889338731444
+H354,Nashik,Urban,Row House,2,2.0,2151.0,24,No,Unfurnished,10.0,190.10000000000002,8837.74988377499
+H851,Mumbai,Urban,Apartment,4,3.0,506.0,14,Yes,Semi-Furnished,14.0,64.7,12786.561264822134
+H241,Nashik,Suburban,Apartment,3,3.0,2549.0,16,Yes,Unfurnished,25.0,107.9,4233.032561788937
+H319,Nashik,Urban,Villa,1,1.0,1869.0,8,No,Semi-Furnished,13.0,95.3,5098.983413590156
+H664,Pune,Urban,Apartment,4,3.0,1721.0,6,No,Furnished,21.0,88.7,5153.98024404416
+H263,Mumbai,Suburban,Apartment,3,3.0,1384.0,9,Yes,Unfurnished,10.0,106.0,7658.959537572255
+H099,Nashik,Suburban,Apartment,2,2.0,1525.0,14,No,Unfurnished,9.0,71.4,4681.9672131147545
+H668,Mumbai,Suburban,Row House,1,1.0,2651.0,22,No,Semi-Furnished,10.0,135.4,5107.506601282535
+H802,Mumbai,Urban,Apartment,1,1.0,1114.0,19,Yes,Furnished,11.0,75.6,6786.355475763015
+H090,Pune,Urban,Row House,1,1.0,2734.0,20,No,Semi-Furnished,11.0,125.2,4579.370885149963
+H516,Pune,Suburban,Row House,3,2.0,611.0,7,Yes,Semi-Furnished,5.0,67.3,11014.729950900164
+H332,Mumbai,Urban,Apartment,2,1.0,612.0,21,Yes,Semi-Furnished,15.0,58.1,9493.464052287582
+H825,Nagpur,Urban,Row House,2,1.0,1184.0,14,Yes,Furnished,24.0,64.5,5447.635135135135
+H434,Nashik,Urban,Apartment,4,4.0,512.0,3,Yes,Semi-Furnished,4.0,62.6,12226.5625
+H820,Pune,Urban,Villa,3,2.0,2058.0,19,Yes,Furnished,11.0,123.5,6000.971817298348
+H654,Mumbai,Suburban,Row House,1,1.0,2174.0,17,No,Unfurnished,1.0,116.9,5377.184912603496
+H487,Mumbai,Suburban,Apartment,3,3.0,1378.0,4,No,Semi-Furnished,4.0,105.7,7670.537010159652
+H574,Pune,Rural,Apartment,4,4.0,1852.0,7,No,Semi-Furnished,19.0,96.0,5183.585313174946
+H749,Nashik,Rural,Villa,2,1.0,668.0,10,No,Semi-Furnished,10.0,68.4,10239.520958083835
+H674,Pune,Urban,Apartment,1,1.0,2977.0,26,No,Furnished,8.0,122.4,4111.521666106819
+H261,Mumbai,Rural,Row House,4,3.0,614.0,27,Yes,Semi-Furnished,1.0,80.5,13110.749185667752
+H197,Pune,Urban,Apartment,3,3.0,2692.0,30,Yes,Semi-Furnished,25.0,112.1,4164.190193164934
+H141,Pune,Urban,Apartment,4,4.0,1744.6548780487806,14,No,Semi-Furnished,7.0,95.6,5479.593769681193
+H123,Mumbai,Rural,Apartment,1,1.0,2073.0,19,No,Furnished,24.0,101.3,4886.637723106609
+H495,Pune,Urban,Row House,2,2.0,870.0,15,No,Semi-Furnished,16.0,62.7,7206.896551724138
+H111,Nagpur,Urban,Apartment,4,3.0,1744.6548780487806,3,Yes,Semi-Furnished,21.0,59.7,3421.8802097276907
+H085,Nashik,Urban,Row House,4,4.0,2841.0,3,Yes,Furnished,19.0,138.0,4857.444561774023
+H600,Mumbai,Suburban,Apartment,2,2.0,2732.0,16,Yes,Semi-Furnished,5.0,141.0,5161.054172767203
+H514,Mumbai,Rural,Apartment,4,4.0,2704.0,3,No,Semi-Furnished,22.0,147.9,5469.674556213018
+H483,Nashik,Suburban,Apartment,2,1.0,1953.0,7,No,Furnished,21.0,89.4,4577.572964669739
+H614,Mumbai,Urban,Villa,2,2.0,1904.0,1,No,Unfurnished,6.0,134.3,7053.571428571429
+H075,Mumbai,Urban,Apartment,1,1.0,2108.0,18,No,Semi-Furnished,23.0,102.3,4852.941176470588
+H854,Nagpur,Urban,Villa,3,3.0,1119.0,11,No,Furnished,1.0,90.3,8069.70509383378
+H659,Nashik,Suburban,Apartment,2,2.0,986.0,17,Yes,Semi-Furnished,14.0,54.3,5507.09939148073
+H274,Nashik,Urban,Row House,2,2.0,2481.0,20,No,Unfurnished,14.0,117.2,4723.901652559452
+H397,Nashik,Rural,Row House,4,4.0,1525.0,17,Yes,Furnished,1.0,103.0,6754.098360655737
+H155,Pune,Suburban,Villa,2,2.0,2589.0,0,Yes,Semi-Furnished,22.0,136.9,5287.755890305137
+H192,Nashik,Suburban,Row House,4,3.0,1275.0,25,No,Unfurnished,13.0,78.1,6125.490196078431
+H821,Nagpur,Suburban,Row House,2,1.0,1364.0,26,No,Semi-Furnished,13.0,67.8,4970.674486803519
+H188,Pune,Urban,Apartment,2,2.0,588.0,16,No,Unfurnished,7.0,60.3,10255.102040816326
+H051,Nagpur,Urban,Villa,4,4.0,2619.0,17,Yes,Semi-Furnished,17.0,141.2,5391.370752195494
+H039,Mumbai,Suburban,Row House,3,2.0,1381.0,11,Yes,Unfurnished,24.0,102.8,7443.881245474294
+H787,Pune,Rural,Row House,2,2.0,2810.0,5,No,Unfurnished,10.0,135.0,4804.270462633452
+H209,Nagpur,Suburban,Apartment,3,2.0,2819.0,30,No,Unfurnished,15.0,117.5,4168.14473217453
+H376,Mumbai,Rural,Villa,2,1.0,1105.0,5,Yes,Semi-Furnished,16.0,102.1,9239.819004524887
+H464,Mumbai,Rural,Apartment,3,2.0,1759.0,24,Yes,Furnished,12.0,109.9,6247.868106878908
+H471,Mumbai,Rural,Apartment,1,1.0,2451.0,26,Yes,Unfurnished,24.0,115.3,4704.202366381069
+H518,Pune,Rural,Apartment,1,1.0,2758.0,25,Yes,Semi-Furnished,20.0,117.9,4274.836838288615
+H076,Nashik,Urban,Row House,1,1.0,2375.0,7,No,Semi-Furnished,9.0,109.2,4597.894736842105
+H249,Nagpur,Urban,Apartment,4,3.0,1333.0,22,Yes,Furnished,8.0,74.2,5566.391597899475
+H560,Pune,Suburban,Villa,2,2.0,2006.0,8,Yes,Semi-Furnished,8.0,122.8,6121.635094715853
+H303,Nashik,Suburban,Row House,2,2.0,2071.0,8,No,Semi-Furnished,7.0,108.2,5224.529212940608
+H583,Nashik,Urban,Apartment,3,2.0,1914.0,28,No,Unfurnished,9.0,81.6,4263.322884012538
+H667,Mumbai,Rural,Row House,3,3.0,710.0,29,No,Semi-Furnished,12.0,79.2,11154.929577464789
+H850,Mumbai,Suburban,Apartment,4,4.0,1744.6548780487806,23,Yes,Furnished,13.0,142.6,8173.53631335291
+H012,Mumbai,Urban,Apartment,3,3.0,2656.0,3,No,Semi-Furnished,13.0,143.7,5410.39156626506
+H486,Nagpur,Rural,Row House,1,1.0,1712.0,3,Yes,Furnished,17.0,77.9,4550.2336448598135
+H463,Pune,Urban,Villa,2,1.0,1657.0,28,Yes,Semi-Furnished,10.0,108.7,6560.04828002414
+H848,Pune,Suburban,Apartment,3,3.0,1851.0,21,No,Furnished,17.0,90.4,4883.846569421934
+H282,Nashik,Suburban,Villa,3,2.0,530.0,18,Yes,Unfurnished,4.0,64.0,12075.471698113208
+H254,Pune,Urban,Row House,3,2.0,1669.0,3,Yes,Furnished,8.0,97.0,5811.863391252246
+H647,Pune,Urban,Row House,4,4.0,2090.0,6,Yes,Unfurnished,22.0,121.2,5799.043062200957
+H819,Pune,Urban,Apartment,1,1.0,2205.0,16,No,Semi-Furnished,5.0,98.4,4462.585034013606
+H578,Nagpur,Urban,Apartment,1,1.0,1284.0,30,Yes,Semi-Furnished,13.0,53.4,4158.878504672897
+H220,Pune,Suburban,Apartment,3,3.0,1951.0,19,Yes,Furnished,3.0,110.9,5684.264479753972
+H426,Nagpur,Suburban,Apartment,3,2.0,1217.0,13,No,Furnished,2.0,65.2,5357.436318816763
+H370,Mumbai,Urban,Apartment,1,1.0,2778.0,1,No,Unfurnished,6.0,142.5,5129.589632829374
+H624,Pune,Urban,Apartment,1,1.0,1918.0,21,Yes,Unfurnished,16.0,87.0,4535.974973931178
+H070,Pune,Urban,Apartment,1,1.0,2217.0,2,No,Furnished,10.0,101.9,4596.301308073974
+H581,Nashik,Suburban,Villa,3,3.0,560.0,26,Yes,Semi-Furnished,4.0,62.7,11196.42857142857
+H022,Pune,Urban,Villa,4,4.0,968.0,12,No,Furnished,10.0,87.6,9049.586776859504
+H078,Mumbai,Urban,Villa,3,2.0,1190.0,13,No,Unfurnished,13.0,99.6,8369.747899159664
+H548,Mumbai,Urban,Row House,4,4.0,2743.0,13,Yes,Semi-Furnished,5.0,164.0,5978.855267954794
+H845,Mumbai,Suburban,Apartment,4,4.0,1769.0,0,No,Semi-Furnished,22.0,116.0,6557.377049180328
+H126,Pune,Urban,Villa,3,3.0,1221.0,4,Yes,Furnished,23.0,190.10000000000002,15569.205569205573
+H229,Nashik,Urban,Apartment,4,3.0,2842.0,14,No,Furnished,13.0,119.8,4215.341308937368
+H043,Nashik,Rural,Apartment,4,4.0,1349.0,23,Yes,Furnished,22.0,67.1,4974.054855448479
+H517,Nashik,Urban,Row House,2,2.0,1479.0,23,Yes,Unfurnished,15.0,73.1,4942.528735632183
+H573,Nashik,Suburban,Row House,2,2.0,1516.0,18,No,Semi-Furnished,10.0,78.4,5171.503957783641
+H577,Mumbai,Urban,Row House,2,1.0,2240.0,9,Yes,Semi-Furnished,6.0,130.4,5821.428571428572
+H718,Nashik,Suburban,Villa,2,2.0,2986.0,9,No,Unfurnished,3.0,153.0,5123.911587407903
+H622,Pune,Urban,Row House,2,2.0,2449.0,6,No,Furnished,19.0,122.3,4993.875051041241
+H375,Nashik,Urban,Apartment,3,2.0,2634.0,3,Yes,Furnished,13.0,118.5,4498.861047835991
+H206,Pune,Suburban,Apartment,1,1.0,1032.0,26,Yes,Semi-Furnished,16.0,54.8,5310.077519379845
+H007,Pune,Urban,Row House,2,2.0,1608.0,21,No,Furnished,13.0,85.9,5342.039800995025
+H494,Pune,Urban,Apartment,1,1.0,1402.0,17,Yes,Semi-Furnished,14.0,70.1,4999.999999999999
+H643,Nashik,Suburban,Apartment,1,1.0,2516.0,7,Yes,Unfurnished,13.0,105.6,4197.138314785374
+H842,Pune,Rural,Apartment,1,1.0,816.0,15,Yes,Unfurnished,22.0,42.2,5171.568627450981
+H690,Mumbai,Urban,Villa,2,1.0,1744.6548780487806,15,Yes,Semi-Furnished,20.0,69.9,4006.5230596309148
+H751,Mumbai,Suburban,Row House,3,3.0,571.0,27,No,Furnished,24.0,75.2,13169.877408056042
+H260,Nashik,Urban,Apartment,1,1.0,2447.0,1,No,Unfurnished,6.0,107.4,4389.047813649367
+H283,Pune,Urban,Apartment,1,1.0,641.0,7,No,Semi-Furnished,18.0,36.6,5709.8283931357255
+H635,Nashik,Urban,Row House,4,4.0,584.0,1,No,Furnished,2.0,67.9,11626.712328767126
+H591,Mumbai,Suburban,Apartment,4,4.0,1747.0,28,No,Unfurnished,23.0,107.9,6176.302232398397
+H793,Mumbai,Urban,Apartment,1,1.0,2832.0,16,No,Furnished,9.0,134.4,4745.762711864407
+H456,Nagpur,Rural,Apartment,4,3.0,1632.0,15,No,Semi-Furnished,15.0,88.2,5404.411764705882
+H435,Nashik,Urban,Apartment,2,2.0,1940.0,5,Yes,Semi-Furnished,12.0,88.1,4541.237113402062
+H300,Nagpur,Urban,Apartment,1,1.0,2143.0,4,Yes,Furnished,23.0,84.4,3938.404106392907
+H437,Pune,Urban,Apartment,4,4.0,1656.0,21,Yes,Furnished,1.0,107.3,6479.468599033817
+H786,Nagpur,Suburban,Apartment,4,3.0,1376.0,12,No,Furnished,16.0,68.8,5000.0
+H439,Nashik,Suburban,Row House,2,1.0,1125.0,13,No,Semi-Furnished,10.0,71.2,6328.888888888889
+H326,Nashik,Urban,Apartment,3,3.0,1252.0,28,Yes,Semi-Furnished,2.0,68.2,5447.284345047923
+H404,Nagpur,Suburban,Villa,3,2.0,1744.6548780487806,20,No,Furnished,17.0,139.2,7978.655363385167
+H266,Pune,Urban,Apartment,2,1.0,1915.0,9,Yes,Semi-Furnished,10.0,97.0,5065.274151436031
+H565,Nagpur,Urban,Row House,4,3.0,2497.0,9,No,Furnished,7.0,124.9,5002.0024028834605
+H603,Nashik,Urban,Apartment,1,1.0,2253.0,12,Yes,Semi-Furnished,5.0,100.8,4474.034620505992
+H824,Pune,Urban,Row House,2,2.0,770.0,22,Yes,Unfurnished,4.0,64.3,8350.64935064935
+H279,Mumbai,Rural,Apartment,4,3.0,2373.0,22,Yes,Semi-Furnished,19.0,132.8,5596.29161399073
+H656,Pune,Urban,Apartment,3,3.0,2335.0,29,No,Unfurnished,9.0,113.7,4869.379014989293
+H683,Nagpur,Suburban,Villa,1,1.0,1433.0,4,Yes,Furnished,10.0,85.1,5938.590369853454
+H554,Mumbai,Suburban,Apartment,3,2.0,1559.0,17,No,Furnished,25.0,98.5,6318.152661962797
+H676,Mumbai,Urban,Villa,3,3.0,1781.0,8,Yes,Unfurnished,4.0,138.4,7770.915216170691
+H798,Nagpur,Rural,Villa,1,1.0,1744.6548780487806,12,No,Semi-Furnished,11.0,121.8,6981.323442962022
+H232,Mumbai,Urban,Apartment,1,1.0,2362.0,0,No,Semi-Furnished,4.0,131.1,5550.381033022862
+H246,Mumbai,Urban,Apartment,4,3.0,2684.0,5,No,Semi-Furnished,1.0,160.3,5972.429210134129
+H168,Pune,Urban,Row House,1,1.0,2069.0,27,Yes,Semi-Furnished,3.0,102.1,4934.751087481875
+H503,Pune,Suburban,Apartment,4,4.0,1696.0,4,Yes,Furnished,2.0,106.6,6285.377358490566
+H333,Nashik,Urban,Apartment,1,1.0,1611.0,14,Yes,Semi-Furnished,13.0,62.0,3848.5412787088767
+H427,Nagpur,Urban,Row House,3,3.0,2091.0,26,No,Unfurnished,16.0,93.2,4457.197513151602
+H542,Mumbai,Urban,Apartment,4,3.0,2280.0,16,No,Unfurnished,12.0,135.1,5925.438596491228
+H163,Nashik,Urban,Apartment,1,1.0,2067.0,15,No,Furnished,13.0,85.3,4126.753749395259
+H150,Mumbai,Suburban,Villa,1,1.0,981.0,12,Yes,Semi-Furnished,25.0,87.4,8909.27624872579
+H227,Mumbai,Urban,Apartment,3,3.0,2269.0,3,No,Furnished,23.0,132.0,5817.540766857646
+H095,Mumbai,Urban,Villa,4,3.0,1114.0,6,No,Furnished,24.0,116.5,10457.809694793537
+H222,Nagpur,Suburban,Apartment,3,2.0,1152.0,18,Yes,Unfurnished,18.0,55.3,4800.347222222223
+H598,Nagpur,Urban,Row House,3,3.0,699.0,4,Yes,Unfurnished,5.0,57.7,8254.649499284693
+H474,Pune,Urban,Apartment,4,4.0,2974.0,7,No,Furnished,15.0,142.4,4788.164088769334
+H602,Nagpur,Urban,Row House,1,1.0,977.0,6,Yes,Semi-Furnished,3.0,59.6,6100.307062436029
+H784,Mumbai,Suburban,Row House,3,3.0,1718.0,5,Yes,Furnished,12.0,112.1,6525.029103608847
+H035,Pune,Urban,Villa,4,3.0,1361.0,22,Yes,Furnished,13.0,103.2,7582.659808963997
+H218,Nashik,Suburban,Row House,3,2.0,521.0,15,Yes,Unfurnished,20.0,50.6,9712.092130518235
+H073,Mumbai,Suburban,Apartment,2,1.0,2570.0,3,Yes,Unfurnished,18.0,133.8,5206.225680933853
+H221,Pune,Urban,Row House,2,1.0,2847.0,26,Yes,Furnished,23.0,123.6,4341.41201264489
+H214,Mumbai,Rural,Row House,2,2.0,1744.6548780487806,20,No,Furnished,2.0,136.4,7818.165169294088
+H772,Nagpur,Rural,Apartment,4,4.0,1150.0,12,Yes,Semi-Furnished,20.0,67.2,5843.478260869565
+H395,Pune,Rural,Apartment,4,4.0,1345.0,21,No,Furnished,11.0,87.1,6475.836431226766
+H368,Nashik,Urban,Apartment,2,2.0,905.0,24,Yes,Semi-Furnished,5.0,50.4,5569.060773480663
+H013,Pune,Rural,Apartment,3,3.0,2601.0,30,Yes,Unfurnished,13.0,125.5,4825.067281814687
+H761,Mumbai,Suburban,Row House,1,1.0,2431.0,21,No,Unfurnished,18.0,125.8,5174.825174825175
+H344,Mumbai,Urban,Row House,2,2.0,943.0,6,No,Furnished,5.0,93.7,9936.373276776247
+H199,Nashik,Urban,Row House,3,3.0,830.0,19,No,Semi-Furnished,24.0,53.1,6397.590361445783
+H235,Nagpur,Urban,Apartment,1,1.0,1131.0,1,Yes,Furnished,22.0,51.0,4509.2838196286475
+H696,Nashik,Suburban,Villa,2,2.0,3000.0,4,Yes,Semi-Furnished,1.0,148.5,4950.0
+H421,Nagpur,Suburban,Villa,1,1.0,2736.0,14,Yes,Furnished,1.0,128.2,4685.672514619882
+H609,Nashik,Suburban,Villa,1,1.0,1093.0,21,Yes,Semi-Furnished,9.0,75.7,6925.892040256175
+H838,Nashik,Rural,Apartment,1,1.0,1150.0,24,Yes,Unfurnished,15.0,49.8,4330.434782608696
+H298,Nagpur,Urban,Villa,4,4.0,1271.0,6,Yes,Furnished,13.0,94.9,7466.561762391818
+H064,Nagpur,Urban,Row House,3,2.0,2814.0,25,Yes,Furnished,22.0,126.4,4491.82658137882
+H608,Nashik,Suburban,Row House,3,2.0,1994.0,9,No,Unfurnished,15.0,106.4,5336.008024072216
+H014,Nashik,Urban,Apartment,1,1.0,2046.0,9,No,Unfurnished,1.0,88.4,4320.625610948192
+H436,Nashik,Urban,Apartment,3,3.0,2562.0,19,No,Semi-Furnished,20.0,109.8,4285.714285714285
+H018,Pune,Urban,Villa,1,1.0,2287.0,29,No,Semi-Furnished,25.0,190.10000000000002,8312.199387844339
+H741,Pune,Urban,Apartment,1,1.0,1011.0,18,No,Furnished,4.0,61.7,6102.868447082097
+H349,Nagpur,Rural,Apartment,4,4.0,2103.0,17,No,Semi-Furnished,21.0,107.0,5087.969567284831
+H208,Nashik,Suburban,Apartment,3,2.0,2913.0,21,No,Semi-Furnished,11.0,122.7,4212.152420185376
+H091,Nashik,Urban,Villa,1,1.0,1754.0,4,No,Semi-Furnished,19.0,92.8,5290.763968072976
+H308,Pune,Suburban,Row House,4,3.0,1910.0,5,Yes,Unfurnished,2.0,120.9,6329.842931937173
+H342,Pune,Urban,Apartment,1,1.0,1013.0,13,No,Unfurnished,17.0,57.2,5646.594274432379
+H381,Mumbai,Rural,Row House,1,1.0,2216.0,19,No,Semi-Furnished,5.0,113.0,5099.27797833935
+H345,Nagpur,Urban,Villa,2,1.0,1437.0,16,Yes,Semi-Furnished,24.0,78.6,5469.728601252609
+H472,Nashik,Rural,Apartment,3,3.0,776.0,4,No,Semi-Furnished,4.0,58.1,7487.113402061856
+H781,Nashik,Suburban,Apartment,1,1.0,1374.0,5,No,Furnished,17.0,63.8,4643.377001455604
+H552,Mumbai,Rural,Apartment,2,2.0,2484.0,24,Yes,Semi-Furnished,11.0,131.7,5301.932367149758
+H599,Nagpur,Suburban,Apartment,4,3.0,1744.6548780487806,5,Yes,Furnished,1.0,127.3,7296.572038498074
+H694,Mumbai,Urban,Apartment,3,3.0,1432.0,1,No,Semi-Furnished,20.0,95.7,6682.960893854749
+H033,Nashik,Urban,Apartment,3,2.0,1210.0,3,No,Furnished,6.0,76.6,6330.578512396693
+H836,Nashik,Rural,Villa,3,2.0,964.0,6,Yes,Semi-Furnished,20.0,77.2,8008.298755186722
+H658,Mumbai,Suburban,Row House,4,3.0,2838.0,23,Yes,Unfurnished,7.0,160.2,5644.820295983086
+H671,Mumbai,Rural,Apartment,2,2.0,1761.0,12,No,Unfurnished,20.0,101.3,5752.413401476434
+H173,Nashik,Rural,Row House,3,2.0,1324.0,16,Yes,Unfurnished,22.0,77.2,5830.815709969788
+H763,Nashik,Suburban,Apartment,2,2.0,837.0,4,No,Furnished,14.0,52.3,6248.506571087216
+H764,Nagpur,Suburban,Apartment,2,2.0,1182.0,2,No,Semi-Furnished,8.0,56.5,4780.033840947546
+H409,Mumbai,Rural,Row House,3,3.0,1890.0,16,No,Semi-Furnished,16.0,120.2,6359.78835978836
+H747,Pune,Suburban,Apartment,3,3.0,1983.0,11,No,Semi-Furnished,10.0,104.3,5259.7075138678765
+H811,Nashik,Rural,Villa,1,1.0,903.0,29,Yes,Furnished,9.0,65.0,7198.228128460687
+H201,Nashik,Suburban,Apartment,3,3.0,919.0,30,No,Furnished,13.0,60.0,6528.835690968444
+H293,Nashik,Suburban,Villa,1,1.0,2756.0,14,Yes,Semi-Furnished,24.0,128.1,4648.040638606676
+H584,Nashik,Urban,Row House,2,1.0,684.0,4,No,Semi-Furnished,23.0,49.1,7178.362573099415
+H778,Nagpur,Suburban,Apartment,1,1.0,1744.6548780487806,2,Yes,Furnished,22.0,53.1,3043.5818950844287
+H511,Pune,Rural,Apartment,4,3.0,1596.0,13,No,Unfurnished,17.0,98.4,6165.413533834587
+H818,Pune,Urban,Apartment,1,1.0,1594.0,6,No,Furnished,8.0,83.5,5238.393977415308
+H757,Nagpur,Suburban,Apartment,2,1.0,2862.0,20,Yes,Semi-Furnished,20.0,118.0,4122.9909154437455
+H858,Mumbai,Suburban,Row House,1,1.0,2308.0,26,Yes,Unfurnished,23.0,117.1,5073.6568457539
+H490,Mumbai,Suburban,Apartment,2,2.0,651.0,21,Yes,Furnished,11.0,68.6,10537.634408602149
+H783,Nagpur,Suburban,Apartment,2,2.0,1157.0,24,No,Semi-Furnished,16.0,54.5,4710.458081244598
+H134,Nashik,Urban,Apartment,3,3.0,1849.0,24,Yes,Semi-Furnished,5.0,91.8,4964.845862628448
+H061,Nashik,Urban,Row House,1,1.0,1700.0,26,Yes,Unfurnished,21.0,79.1,4652.941176470587
+H691,Pune,Urban,Apartment,1,1.0,1362.0,4,Yes,Furnished,20.0,70.0,5139.500734214391
+H027,Mumbai,Suburban,Apartment,2,1.0,2352.0,20,No,Unfurnished,3.0,118.4,5034.013605442177
+H101,Nashik,Suburban,Apartment,4,3.0,540.0,12,No,Semi-Furnished,8.0,47.0,8703.703703703704
+H532,Nashik,Suburban,Apartment,2,1.0,640.0,13,No,Unfurnished,6.0,38.8,6062.499999999999
+H589,Mumbai,Suburban,Villa,2,2.0,1420.0,28,No,Semi-Furnished,1.0,114.0,8028.169014084507
+H521,Pune,Suburban,Apartment,4,3.0,1581.0,4,Yes,Semi-Furnished,11.0,90.1,5698.924731182796
+H364,Mumbai,Suburban,Apartment,4,4.0,562.0,23,No,Furnished,17.0,65.9,11725.978647686834
+H310,Nashik,Urban,Apartment,2,1.0,1553.0,23,No,Furnished,5.0,76.6,4932.388924661944
+H605,Pune,Urban,Row House,3,2.0,1645.0,28,Yes,Furnished,14.0,92.8,5641.337386018237
+H253,Mumbai,Urban,Apartment,4,3.0,887.0,15,No,Semi-Furnished,3.0,85.4,9627.959413754228
+H545,Pune,Suburban,Apartment,3,3.0,1896.0,2,Yes,Furnished,15.0,108.5,5722.573839662447
+H482,Nashik,Urban,Apartment,3,3.0,1145.0,17,No,Semi-Furnished,21.0,61.8,5397.379912663755
+H442,Nashik,Urban,Row House,1,1.0,2745.0,26,Yes,Furnished,24.0,115.4,4204.007285974499
+H648,Pune,Urban,Villa,2,2.0,2759.0,9,Yes,Unfurnished,1.0,152.0,5509.242479159116
+H477,Nashik,Rural,Villa,1,1.0,2747.0,0,Yes,Unfurnished,18.0,139.5,5078.267200582453
+H023,Pune,Urban,Apartment,3,3.0,1645.0,24,Yes,Semi-Furnished,12.0,85.3,5185.410334346505
+H063,Mumbai,Urban,Row House,1,1.0,813.0,25,Yes,Unfurnished,5.0,78.7,9680.196801968019
+H149,Pune,Urban,Row House,1,1.0,1245.0,26,Yes,Unfurnished,14.0,66.6,5349.397590361445
+H484,Nagpur,Urban,Row House,3,3.0,2737.0,30,Yes,Furnished,18.0,121.6,4442.820606503471
+H728,Nashik,Suburban,Apartment,3,2.0,1924.0,7,No,Semi-Furnished,5.0,97.0,5041.580041580041
+H809,Pune,Urban,Apartment,4,3.0,2073.0,28,No,Furnished,21.0,101.2,4881.813796430294
+H258,Nagpur,Urban,Apartment,1,1.0,1782.0,20,Yes,Unfurnished,8.0,73.7,4135.802469135802
+H053,Nagpur,Rural,Apartment,2,1.0,2962.0,7,Yes,Unfurnished,21.0,116.7,3939.9054692775153
+H243,Nagpur,Urban,Apartment,2,2.0,1329.0,20,Yes,Furnished,9.0,190.10000000000002,14303.987960872839
+H174,Mumbai,Suburban,Row House,4,4.0,2049.0,19,No,Semi-Furnished,10.0,132.8,6481.210346510494
+H036,Mumbai,Urban,Villa,4,4.0,565.0,15,Yes,Semi-Furnished,21.0,92.5,16371.681415929204
+H179,Nashik,Urban,Row House,2,1.0,2749.0,13,No,Unfurnished,14.0,122.1,4441.615132775555
+H680,Mumbai,Suburban,Apartment,3,2.0,2094.0,28,Yes,Semi-Furnished,23.0,113.6,5425.023877745941
+H739,Nagpur,Urban,Apartment,1,1.0,789.0,10,No,Semi-Furnished,15.0,39.6,5019.011406844106
+H121,Pune,Urban,Apartment,3,2.0,2949.0,9,No,Semi-Furnished,25.0,131.9,4472.702611054595
+H276,Mumbai,Suburban,Row House,2,1.0,2153.0,29,No,Semi-Furnished,6.0,123.9,5754.760798885276
+H045,Pune,Urban,Apartment,3,3.0,1006.0,21,Yes,Unfurnished,5.0,67.7,6729.62226640159
+H301,Pune,Urban,Villa,1,1.0,692.0,0,Yes,Unfurnished,17.0,68.4,9884.393063583817
+H077,Nagpur,Urban,Row House,4,4.0,781.0,28,No,Unfurnished,10.0,57.5,7362.355953905249
+H721,Nashik,Suburban,Villa,1,1.0,2439.0,12,No,Furnished,25.0,110.9,4546.945469454695
+H369,Mumbai,Rural,Apartment,3,3.0,1759.0,28,Yes,Semi-Furnished,18.0,103.3,5872.6549175668
+H213,Pune,Urban,Row House,4,3.0,1212.0,3,Yes,Furnished,23.0,79.7,6575.907590759076
+H268,Nagpur,Suburban,Apartment,4,3.0,1744.6548780487806,18,No,Unfurnished,5.0,106.4,6098.627375461077
+H312,Pune,Suburban,Apartment,2,2.0,1634.0,29,No,Furnished,20.0,76.0,4651.162790697675
+H729,Mumbai,Urban,Row House,2,1.0,1866.0,22,Yes,Semi-Furnished,13.0,115.3,6178.992497320472
+H445,Pune,Suburban,Row House,1,1.0,1266.0,23,Yes,Semi-Furnished,8.0,71.6,5655.60821484992
+H504,Mumbai,Suburban,Row House,4,3.0,2587.0,11,No,Unfurnished,10.0,158.4,6122.9223038268265
+H496,Pune,Urban,Apartment,3,2.0,1272.0,14,Yes,Semi-Furnished,21.0,79.2,6226.415094339623
+H034,Nashik,Suburban,Apartment,1,1.0,1720.0,1,Yes,Semi-Furnished,5.0,78.2,4546.511627906977
+H010,Pune,Suburban,Apartment,2,2.0,1292.0,19,Yes,Semi-Furnished,12.0,190.10000000000002,14713.622291021675
+H689,Nashik,Urban,Row House,3,3.0,2359.0,10,No,Semi-Furnished,14.0,114.3,4845.273420941076
+H161,Nagpur,Suburban,Apartment,3,3.0,1162.0,25,No,Furnished,20.0,53.2,4578.313253012048
+H286,Pune,Urban,Apartment,4,3.0,1518.0,15,Yes,Furnished,17.0,94.4,6218.70882740448
+H296,Nashik,Urban,Apartment,1,1.0,2070.0,15,Yes,Unfurnished,15.0,83.4,4028.9855072463774
+H617,Mumbai,Urban,Villa,1,1.0,1521.0,26,Yes,Semi-Furnished,13.0,106.2,6982.248520710059
+H626,Nashik,Rural,Apartment,2,2.0,2299.0,0,No,Furnished,10.0,105.7,4597.651152675076
+H278,Nashik,Urban,Apartment,2,1.0,1930.0,4,Yes,Furnished,21.0,82.1,4253.886010362694
+H812,Nashik,Urban,Apartment,1,1.0,706.0,20,Yes,Semi-Furnished,14.0,39.2,5552.407932011332
+H604,Mumbai,Urban,Apartment,4,3.0,1120.0,3,Yes,Furnished,2.0,100.2,8946.42857142857
+H485,Nagpur,Urban,Row House,2,2.0,2207.0,18,Yes,Unfurnished,13.0,92.5,4191.209787041233
+H497,Mumbai,Suburban,Row House,1,1.0,953.0,1,Yes,Semi-Furnished,16.0,85.4,8961.175236096537
+H183,Mumbai,Urban,Apartment,4,4.0,692.0,29,Yes,Semi-Furnished,7.0,76.1,10997.109826589594
+H849,Nagpur,Rural,Villa,1,1.0,2163.0,30,No,Unfurnished,21.0,93.6,4327.323162274619
+H685,Mumbai,Rural,Row House,1,1.0,722.0,21,Yes,Semi-Furnished,23.0,67.0,9279.7783933518
+H745,Nagpur,Urban,Apartment,4,3.0,2986.0,27,No,Semi-Furnished,8.0,131.2,4393.837910247823
+H037,Nagpur,Urban,Villa,3,2.0,881.0,18,Yes,Unfurnished,11.0,72.4,8217.934165720773
+H157,Pune,Suburban,Row House,1,1.0,2322.0,18,Yes,Furnished,24.0,106.3,4577.950043066322
+H003,Mumbai,Urban,Apartment,2,2.0,2858.0,16,No,Unfurnished,1.0,150.7,5272.9181245626305
+H755,Mumbai,Suburban,Apartment,3,3.0,2769.0,0,No,Semi-Furnished,11.0,151.2,5460.455037919826
+H509,Mumbai,Suburban,Villa,2,2.0,1863.0,8,No,Furnished,19.0,122.7,6586.1513687600645
+H498,Nashik,Suburban,Villa,2,2.0,1059.0,3,Yes,Furnished,20.0,79.4,7497.639282341833
+H309,Pune,Rural,Row House,2,2.0,2295.0,10,Yes,Unfurnished,6.0,122.7,5346.40522875817
+H290,Nashik,Suburban,Row House,2,2.0,837.0,6,No,Unfurnished,6.0,64.8,7741.935483870968
+H561,Nashik,Urban,Villa,1,1.0,2671.0,28,No,Unfurnished,20.0,124.2,4649.943841257956
+H415,Nagpur,Rural,Apartment,1,1.0,2656.0,13,Yes,Unfurnished,13.0,100.1,3768.8253012048194
+H422,Mumbai,Rural,Row House,4,4.0,1975.0,12,No,Semi-Furnished,9.0,129.5,6556.962025316456
+H142,Nagpur,Urban,Apartment,2,2.0,2786.0,3,Yes,Unfurnished,11.0,116.7,4188.801148600143
+H224,Nashik,Suburban,Row House,1,1.0,2554.0,13,No,Unfurnished,21.0,104.7,4099.451840250587
+H184,Nagpur,Urban,Villa,4,3.0,853.0,14,Yes,Unfurnished,12.0,80.2,9402.1101992966
+H837,Nagpur,Suburban,Row House,2,1.0,2011.0,24,Yes,Unfurnished,14.0,88.3,4390.850323222277
+H673,Pune,Urban,Villa,4,3.0,1250.0,27,Yes,Furnished,3.0,102.5,8200.0
+H512,Nashik,Urban,Row House,4,3.0,1639.0,0,Yes,Unfurnished,22.0,97.0,5918.242830994509
+H732,Nashik,Urban,Row House,1,1.0,2556.0,12,No,Furnished,12.0,111.8,4374.021909233177
+H612,Nagpur,Urban,Apartment,1,1.0,2581.0,13,Yes,Furnished,18.0,104.1,4033.320418442464
+H748,Nagpur,Urban,Apartment,1,1.0,852.0,22,No,Semi-Furnished,12.0,32.8,3849.7652582159617
+H118,Nashik,Suburban,Apartment,1,1.0,513.0,6,No,Furnished,15.0,32.7,6374.269005847954
+H002,Mumbai,Urban,Villa,4,4.0,2453.0,10,No,Semi-Furnished,9.0,167.4,6824.29677945373
+H114,Nagpur,Rural,Apartment,4,4.0,1546.0,30,No,Semi-Furnished,19.0,72.9,4715.394566623545
+H852,Nashik,Urban,Apartment,2,1.0,829.0,24,No,Unfurnished,2.0,47.1,5681.544028950543
+H687,Nagpur,Suburban,Villa,4,3.0,918.0,13,Yes,Semi-Furnished,12.0,75.1,8180.827886710239
+H766,Nashik,Urban,Apartment,2,2.0,1395.0,24,No,Furnished,18.0,63.6,4559.139784946236
+H166,Pune,Urban,Apartment,4,4.0,1290.0,19,Yes,Furnished,24.0,81.0,6279.069767441861
+H185,Nagpur,Suburban,Row House,2,2.0,1568.0,24,Yes,Semi-Furnished,19.0,75.2,4795.918367346939
+H678,Nashik,Suburban,Row House,1,1.0,2983.0,13,Yes,Unfurnished,16.0,135.2,4532.34998323835
+H373,Mumbai,Suburban,Apartment,1,1.0,2514.0,1,Yes,Semi-Furnished,1.0,128.4,5107.398568019093
+H275,Nashik,Urban,Villa,4,3.0,1918.0,26,Yes,Unfurnished,15.0,111.6,5818.561001042753
+H705,Mumbai,Rural,Villa,4,3.0,720.0,16,No,Furnished,20.0,100.9,14013.888888888889
+H001,Nashik,Rural,Apartment,4,3.0,1295.0,27,Yes,Semi-Furnished,5.0,82.3,6355.212355212355
+H567,Nagpur,Urban,Apartment,1,1.0,2808.0,7,Yes,Semi-Furnished,19.0,109.3,3892.4501424501423
+H541,Pune,Urban,Villa,1,1.0,1882.0,12,Yes,Unfurnished,19.0,106.3,5648.246546227418
+H501,Pune,Suburban,Villa,3,2.0,2518.0,16,No,Unfurnished,19.0,135.2,5369.340746624304
+H719,Nashik,Rural,Apartment,4,4.0,2038.0,3,No,Furnished,15.0,104.1,5107.948969578018
+H384,Pune,Suburban,Villa,1,1.0,2802.0,18,Yes,Unfurnished,6.0,138.3,4935.76017130621
+H406,Mumbai,Urban,Villa,3,3.0,656.0,29,Yes,Unfurnished,21.0,86.9,13246.951219512195
+H562,Pune,Urban,Row House,3,2.0,1713.0,9,No,Semi-Furnished,3.0,103.1,6018.680677174548
+H021,Nashik,Suburban,Row House,4,3.0,2864.0,20,Yes,Furnished,24.0,135.2,4720.6703910614515
+H806,Nashik,Urban,Villa,4,3.0,921.0,14,Yes,Semi-Furnished,12.0,80.1,8697.068403908794
+H177,Mumbai,Urban,Apartment,1,1.0,2964.0,20,Yes,Semi-Furnished,20.0,135.5,4571.524966261808
+H336,Pune,Suburban,Row House,2,2.0,1180.0,16,No,Furnished,7.0,81.0,6864.406779661017
+H380,Nashik,Urban,Apartment,3,2.0,1331.0,27,Yes,Semi-Furnished,8.0,66.7,5011.269722013523
+H546,Nagpur,Urban,Villa,3,2.0,2224.0,26,Yes,Furnished,7.0,120.0,5395.6834532374105
+H172,Pune,Urban,Apartment,2,2.0,1613.0,20,No,Furnished,1.0,86.5,5362.678239305642
+H520,Mumbai,Urban,Apartment,1,1.0,1744.6548780487806,12,No,Semi-Furnished,17.0,53.8,3083.7044436071988
+H831,Mumbai,Suburban,Apartment,2,2.0,1769.0,8,No,Unfurnished,13.0,106.1,5997.738835500282
+H508,Nashik,Rural,Apartment,4,4.0,2915.0,13,Yes,Furnished,24.0,129.3,4435.677530017153
+H153,Nashik,Urban,Apartment,3,2.0,2016.0,6,No,Unfurnished,21.0,85.1,4221.230158730159
+H619,Nagpur,Urban,Apartment,2,1.0,1556.0,21,Yes,Semi-Furnished,24.0,64.2,4125.964010282776
+H414,Nagpur,Suburban,Apartment,4,3.0,1209.0,11,Yes,Furnished,21.0,70.3,5814.722911497105
+H610,Nashik,Suburban,Row House,1,1.0,970.0,1,Yes,Unfurnished,6.0,58.2,6000.0
+H623,Nashik,Urban,Row House,4,4.0,2511.0,11,Yes,Unfurnished,20.0,129.5,5157.307845479889
+H582,Pune,Urban,Apartment,2,1.0,2058.0,18,Yes,Unfurnished,17.0,95.2,4625.850340136054
+H859,Nagpur,Urban,Villa,3,2.0,1127.0,13,No,Semi-Furnished,17.0,77.8,6903.283052351376
+H642,Nagpur,Rural,Apartment,3,3.0,938.0,1,No,Furnished,20.0,48.9,5213.219616204691
+H317,Mumbai,Urban,Row House,1,1.0,2851.0,19,No,Unfurnished,14.0,145.5,5103.472465801473
+H259,Pune,Urban,Apartment,3,2.0,2810.0,27,No,Unfurnished,3.0,133.6,4754.448398576513
+H835,Nagpur,Rural,Apartment,1,1.0,946.0,4,Yes,Furnished,24.0,42.3,4471.458773784355
+H663,Mumbai,Urban,Row House,4,3.0,2627.0,25,Yes,Furnished,16.0,141.9,5401.598781880472
+H475,Mumbai,Urban,Row House,1,1.0,2823.0,12,No,Semi-Furnished,8.0,139.8,4952.1785334750275
+H338,Nashik,Urban,Apartment,4,3.0,859.0,13,Yes,Semi-Furnished,8.0,66.8,7776.484284051222
+H505,Pune,Urban,Row House,4,4.0,1360.0,21,Yes,Semi-Furnished,19.0,92.0,6764.705882352941
+H399,Pune,Urban,Villa,3,2.0,1857.0,12,No,Furnished,22.0,113.7,6122.778675282714
+H424,Pune,Urban,Row House,3,3.0,1362.0,2,No,Unfurnished,18.0,85.5,6277.533039647577
+H606,Mumbai,Suburban,Apartment,1,1.0,1797.0,13,No,Furnished,17.0,98.2,5464.663327768503
+H661,Pune,Urban,Apartment,4,3.0,2478.0,9,No,Unfurnished,8.0,132.5,5347.054075867635
+H481,Nashik,Urban,Apartment,4,4.0,2275.0,23,Yes,Unfurnished,14.0,111.2,4887.912087912088
+H423,Nashik,Suburban,Apartment,3,3.0,606.0,18,No,Furnished,5.0,51.6,8514.851485148514
+H120,Mumbai,Urban,Apartment,1,1.0,2367.0,10,Yes,Unfurnished,23.0,114.9,4854.24588086185
+H651,Nashik,Urban,Row House,3,3.0,1176.0,26,Yes,Semi-Furnished,9.0,74.9,6369.04761904762
+H682,Nagpur,Urban,Apartment,3,2.0,1213.0,3,Yes,Furnished,11.0,66.2,5457.543281121187
+H715,Nagpur,Suburban,Apartment,3,2.0,1102.0,5,Yes,Semi-Furnished,15.0,54.8,4972.776769509982
+H660,Mumbai,Urban,Apartment,4,3.0,627.0,13,Yes,Semi-Furnished,22.0,67.9,10829.346092503989
+H790,Mumbai,Urban,Apartment,2,1.0,2310.0,21,Yes,Furnished,5.0,124.3,5380.952380952381
+H257,Mumbai,Urban,Apartment,1,1.0,652.0,1,Yes,Unfurnished,3.0,66.3,10168.711656441717
+H644,Pune,Suburban,Villa,4,4.0,1624.0,7,No,Semi-Furnished,22.0,121.7,7493.84236453202
+H250,Nagpur,Urban,Apartment,1,1.0,1091.0,7,Yes,Furnished,23.0,53.4,4894.5921173235565
+H665,Pune,Urban,Apartment,2,1.0,2947.0,2,Yes,Semi-Furnished,13.0,137.3,4658.9752290464885
