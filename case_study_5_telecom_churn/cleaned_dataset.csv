@@ -1,0 +1,872 @@
+customer_id,gender,senior_citizen,contract_type,payment_method,internet_service,tenure_months,support_calls,data_usage_gb,monthly_charges,churn,churn_flag
+C029,Female,Yes,Month-to-Month,Credit Card,DSL,5.0,4,17.5,479,Yes,1
+C276,Female,No,One Year,UPI,No Internet,57.0,7,27.3,491,No,0
+C366,Female,No,One Year,Cash,Fiber,21.0,6,17.0,594,No,0
+C787,Male,Yes,One Year,Bank Transfer,No Internet,4.0,4,18.0,359,No,0
+C572,Female,Yes,Month-to-Month,Credit Card,No Internet,38.0,4,15.1,339,Yes,1
+C542,Male,No,Month-to-Month,Cash,DSL,49.0,0,16.7,457,No,0
+C566,Male,No,Two Year,UPI,Fiber,51.0,3,17.8,574,No,0
+C748,Male,No,Month-to-Month,Bank Transfer,No Internet,54.0,7,17.7,370,Yes,1
+C122,Male,No,Month-to-Month,Credit Card,No Internet,36.0,4,14.5,383,Yes,1
+C248,Female,No,Month-to-Month,UPI,DSL,33.0,4,21.4,456,Yes,1
+C782,Female,No,Month-to-Month,UPI,DSL,49.0,0,22.0,443,No,0
+C380,Female,No,Month-to-Month,UPI,Fiber,68.0,3,16.2,579,Yes,1
+C792,Male,No,Month-to-Month,Bank Transfer,No Internet,24.0,3,17.3,427,No,0
+C738,Female,No,Month-to-Month,Credit Card,Fiber,45.0,4,17.5,601,Yes,1
+C680,Male,No,Month-to-Month,Bank Transfer,DSL,35.78341013824885,6,22.7,506,Yes,1
+C561,Female,No,Two Year,Bank Transfer,Fiber,33.0,7,11.1,566,No,0
+C405,Female,No,Month-to-Month,UPI,DSL,47.0,2,26.9,536,No,0
+C209,Female,No,One Year,Unknown,DSL,12.0,1,18.3,472,No,0
+C614,Female,Yes,Two Year,Credit Card,DSL,43.0,2,19.2,413,No,0
+C339,Female,Yes,Month-to-Month,Cash,No Internet,66.0,3,28.0,513,No,0
+C774,Male,No,Month-to-Month,Cash,DSL,20.0,3,25.4,514,No,0
+C786,Female,No,Month-to-Month,Unknown,Fiber,30.0,0,12.1,561,No,0
+C754,Male,No,One Year,Credit Card,Fiber,35.0,0,15.4,574,No,0
+C878,Female,No,Month-to-Month,UPI,DSL,28.0,6,18.9,476,No,0
+C708,Male,Yes,One Year,Cash,Fiber,35.0,4,25.9,645,No,0
+C577,Male,No,One Year,Credit Card,No Internet,14.0,2,25.0,451,No,0
+C323,Male,No,Two Year,UPI,Fiber,7.0,1,11.7,572,No,0
+C698,Male,No,Month-to-Month,Credit Card,Fiber,68.0,6,26.2,689,Yes,1
+C537,Male,No,Month-to-Month,Bank Transfer,No Internet,9.0,3,27.5,437,No,0
+C515,Male,No,Two Year,Credit Card,DSL,15.0,2,26.9,546,No,0
+C766,Male,No,One Year,Credit Card,DSL,28.0,6,20.8,505,No,0
+C514,Female,No,One Year,Cash,Fiber,29.0,2,8.9,531,No,0
+C417,Female,No,One Year,Credit Card,DSL,24.0,5,25.1,498,No,0
+C627,Female,No,One Year,UPI,Fiber,16.0,6,29.0,652,No,0
+C446,Female,No,Month-to-Month,Cash,No Internet,65.0,6,13.4,370,Yes,1
+C237,Male,No,Two Year,UPI,DSL,25.0,7,15.3,413,No,0
+C534,Male,No,Two Year,UPI,No Internet,11.0,0,21.2,443,No,0
+C862,Male,No,Month-to-Month,UPI,Fiber,57.0,0,16.3,565,No,0
+C061,Male,No,One Year,Credit Card,Fiber,13.0,1,19.4,624,Yes,1
+C830,Male,No,One Year,UPI,Fiber,26.0,5,22.7,640,No,0
+C310,Male,No,Month-to-Month,UPI,Fiber,35.78341013824885,7,19.6,578,Yes,1
+C541,Male,No,Two Year,Cash,No Internet,48.0,7,13.7,367,No,0
+C715,Male,Yes,Two Year,UPI,DSL,49.0,1,14.9,404,No,0
+C710,Male,No,Month-to-Month,UPI,Fiber,51.0,1,27.0,664,No,0
+C152,Female,No,Month-to-Month,Cash,No Internet,60.0,0,17.5,411,No,0
+C439,Female,No,Month-to-Month,UPI,DSL,28.0,6,17.7,475,No,0
+C012,Male,No,Month-to-Month,UPI,No Internet,55.0,4,23.9,467,Yes,1
+C208,Male,No,One Year,Cash,No Internet,58.0,2,21.1,451,No,0
+C073,Male,No,Month-to-Month,Credit Card,Fiber,49.0,0,21.8,630,No,0
+C613,Male,No,Month-to-Month,Credit Card,DSL,38.0,6,24.5,482,No,0
+C667,Female,No,Month-to-Month,Credit Card,Fiber,48.0,3,29.1,706,No,0
+C628,Male,No,Month-to-Month,Bank Transfer,Fiber,61.0,7,17.3,595,Yes,1
+C428,Female,No,One Year,Bank Transfer,No Internet,15.0,2,18.8,375,No,0
+C251,Female,No,Two Year,Credit Card,Fiber,65.0,4,22.3,639,Yes,1
+C389,Female,No,Month-to-Month,Bank Transfer,Fiber,25.0,4,11.6,578,Yes,1
+C289,Male,No,Month-to-Month,Bank Transfer,Fiber,53.0,0,17.8,588,Yes,1
+C345,Female,No,Two Year,Unknown,No Internet,53.0,1,26.1,438,No,0
+C013,Male,Yes,Month-to-Month,Credit Card,DSL,46.0,1,23.2,455,No,0
+C758,Male,No,Two Year,Cash,Fiber,62.0,3,27.5,641,Yes,1
+C799,Female,No,Month-to-Month,Cash,DSL,14.0,3,17.2,421,No,0
+C060,Male,No,Two Year,UPI,Fiber,1.0,2,21.0,598,No,0
+C262,Female,No,One Year,Cash,Fiber,14.0,0,21.3,586,No,0
+C335,Female,No,Month-to-Month,Cash,Fiber,56.0,2,26.3,688,No,0
+C879,Female,No,Month-to-Month,Cash,Fiber,41.0,2,8.1,515,No,0
+C694,Female,No,Month-to-Month,Bank Transfer,No Internet,72.0,0,13.4,328,No,0
+C873,Female,No,One Year,Cash,DSL,5.0,7,17.5,443,No,0
+C756,Male,No,Month-to-Month,Cash,No Internet,66.0,6,28.0,496,No,0
+C553,Female,Yes,Two Year,Cash,No Internet,6.0,7,17.0,412,Yes,1
+C684,Male,Yes,Month-to-Month,Bank Transfer,Fiber,36.0,7,21.2,617,Yes,1
+C473,Female,No,Month-to-Month,UPI,Fiber,61.0,6,14.7,557,Yes,1
+C858,Female,No,One Year,UPI,No Internet,51.0,4,14.5,346,No,0
+C467,Female,No,Two Year,Cash,DSL,16.0,0,26.4,514,No,0
+C294,Male,Yes,One Year,Cash,DSL,8.0,6,18.8,456,No,0
+C558,Female,No,One Year,Bank Transfer,DSL,37.0,2,19.5,477,No,0
+C268,Male,No,Month-to-Month,Cash,Fiber,18.0,5,9.6,559,Yes,1
+C393,Male,No,Month-to-Month,UPI,Fiber,33.0,6,33.3,715,No,0
+C506,Male,Yes,Month-to-Month,Bank Transfer,DSL,32.0,3,20.7,456,No,0
+C386,Male,No,Two Year,Bank Transfer,Fiber,2.0,5,25.6,657,No,0
+C437,Male,No,Month-to-Month,UPI,Fiber,31.0,6,11.7,559,Yes,1
+C867,Male,No,One Year,UPI,No Internet,47.0,4,19.4,420,No,0
+C024,Female,No,One Year,Credit Card,Fiber,14.0,4,26.1,672,No,0
+C776,Male,Yes,One Year,UPI,DSL,11.0,5,19.7,495,No,0
+C465,Female,No,One Year,Bank Transfer,No Internet,19.0,7,12.7,361,No,0
+C545,Female,No,Month-to-Month,Cash,Fiber,66.0,2,9.3,503,No,0
+C166,Male,No,Month-to-Month,Bank Transfer,DSL,19.0,4,22.9,477,No,0
+C270,Male,No,Month-to-Month,Cash,Fiber,62.0,0,31.2,718,No,0
+C303,Female,Yes,One Year,Credit Card,Fiber,12.0,6,17.1,567,No,0
+C742,Female,No,Month-to-Month,Cash,Fiber,10.0,7,29.9,681,Yes,1
+C231,Male,No,Month-to-Month,UPI,Fiber,40.0,6,18.4,606,Yes,1
+C194,Male,No,Two Year,Cash,DSL,35.0,3,22.2,475,No,0
+C499,Male,No,One Year,UPI,DSL,49.0,4,14.1,375,No,0
+C324,Male,No,Month-to-Month,Bank Transfer,DSL,66.0,3,31.3,514,No,0
+C725,Male,No,One Year,Bank Transfer,DSL,19.0,1,23.0,482,No,0
+C665,Female,No,Month-to-Month,Credit Card,DSL,10.0,2,16.7,448,No,0
+C422,Male,No,Two Year,Credit Card,Fiber,68.0,3,22.1,658,Yes,1
+C452,Female,No,Month-to-Month,UPI,DSL,2.0,4,8.5,375,Yes,1
+C785,Male,No,One Year,Cash,Fiber,51.0,7,14.5,559,No,0
+C695,Female,No,Month-to-Month,Cash,Fiber,39.0,5,19.3,588,No,0
+C809,Male,No,Month-to-Month,Bank Transfer,Fiber,70.0,5,19.4,597,Yes,1
+C353,Male,Yes,Two Year,Cash,DSL,10.0,3,19.7,494,No,0
+C391,Female,No,One Year,UPI,DSL,52.0,2,5.9,360,No,0
+C296,Male,No,One Year,Credit Card,DSL,16.0,1,24.1,457,No,0
+C825,Male,Yes,Month-to-Month,UPI,DSL,70.0,2,23.3,464,No,0
+C342,Female,Yes,One Year,Credit Card,Fiber,19.0,0,28.1,669,No,0
+C818,Female,No,One Year,Credit Card,Fiber,28.0,7,24.7,644,Yes,1
+C483,Male,No,Month-to-Month,Cash,No Internet,59.0,5,21.6,407,Yes,1
+C560,Male,Yes,Month-to-Month,UPI,DSL,49.0,3,16.4,461,No,0
+C177,Female,No,One Year,Bank Transfer,Fiber,10.0,3,29.8,658,No,0
+C410,Male,No,Month-to-Month,Cash,DSL,40.0,7,13.7,439,Yes,1
+C139,Male,No,Month-to-Month,Cash,No Internet,5.0,7,16.9,368,Yes,1
+C036,Male,No,Month-to-Month,UPI,Fiber,23.0,3,30.2,684,No,0
+C760,Male,No,Month-to-Month,Bank Transfer,Fiber,11.0,4,19.8,632,No,0
+C297,Female,No,One Year,UPI,Fiber,25.0,7,30.5,679,No,0
+C644,Male,No,Two Year,Cash,No Internet,55.0,5,26.1,476,No,0
+C496,Female,Yes,Month-to-Month,Cash,No Internet,10.0,1,30.8,505,No,0
+C134,Male,No,Month-to-Month,Bank Transfer,DSL,43.0,1,24.4,531,Yes,1
+C397,Female,No,Two Year,Credit Card,Fiber,54.0,2,22.8,619,No,0
+C699,Male,No,Month-to-Month,Credit Card,No Internet,16.0,7,22.5,422,Yes,1
+C679,Female,No,Month-to-Month,Credit Card,DSL,32.0,3,30.8,511,No,0
+C632,Female,No,Two Year,UPI,Fiber,35.78341013824885,0,7.6,511,No,0
+C764,Male,No,Month-to-Month,Cash,No Internet,5.0,2,7.6,290,No,0
+C214,Female,Yes,Month-to-Month,Unknown,DSL,35.78341013824885,3,17.5,420,No,0
+C685,Female,Yes,One Year,Unknown,Fiber,66.0,7,17.5,582,No,0
+C287,Male,No,Month-to-Month,UPI,Fiber,42.0,2,19.9,631,Yes,1
+C118,Female,No,Month-to-Month,Bank Transfer,DSL,48.0,4,14.0,442,Yes,1
+C204,Female,No,Month-to-Month,Bank Transfer,Fiber,16.0,6,22.7,602,No,0
+C533,Female,No,Month-to-Month,UPI,DSL,7.0,0,15.1,386,No,0
+C855,Male,No,One Year,UPI,Fiber,69.0,0,25.4,637,No,0
+C659,Male,No,Month-to-Month,Bank Transfer,Fiber,35.78341013824885,1,30.3,671,No,0
+C425,Male,No,Month-to-Month,Cash,Fiber,36.0,7,18.8,600,Yes,1
+C179,Female,No,One Year,Cash,Fiber,64.0,1,18.4,633,No,0
+C471,Male,Yes,Month-to-Month,Bank Transfer,DSL,7.0,0,19.1,421,No,0
+C651,Female,Yes,Two Year,Credit Card,Fiber,3.0,7,24.1,654,No,0
+C857,Female,No,One Year,Cash,Fiber,43.0,1,18.9,575,No,0
+C072,Female,No,One Year,Credit Card,Fiber,67.0,2,13.7,588,No,0
+C441,Male,Yes,Month-to-Month,Credit Card,No Internet,36.0,3,12.6,359,Yes,1
+C400,Male,Yes,One Year,Bank Transfer,Fiber,70.0,2,26.2,658,No,0
+C332,Male,No,Two Year,UPI,Fiber,54.0,4,20.8,614,No,0
+C038,Female,No,Month-to-Month,Credit Card,No Internet,55.0,2,11.2,304,No,0
+C213,Male,No,Month-to-Month,Bank Transfer,No Internet,32.0,5,12.9,327,No,0
+C085,Male,Yes,Month-to-Month,UPI,DSL,9.0,1,21.5,509,No,0
+C562,Female,No,Month-to-Month,Credit Card,No Internet,4.0,2,23.2,462,No,0
+C501,Male,No,Month-to-Month,Credit Card,DSL,17.0,7,13.5,396,Yes,1
+C670,Female,No,Month-to-Month,Credit Card,Fiber,40.0,1,15.3,535,No,0
+C356,Male,No,Two Year,Cash,Fiber,1.0,0,18.8,626,No,0
+C284,Male,No,One Year,Credit Card,Fiber,72.0,4,15.2,549,Yes,1
+C663,Male,No,Month-to-Month,Bank Transfer,Fiber,25.0,5,20.9,656,Yes,1
+C463,Female,No,Month-to-Month,Cash,DSL,27.0,4,18.3,461,Yes,1
+C676,Female,No,Two Year,Credit Card,DSL,12.0,5,23.2,448,No,0
+C652,Male,No,One Year,UPI,DSL,42.0,7,24.2,505,No,0
+C611,Female,No,Two Year,UPI,DSL,40.0,4,29.8,524,No,0
+C790,Female,No,Two Year,UPI,Fiber,38.0,5,18.5,583,No,0
+C468,Female,No,Month-to-Month,Bank Transfer,No Internet,56.0,0,9.2,350,No,0
+C300,Female,No,Month-to-Month,Credit Card,Fiber,1.0,5,8.3,555,No,0
+C623,Male,No,Two Year,UPI,DSL,9.0,3,18.3,424,No,0
+C490,Female,Yes,Two Year,Credit Card,No Internet,30.0,6,25.2,423,No,0
+C870,Female,No,Two Year,Credit Card,Fiber,58.0,2,11.9,579,No,0
+C267,Female,Yes,Month-to-Month,Cash,DSL,59.0,5,16.9,471,Yes,1
+C478,Female,No,One Year,Credit Card,DSL,62.0,6,19.8,436,No,0
+C859,Female,No,Month-to-Month,Bank Transfer,DSL,50.0,7,21.4,456,Yes,1
+C511,Female,No,Two Year,Cash,No Internet,65.0,4,23.9,470,No,0
+C718,Female,Yes,One Year,UPI,DSL,18.0,6,16.0,404,No,0
+C824,Male,Yes,Month-to-Month,Cash,Fiber,68.0,2,18.2,567,No,0
+C762,Male,No,Month-to-Month,UPI,DSL,14.0,5,20.3,501,Yes,1
+C657,Male,No,Month-to-Month,UPI,DSL,35.78341013824885,4,16.0,461,No,0
+C880,Male,Yes,Month-to-Month,UPI,DSL,12.0,0,20.4,441,No,0
+C229,Female,No,One Year,Cash,No Internet,11.0,4,20.3,437,No,0
+C819,Female,No,One Year,Credit Card,Fiber,13.0,0,18.1,584,No,0
+C821,Male,No,One Year,Bank Transfer,Fiber,68.0,7,14.0,569,No,0
+C621,Female,No,One Year,UPI,No Internet,60.0,5,22.9,395,No,0
+C726,Male,No,Month-to-Month,UPI,Fiber,14.0,0,22.2,649,No,0
+C008,Male,No,Month-to-Month,Unknown,No Internet,17.0,2,14.7,392,No,0
+C516,Male,No,One Year,Credit Card,DSL,12.0,3,22.8,486,No,0
+C041,Male,No,Month-to-Month,Credit Card,Fiber,61.0,4,16.0,548,Yes,1
+C200,Female,No,Month-to-Month,Cash,Fiber,8.0,2,20.1,626,No,0
+C245,Male,No,Month-to-Month,Bank Transfer,DSL,31.0,7,23.0,498,Yes,1
+C280,Female,Yes,Two Year,Cash,No Internet,35.78341013824885,3,27.7,435,No,0
+C317,Female,No,Month-to-Month,Bank Transfer,DSL,27.0,0,28.2,557,No,0
+C798,Female,No,Month-to-Month,UPI,No Internet,6.0,3,30.5,502,No,0
+C455,Female,No,One Year,Credit Card,DSL,4.0,7,27.1,492,No,0
+C643,Male,No,One Year,Bank Transfer,Fiber,67.0,7,10.4,516,No,0
+C481,Male,No,Month-to-Month,Bank Transfer,No Internet,21.0,6,33.8,554,Yes,1
+C630,Male,No,Month-to-Month,Credit Card,Fiber,50.0,6,25.2,688,Yes,1
+C180,Female,No,Month-to-Month,UPI,Fiber,23.0,7,17.9,605,Yes,1
+C749,Female,No,Two Year,Credit Card,Fiber,52.0,1,19.2,577,No,0
+C043,Male,No,Month-to-Month,Credit Card,Fiber,1.0,0,25.0,625,No,0
+C362,Female,No,One Year,UPI,Fiber,72.0,6,22.7,654,Yes,1
+C124,Male,Yes,Month-to-Month,Bank Transfer,DSL,63.0,2,14.8,390,No,0
+C453,Male,Yes,Month-to-Month,UPI,DSL,41.0,1,30.6,526,No,0
+C531,Female,No,Two Year,Cash,Fiber,35.78341013824885,4,25.8,619,Yes,1
+C573,Male,Yes,Month-to-Month,Bank Transfer,Fiber,55.0,0,9.8,490,No,0
+C459,Male,No,Month-to-Month,Credit Card,DSL,59.0,4,16.9,441,No,0
+C369,Male,Yes,Month-to-Month,Cash,DSL,57.0,7,11.4,414,Yes,1
+C135,Female,No,Month-to-Month,Bank Transfer,Fiber,27.0,6,14.2,587,Yes,1
+C602,Male,No,One Year,UPI,Fiber,51.0,7,28.6,679,Yes,1
+C053,Male,Yes,One Year,UPI,DSL,35.78341013824885,2,21.7,475,Yes,1
+C105,Female,Yes,Month-to-Month,Cash,Fiber,5.0,3,17.1,586,No,0
+C004,Male,No,Two Year,Bank Transfer,Fiber,11.0,2,18.4,630,No,0
+C160,Female,No,One Year,Credit Card,DSL,69.0,3,15.6,418,No,0
+C434,Female,Yes,Month-to-Month,Cash,DSL,71.0,6,12.3,418,No,0
+C675,Female,No,Two Year,Bank Transfer,Fiber,57.0,5,16.3,574,No,0
+C784,Female,No,Month-to-Month,Bank Transfer,No Internet,72.0,4,23.3,437,Yes,1
+C442,Male,No,One Year,UPI,No Internet,52.0,3,34.0,539,No,0
+C737,Female,No,Two Year,Credit Card,Fiber,2.0,4,18.5,597,No,0
+C130,Female,No,Month-to-Month,UPI,No Internet,30.0,6,13.9,389,Yes,1
+C330,Male,No,Two Year,Bank Transfer,No Internet,18.0,5,20.4,405,No,0
+C775,Male,Yes,Month-to-Month,Credit Card,DSL,12.0,5,17.5,414,Yes,1
+C538,Female,Yes,Month-to-Month,Cash,DSL,5.0,1,19.1,446,No,0
+C197,Male,Yes,One Year,UPI,No Internet,55.0,5,28.0,476,No,0
+C851,Male,No,One Year,Credit Card,Fiber,27.0,3,23.8,605,No,0
+C457,Female,No,Month-to-Month,Credit Card,DSL,62.0,6,10.5,408,Yes,1
+C636,Male,No,Month-to-Month,Unknown,DSL,42.0,6,23.0,491,Yes,1
+C301,Female,No,Month-to-Month,Credit Card,No Internet,10.0,7,21.6,385,Yes,1
+C503,Male,No,One Year,Cash,Fiber,64.0,1,24.1,602,Yes,1
+C869,Male,No,Month-to-Month,Cash,No Internet,4.0,2,27.0,489,No,0
+C395,Male,Yes,One Year,UPI,No Internet,52.0,6,7.4,301,No,0
+C688,Male,No,One Year,Credit Card,Fiber,28.0,4,34.6,740,No,0
+C109,Male,No,One Year,Cash,Fiber,56.0,3,23.4,650,No,0
+C034,Male,No,Month-to-Month,Credit Card,DSL,18.0,1,20.0,496,No,0
+C133,Female,Yes,Two Year,Credit Card,Fiber,67.0,0,19.8,593,No,0
+C282,Male,No,One Year,Credit Card,DSL,21.0,5,15.9,425,No,0
+C580,Male,No,Month-to-Month,Unknown,Fiber,14.0,3,19.7,637,No,0
+C616,Male,No,Month-to-Month,Cash,No Internet,39.0,5,17.4,423,No,0
+C067,Female,No,One Year,Credit Card,No Internet,7.0,7,21.5,418,No,0
+C722,Male,No,Month-to-Month,Cash,DSL,42.0,2,20.2,496,No,0
+C150,Female,No,Two Year,Credit Card,DSL,61.0,0,11.6,379,No,0
+C132,Female,No,Month-to-Month,Cash,Fiber,58.0,1,23.9,610,Yes,1
+C861,Male,No,One Year,UPI,Fiber,41.0,5,27.9,648,No,0
+C788,Male,Yes,One Year,Bank Transfer,DSL,18.0,0,25.4,488,No,0
+C433,Male,No,One Year,UPI,Fiber,4.0,3,13.5,528,No,0
+C144,Female,No,Month-to-Month,Credit Card,DSL,18.0,4,23.3,498,Yes,1
+C637,Male,No,Month-to-Month,Credit Card,Fiber,64.0,5,22.0,631,Yes,1
+C421,Female,Yes,Month-to-Month,Credit Card,Fiber,71.0,3,19.2,610,No,0
+C098,Male,Yes,Two Year,Credit Card,No Internet,55.0,0,20.9,391,No,0
+C355,Male,No,One Year,Credit Card,Fiber,20.0,3,22.1,643,No,0
+C557,Male,No,One Year,Credit Card,DSL,30.0,5,20.8,435,No,0
+C655,Female,No,Month-to-Month,UPI,Fiber,7.0,6,20.4,619,No,0
+C185,Female,No,Month-to-Month,Bank Transfer,Fiber,32.0,0,17.3,582,No,0
+C844,Female,No,Two Year,UPI,DSL,6.0,4,23.7,495,No,0
+C202,Male,Yes,One Year,Credit Card,No Internet,48.0,5,14.9,399,Yes,1
+C167,Male,No,Month-to-Month,Credit Card,DSL,59.0,2,22.5,478,No,0
+C779,Male,No,Month-to-Month,Bank Transfer,No Internet,55.0,7,17.2,402,Yes,1
+C842,Male,No,Two Year,UPI,Fiber,37.0,5,16.7,565,No,0
+C154,Female,No,Month-to-Month,Cash,No Internet,21.0,2,26.7,488,No,0
+C164,Female,No,Month-to-Month,Bank Transfer,No Internet,22.0,1,7.4,287,No,0
+C470,Female,No,Month-to-Month,Bank Transfer,DSL,51.0,2,15.7,457,No,0
+C046,Male,No,Month-to-Month,Credit Card,DSL,60.0,6,17.2,403,Yes,1
+C445,Female,No,Month-to-Month,UPI,Fiber,41.0,6,23.3,669,Yes,1
+C259,Female,Yes,One Year,Cash,Fiber,45.0,5,14.9,542,No,0
+C121,Male,No,One Year,Credit Card,DSL,26.0,6,9.7,414,No,0
+C090,Male,No,One Year,Cash,No Internet,65.0,4,23.5,465,No,0
+C574,Male,No,Month-to-Month,Credit Card,DSL,65.0,1,26.0,506,Yes,1
+C513,Male,Yes,One Year,UPI,Fiber,25.0,6,18.1,572,Yes,1
+C108,Male,Yes,Month-to-Month,Bank Transfer,Fiber,59.0,6,10.9,500,Yes,1
+C480,Male,No,Month-to-Month,Cash,Fiber,59.0,4,30.2,691,Yes,1
+C763,Female,No,One Year,Cash,Fiber,29.0,7,20.4,648,No,0
+C697,Male,No,Month-to-Month,UPI,Fiber,60.0,2,17.5,602,Yes,1
+C603,Male,Yes,Month-to-Month,Bank Transfer,Fiber,3.0,2,28.7,654,No,0
+C250,Female,Yes,One Year,Cash,Fiber,71.0,1,32.5,672,No,0
+C583,Male,No,Two Year,Bank Transfer,Fiber,57.0,0,33.6,740,No,0
+C658,Female,No,Month-to-Month,Bank Transfer,No Internet,20.0,3,21.6,461,No,0
+C141,Female,No,Month-to-Month,Bank Transfer,Fiber,9.0,6,16.6,573,Yes,1
+C359,Male,No,One Year,Cash,No Internet,48.0,0,22.7,408,No,0
+C563,Male,Yes,Month-to-Month,UPI,DSL,71.0,2,27.7,538,No,0
+C597,Male,No,Month-to-Month,Bank Transfer,Fiber,28.0,6,27.8,644,Yes,1
+C357,Female,No,Two Year,Cash,DSL,24.0,4,15.2,393,No,0
+C347,Female,Yes,Month-to-Month,Unknown,Fiber,57.0,2,14.3,559,No,0
+C151,Male,No,One Year,Credit Card,DSL,4.0,1,22.8,516,No,0
+C418,Male,No,Month-to-Month,Credit Card,DSL,47.0,3,26.6,546,No,0
+C100,Female,No,Two Year,Bank Transfer,Fiber,24.0,6,25.7,661,No,0
+C865,Male,No,One Year,Unknown,Fiber,67.0,2,27.8,653,No,0
+C125,Male,No,Month-to-Month,Bank Transfer,Fiber,49.0,4,28.0,700,Yes,1
+C875,Male,No,Month-to-Month,UPI,Fiber,47.0,7,25.5,614,No,0
+C142,Male,No,Month-to-Month,Cash,DSL,10.0,7,17.1,434,Yes,1
+C022,Female,Yes,One Year,Bank Transfer,Fiber,41.0,4,20.1,591,Yes,1
+C385,Female,No,Month-to-Month,Credit Card,Fiber,49.0,6,21.8,620,Yes,1
+C344,Female,No,Month-to-Month,UPI,Fiber,9.0,6,17.1,624,Yes,1
+C348,Female,No,One Year,Cash,Fiber,25.0,2,28.4,679,No,0
+C050,Female,Yes,Month-to-Month,Cash,DSL,27.0,2,38.1,616,No,0
+C444,Male,No,Month-to-Month,Bank Transfer,DSL,31.0,0,22.9,479,No,0
+C808,Male,Yes,One Year,UPI,DSL,57.0,1,16.4,410,No,0
+C313,Female,No,Month-to-Month,Bank Transfer,Fiber,35.78341013824885,0,30.7,734,No,0
+C489,Female,No,Two Year,Bank Transfer,DSL,3.0,5,17.8,476,No,0
+C051,Male,No,Month-to-Month,Bank Transfer,Fiber,5.0,3,15.5,613,No,0
+C420,Male,No,One Year,UPI,No Internet,70.0,2,27.4,432,No,0
+C832,Female,No,Month-to-Month,Bank Transfer,Fiber,6.0,1,19.8,647,No,0
+C518,Male,Yes,One Year,Bank Transfer,DSL,7.0,0,21.4,456,Yes,1
+C479,Female,No,Month-to-Month,Bank Transfer,Fiber,65.0,1,20.3,602,No,0
+C350,Male,Yes,One Year,Cash,Fiber,42.0,4,25.8,643,No,0
+C687,Female,No,Month-to-Month,Bank Transfer,DSL,66.0,1,8.6,333,Yes,1
+C027,Male,No,Month-to-Month,Bank Transfer,Fiber,70.0,3,23.1,623,No,0
+C662,Female,Yes,Two Year,UPI,Fiber,35.78341013824885,5,27.9,667,No,0
+C254,Female,Yes,Month-to-Month,Cash,Fiber,14.0,6,27.2,646,Yes,1
+C635,Male,No,Two Year,Cash,DSL,28.0,6,5.7,329,No,0
+C841,Male,No,Month-to-Month,Bank Transfer,DSL,72.0,3,28.3,531,Yes,1
+C361,Female,No,One Year,UPI,Fiber,67.0,1,18.2,632,No,0
+C427,Female,No,One Year,Bank Transfer,DSL,62.0,6,13.5,405,No,0
+C828,Male,No,One Year,Bank Transfer,DSL,68.0,0,8.3,364,Yes,1
+C371,Male,No,One Year,UPI,No Internet,22.0,7,23.7,469,Yes,1
+C241,Female,No,One Year,UPI,No Internet,17.0,6,14.4,341,No,0
+C311,Female,No,Month-to-Month,Cash,No Internet,35.78341013824885,5,15.2,386,Yes,1
+C054,Male,Yes,One Year,Unknown,DSL,7.0,6,31.3,580,No,0
+C592,Male,No,Month-to-Month,Bank Transfer,DSL,57.0,7,28.2,501,No,0
+C584,Female,No,Month-to-Month,UPI,Fiber,19.0,0,9.2,526,No,0
+C860,Female,No,Two Year,Unknown,Fiber,8.0,1,20.1,578,No,0
+C286,Female,Yes,Month-to-Month,UPI,Fiber,26.0,7,15.0,549,Yes,1
+C233,Female,No,Month-to-Month,UPI,Fiber,54.0,1,7.1,531,No,0
+C156,Male,Yes,Month-to-Month,Cash,DSL,29.0,6,19.5,452,No,0
+C279,Female,No,Month-to-Month,UPI,Fiber,58.0,1,15.6,541,No,0
+C424,Female,No,One Year,UPI,Fiber,16.0,4,20.3,635,Yes,1
+C564,Male,Yes,Month-to-Month,UPI,Fiber,68.0,7,27.7,682,Yes,1
+C327,Female,No,One Year,UPI,DSL,39.0,1,11.6,422,No,0
+C555,Female,No,One Year,Credit Card,Fiber,53.0,2,19.0,570,No,0
+C307,Male,No,One Year,Bank Transfer,No Internet,67.0,7,22.9,410,No,0
+C274,Female,No,Month-to-Month,Cash,DSL,37.0,7,28.8,538,Yes,1
+C063,Male,No,One Year,Credit Card,Fiber,10.0,3,34.5,761,No,0
+C778,Female,No,One Year,Bank Transfer,No Internet,42.0,2,23.4,415,No,0
+C576,Female,Yes,Month-to-Month,Credit Card,Fiber,3.0,2,17.7,623,No,0
+C847,Male,No,Two Year,Cash,Fiber,1.0,3,26.2,688,Yes,1
+C582,Female,No,Month-to-Month,UPI,No Internet,72.0,4,19.7,380,Yes,1
+C605,Male,Yes,Month-to-Month,Credit Card,No Internet,69.0,6,17.5,422,No,0
+C683,Female,No,Two Year,Bank Transfer,DSL,31.0,0,21.6,476,Yes,1
+C112,Female,No,Two Year,Credit Card,No Internet,69.0,7,16.5,358,No,0
+C640,Female,No,Month-to-Month,Unknown,DSL,70.0,3,19.3,432,Yes,1
+C569,Male,Yes,One Year,Cash,DSL,70.0,6,5.0,356,No,0
+C575,Female,No,One Year,UPI,No Internet,42.0,1,11.6,323,Yes,1
+C435,Female,Yes,Two Year,Cash,No Internet,13.0,2,22.7,452,No,0
+C649,Female,No,Month-to-Month,Credit Card,Fiber,42.0,2,24.1,652,No,0
+C666,Female,No,Month-to-Month,Bank Transfer,Fiber,18.0,6,14.0,592,Yes,1
+C729,Female,No,One Year,UPI,DSL,20.0,6,14.1,417,No,0
+C510,Female,No,Month-to-Month,Bank Transfer,Fiber,22.0,2,11.4,519,No,0
+C349,Male,No,One Year,Bank Transfer,Fiber,35.78341013824885,5,20.8,601,No,0
+C546,Female,Yes,One Year,Credit Card,Fiber,44.0,1,26.9,689,No,0
+C556,Male,No,Two Year,Credit Card,Fiber,16.0,6,28.8,707,No,0
+C198,Male,Yes,Month-to-Month,Cash,Fiber,2.0,1,32.0,719,Yes,1
+C854,Male,Yes,Month-to-Month,UPI,Fiber,35.78341013824885,6,23.6,601,Yes,1
+C364,Male,No,Month-to-Month,Cash,Fiber,59.0,6,14.5,598,Yes,1
+C589,Female,Yes,Month-to-Month,UPI,DSL,42.0,2,18.3,426,No,0
+C724,Male,No,Two Year,Cash,Fiber,8.0,7,25.8,675,No,0
+C188,Female,No,One Year,Unknown,DSL,33.0,1,12.8,418,No,0
+C812,Female,No,Month-to-Month,Bank Transfer,Fiber,60.0,6,21.1,583,Yes,1
+C331,Female,Yes,Two Year,Bank Transfer,DSL,45.0,6,21.1,475,No,0
+C343,Male,No,One Year,UPI,Fiber,67.0,6,21.8,624,No,0
+C495,Male,No,One Year,UPI,DSL,49.0,4,10.5,368,No,0
+C314,Male,Yes,One Year,Bank Transfer,Fiber,63.0,1,18.8,613,No,0
+C387,Male,No,Month-to-Month,Unknown,No Internet,37.0,0,9.1,337,No,0
+C845,Male,No,Two Year,Cash,Fiber,27.0,5,24.3,671,Yes,1
+C195,Male,No,Month-to-Month,Credit Card,No Internet,40.0,1,18.7,415,No,0
+C820,Male,No,Month-to-Month,UPI,Fiber,38.0,7,21.9,636,Yes,1
+C815,Female,No,One Year,Cash,Fiber,13.0,5,29.0,649,No,0
+C631,Male,No,Month-to-Month,Bank Transfer,Fiber,36.0,6,19.9,620,No,0
+C225,Male,No,Two Year,Cash,Fiber,61.0,3,19.4,589,No,0
+C674,Male,No,Month-to-Month,Bank Transfer,Fiber,50.0,6,14.5,573,No,0
+C052,Female,No,Month-to-Month,Credit Card,DSL,66.0,6,15.4,457,No,0
+C852,Male,No,Month-to-Month,UPI,DSL,8.0,7,10.7,411,Yes,1
+C243,Female,No,Month-to-Month,Credit Card,DSL,30.0,2,25.0,508,No,0
+C076,Female,No,Month-to-Month,Credit Card,Fiber,18.0,0,5.0,470,Yes,1
+C220,Male,No,Month-to-Month,Credit Card,Fiber,32.0,4,29.7,662,No,0
+C223,Male,No,Month-to-Month,Cash,No Internet,34.0,0,21.7,462,No,0
+C440,Male,No,One Year,Cash,DSL,28.0,5,19.2,430,No,0
+C791,Male,No,Month-to-Month,Credit Card,Fiber,65.0,1,15.4,576,No,0
+C743,Male,Yes,Two Year,Cash,Fiber,37.0,1,26.3,694,No,0
+C360,Male,No,Month-to-Month,UPI,DSL,72.0,6,19.8,470,Yes,1
+C320,Female,No,Month-to-Month,UPI,DSL,8.0,2,23.7,457,No,0
+C795,Female,No,Month-to-Month,Bank Transfer,No Internet,48.0,0,17.3,418,No,0
+C370,Male,No,One Year,Credit Card,Fiber,16.0,0,12.1,569,Yes,1
+C587,Male,No,Two Year,Cash,DSL,61.0,3,23.4,473,No,0
+C781,Male,No,Month-to-Month,Credit Card,Fiber,61.0,0,18.7,583,No,0
+C005,Male,No,Month-to-Month,Credit Card,DSL,3.0,1,20.0,451,No,0
+C283,Female,No,One Year,Cash,Fiber,37.0,6,17.9,590,No,0
+C007,Female,No,Two Year,UPI,DSL,47.0,1,13.0,412,No,0
+C853,Female,Yes,Month-to-Month,Credit Card,Fiber,43.0,2,27.2,705,No,0
+C129,Male,No,One Year,UPI,Fiber,62.0,1,25.1,644,No,0
+C249,Female,No,Month-to-Month,UPI,Fiber,3.0,7,34.3,746,Yes,1
+C493,Female,No,One Year,UPI,DSL,25.0,5,17.1,409,No,0
+C016,Male,No,One Year,Unknown,No Internet,65.0,5,19.2,397,No,0
+C407,Female,No,Month-to-Month,UPI,DSL,40.0,1,13.9,432,No,0
+C293,Female,Yes,Month-to-Month,Cash,DSL,16.0,7,21.2,493,Yes,1
+C734,Female,No,Month-to-Month,UPI,Fiber,24.0,0,12.5,524,No,0
+C094,Female,No,Month-to-Month,Bank Transfer,Fiber,43.0,5,9.1,482,No,0
+C319,Male,No,One Year,Bank Transfer,Fiber,21.0,7,21.7,597,Yes,1
+C304,Male,No,Two Year,Cash,Fiber,23.0,0,18.5,584,No,0
+C840,Male,No,Month-to-Month,Credit Card,Fiber,37.0,4,19.5,644,Yes,1
+C057,Male,No,Month-to-Month,Bank Transfer,DSL,29.0,6,29.9,513,Yes,1
+C384,Female,No,One Year,UPI,No Internet,31.0,3,14.4,376,No,0
+C482,Male,No,Month-to-Month,Bank Transfer,DSL,65.0,0,8.3,346,No,0
+C554,Male,No,Two Year,UPI,DSL,11.0,3,15.5,454,No,0
+C877,Male,No,Month-to-Month,UPI,DSL,30.0,5,17.4,467,Yes,1
+C035,Female,No,One Year,Cash,Fiber,47.0,2,15.9,537,No,0
+C486,Male,No,One Year,Credit Card,DSL,31.0,4,13.9,377,Yes,1
+C171,Female,Yes,Month-to-Month,UPI,Fiber,45.0,0,13.2,543,No,0
+C647,Female,Yes,Month-to-Month,Credit Card,Fiber,37.0,3,18.0,621,No,0
+C797,Female,No,Month-to-Month,UPI,DSL,37.0,4,24.2,461,Yes,1
+C187,Female,No,One Year,Bank Transfer,DSL,62.0,6,16.9,454,No,0
+C011,Male,No,Month-to-Month,Credit Card,DSL,69.0,6,22.3,478,No,0
+C086,Male,Yes,Month-to-Month,Cash,DSL,44.0,7,21.1,489,No,0
+C595,Female,No,Month-to-Month,UPI,DSL,51.0,4,21.8,490,Yes,1
+C565,Female,Yes,Month-to-Month,Cash,No Internet,35.78341013824885,5,15.6,361,Yes,1
+C326,Male,No,Month-to-Month,Unknown,DSL,30.0,2,13.7,436,No,0
+C714,Female,No,One Year,Bank Transfer,Fiber,35.78341013824885,0,24.1,672,Yes,1
+C116,Male,No,Two Year,Credit Card,No Internet,14.0,0,13.5,353,No,0
+C190,Male,No,Month-to-Month,Cash,DSL,14.0,4,16.8,459,No,0
+C117,Female,No,One Year,Bank Transfer,Fiber,10.0,4,14.6,582,No,0
+C426,Male,Yes,Month-to-Month,Cash,No Internet,35.78341013824885,3,29.8,450,No,0
+C757,Male,No,One Year,Bank Transfer,DSL,29.0,5,14.9,393,No,0
+C058,Male,No,Month-to-Month,Credit Card,Fiber,60.0,5,17.5,552,Yes,1
+C354,Male,No,Month-to-Month,UPI,DSL,9.0,3,15.5,418,No,0
+C502,Female,No,Month-to-Month,Unknown,No Internet,48.0,6,20.9,394,Yes,1
+C396,Male,Yes,Month-to-Month,Bank Transfer,Fiber,37.0,7,19.6,590,Yes,1
+C448,Female,No,One Year,Cash,DSL,16.0,0,15.8,387,No,0
+C733,Female,No,Two Year,Credit Card,No Internet,19.0,6,24.8,425,No,0
+C449,Female,Yes,Month-to-Month,Cash,DSL,39.0,4,22.9,518,Yes,1
+C260,Male,No,One Year,UPI,Fiber,71.0,5,9.8,547,No,0
+C049,Female,No,Month-to-Month,UPI,DSL,41.0,3,16.9,428,No,0
+C337,Male,No,Month-to-Month,UPI,DSL,11.0,0,17.7,445,No,0
+C814,Female,No,Two Year,Cash,DSL,33.0,0,22.3,474,No,0
+C126,Female,No,Month-to-Month,Credit Card,DSL,10.0,1,25.4,500,Yes,1
+C358,Male,Yes,One Year,Bank Transfer,Fiber,21.0,5,11.6,561,No,0
+C367,Female,No,Two Year,Cash,Fiber,27.0,6,22.8,664,No,0
+C047,Female,No,Two Year,Cash,Fiber,35.0,5,6.1,500,No,0
+C257,Female,No,Month-to-Month,Bank Transfer,DSL,47.0,7,17.1,397,Yes,1
+C107,Female,No,Month-to-Month,Unknown,DSL,14.0,1,18.7,420,No,0
+C318,Male,No,Month-to-Month,UPI,Fiber,7.0,6,22.5,633,No,0
+C813,Female,No,Month-to-Month,UPI,No Internet,20.0,4,22.0,402,Yes,1
+C876,Male,No,Month-to-Month,Cash,DSL,72.0,1,34.5,586,No,0
+C328,Female,No,Month-to-Month,Credit Card,Fiber,13.0,0,13.4,566,Yes,1
+C664,Male,No,Two Year,Cash,DSL,35.78341013824885,3,16.6,411,No,0
+C615,Male,No,One Year,Cash,DSL,19.0,6,16.8,464,No,0
+C863,Male,No,One Year,UPI,DSL,30.0,0,16.3,455,No,0
+C796,Male,Yes,Month-to-Month,Credit Card,DSL,34.0,1,18.1,478,Yes,1
+C485,Male,No,Month-to-Month,Cash,No Internet,38.0,2,25.0,469,No,0
+C406,Female,Yes,Two Year,Credit Card,No Internet,9.0,4,15.8,369,No,0
+C547,Female,No,Month-to-Month,Bank Transfer,DSL,22.0,4,17.8,433,Yes,1
+C048,Male,Yes,Month-to-Month,Cash,No Internet,35.78341013824885,5,24.0,459,Yes,1
+C158,Male,No,Month-to-Month,Cash,Fiber,66.0,7,30.3,664,No,0
+C712,Female,Yes,Month-to-Month,Cash,Fiber,36.0,3,31.7,701,No,0
+C527,Female,No,Two Year,Bank Transfer,Fiber,69.0,6,22.3,639,No,0
+C505,Male,No,Month-to-Month,Cash,DSL,13.0,3,16.1,464,No,0
+C235,Male,No,Two Year,Credit Card,Fiber,14.0,1,22.2,652,No,0
+C759,Female,No,Month-to-Month,Bank Transfer,DSL,46.0,5,21.7,507,Yes,1
+C711,Male,No,Month-to-Month,Cash,Fiber,4.0,4,12.3,554,Yes,1
+C783,Male,No,One Year,UPI,DSL,20.0,4,27.5,494,No,0
+C668,Female,No,Month-to-Month,Bank Transfer,Fiber,11.0,4,16.9,550,Yes,1
+C383,Female,No,One Year,Bank Transfer,Fiber,37.0,5,13.3,516,No,0
+C219,Male,No,Month-to-Month,Bank Transfer,No Internet,23.0,1,24.1,479,No,0
+C768,Male,No,One Year,Cash,DSL,8.0,6,13.5,418,No,0
+C717,Male,Yes,Two Year,UPI,DSL,47.0,5,20.7,478,No,0
+C196,Male,No,One Year,Credit Card,Fiber,35.78341013824885,1,16.1,568,No,0
+C091,Female,No,Month-to-Month,Cash,Fiber,49.0,2,20.4,633,No,0
+C163,Male,No,Month-to-Month,Cash,No Internet,2.0,4,17.9,432,Yes,1
+C247,Male,Yes,One Year,Credit Card,Fiber,12.0,2,32.2,696,No,0
+C526,Male,No,Month-to-Month,Cash,DSL,11.0,3,16.3,406,No,0
+C476,Male,No,Month-to-Month,Credit Card,Fiber,25.0,6,27.9,670,Yes,1
+C055,Female,No,Month-to-Month,Credit Card,Fiber,64.0,3,20.9,611,No,0
+C609,Female,Yes,Two Year,Cash,DSL,19.0,2,13.2,438,No,0
+C458,Male,No,One Year,Cash,Fiber,11.0,0,23.2,660,No,0
+C653,Male,No,Month-to-Month,Credit Card,No Internet,30.0,5,21.8,446,Yes,1
+C017,Male,Yes,Month-to-Month,UPI,Fiber,52.0,4,10.8,496,Yes,1
+C735,Male,No,Month-to-Month,Credit Card,DSL,71.0,6,11.1,355,No,0
+C128,Male,No,Two Year,Unknown,DSL,38.0,2,25.8,488,No,0
+C157,Female,No,Month-to-Month,Unknown,Fiber,12.0,7,23.5,664,Yes,1
+C110,Male,No,One Year,Credit Card,Fiber,25.0,1,18.7,603,No,0
+C044,Male,No,One Year,Bank Transfer,Fiber,32.0,5,21.6,653,No,0
+C423,Female,No,Month-to-Month,UPI,No Internet,61.0,4,27.3,457,Yes,1
+C765,Female,Yes,One Year,Cash,Fiber,20.0,5,25.6,650,No,0
+C522,Female,No,Month-to-Month,Credit Card,Fiber,2.0,1,19.5,637,No,0
+C588,Female,No,Month-to-Month,UPI,DSL,21.0,4,26.3,485,Yes,1
+C648,Female,No,Two Year,Credit Card,Fiber,22.0,1,20.2,629,No,0
+C464,Male,No,Month-to-Month,Credit Card,No Internet,24.0,4,31.8,493,Yes,1
+C807,Female,Yes,One Year,Credit Card,DSL,25.0,7,21.9,495,Yes,1
+C298,Male,Yes,Month-to-Month,Credit Card,No Internet,34.0,3,16.2,374,No,0
+C487,Male,No,One Year,Cash,Fiber,35.78341013824885,2,15.5,574,No,0
+C801,Male,No,Month-to-Month,Bank Transfer,DSL,30.0,5,19.9,441,Yes,1
+C306,Male,Yes,Two Year,Credit Card,No Internet,57.0,3,22.9,437,Yes,1
+C594,Male,No,One Year,UPI,DSL,35.0,4,25.7,470,No,0
+C654,Female,No,One Year,Bank Transfer,No Internet,50.0,3,30.7,525,No,0
+C772,Male,No,One Year,Credit Card,DSL,22.0,2,16.1,432,No,0
+C612,Female,No,One Year,UPI,DSL,33.0,0,27.6,531,Yes,1
+C146,Male,No,One Year,Bank Transfer,Fiber,10.0,6,30.1,724,No,0
+C843,Female,Yes,Month-to-Month,Bank Transfer,Fiber,35.0,5,21.6,612,Yes,1
+C810,Male,No,One Year,Cash,No Internet,64.0,6,18.6,411,No,0
+C199,Female,No,Month-to-Month,Credit Card,No Internet,13.0,5,14.9,390,Yes,1
+C736,Male,No,Two Year,UPI,Fiber,20.0,4,25.4,635,No,0
+C568,Male,Yes,Month-to-Month,Cash,No Internet,67.0,4,22.0,391,Yes,1
+C290,Female,No,One Year,Cash,No Internet,72.0,4,21.8,460,No,0
+C316,Male,No,One Year,Cash,Fiber,64.0,6,21.9,628,No,0
+C834,Male,No,Two Year,UPI,DSL,27.0,7,22.3,480,Yes,1
+C525,Female,No,Month-to-Month,Bank Transfer,Fiber,40.0,6,19.1,603,No,0
+C596,Male,No,Two Year,Cash,No Internet,56.0,6,26.8,435,No,0
+C469,Male,No,One Year,Bank Transfer,No Internet,66.0,4,23.7,431,No,0
+C099,Female,No,Month-to-Month,Cash,Fiber,20.0,4,13.5,559,No,0
+C227,Male,Yes,Month-to-Month,Credit Card,Fiber,66.0,1,16.4,559,No,0
+C451,Female,No,Month-to-Month,Bank Transfer,DSL,21.0,4,17.0,445,No,0
+C382,Female,Yes,Two Year,Cash,DSL,35.78341013824885,4,24.9,496,No,0
+C731,Male,Yes,One Year,UPI,DSL,45.0,7,17.5,419,No,0
+C462,Female,No,Month-to-Month,UPI,No Internet,50.0,7,24.9,449,Yes,1
+C822,Female,No,One Year,Cash,DSL,25.0,7,19.7,490,No,0
+C278,Male,No,Month-to-Month,Bank Transfer,Fiber,51.0,6,12.3,532,Yes,1
+C322,Male,No,Two Year,Cash,DSL,1.0,4,7.5,323,No,0
+C750,Male,No,Month-to-Month,UPI,No Internet,26.0,6,26.2,449,No,0
+C484,Female,No,Month-to-Month,Cash,DSL,13.0,0,5.2,327,No,0
+C443,Male,Yes,Month-to-Month,Cash,Fiber,30.0,0,23.4,658,No,0
+C504,Male,No,Month-to-Month,Unknown,Fiber,11.0,5,18.6,624,Yes,1
+C591,Female,No,Two Year,UPI,DSL,25.0,6,14.8,393,No,0
+C693,Male,No,One Year,Credit Card,Fiber,8.0,2,19.4,615,No,0
+C578,Male,No,Month-to-Month,Cash,Fiber,11.0,5,16.2,576,Yes,1
+C826,Male,No,Month-to-Month,Bank Transfer,No Internet,23.0,7,16.4,378,Yes,1
+C593,Male,No,Month-to-Month,Cash,No Internet,35.78341013824885,5,19.4,383,No,0
+C579,Male,No,Month-to-Month,Bank Transfer,Fiber,35.78341013824885,7,31.1,676,No,0
+C189,Female,No,Month-to-Month,Cash,Fiber,70.0,0,19.2,619,No,0
+C727,Male,No,Month-to-Month,Bank Transfer,Fiber,28.0,0,26.2,625,No,0
+C491,Male,No,Two Year,Credit Card,No Internet,72.0,3,16.6,381,No,0
+C817,Male,Yes,Month-to-Month,Cash,No Internet,69.0,6,15.7,341,No,0
+C123,Female,No,One Year,Credit Card,Fiber,45.0,1,30.1,663,No,0
+C010,Male,No,Month-to-Month,Credit Card,DSL,2.0,5,10.0,363,Yes,1
+C645,Female,No,One Year,Credit Card,Fiber,67.0,3,26.2,689,No,0
+C165,Male,No,Month-to-Month,Unknown,No Internet,60.0,2,11.9,318,No,0
+C102,Female,No,Month-to-Month,UPI,Fiber,32.0,3,12.3,518,No,0
+C740,Male,No,One Year,Credit Card,Fiber,60.0,3,19.1,624,No,0
+C352,Female,No,One Year,Bank Transfer,DSL,18.0,3,24.6,465,No,0
+C374,Male,No,Month-to-Month,Bank Transfer,Fiber,27.0,0,26.6,657,No,0
+C770,Male,No,Two Year,Credit Card,Fiber,16.0,3,18.2,559,No,0
+C629,Female,No,Month-to-Month,UPI,DSL,27.0,7,27.0,533,Yes,1
+C240,Male,No,One Year,Bank Transfer,Fiber,72.0,6,24.7,639,No,0
+C846,Female,No,One Year,Credit Card,Fiber,49.0,6,14.7,602,No,0
+C077,Female,No,Month-to-Month,Cash,Fiber,26.0,2,21.8,632,No,0
+C224,Female,Yes,Month-to-Month,UPI,DSL,63.0,4,15.2,453,No,0
+C519,Female,No,Month-to-Month,Cash,DSL,64.0,1,22.2,515,No,0
+C581,Male,Yes,Month-to-Month,Credit Card,Fiber,50.0,0,15.5,541,No,0
+C461,Male,No,Month-to-Month,Credit Card,Fiber,56.0,3,13.0,525,No,0
+C312,Male,No,Two Year,UPI,DSL,43.0,6,14.8,400,No,0
+C019,Female,No,Month-to-Month,Cash,No Internet,31.0,1,15.6,372,Yes,1
+C192,Male,No,Month-to-Month,UPI,DSL,13.0,3,14.7,383,Yes,1
+C414,Female,No,Two Year,Credit Card,Fiber,50.0,3,6.5,473,No,0
+C601,Female,No,Month-to-Month,Credit Card,Fiber,32.0,3,26.5,636,No,0
+C696,Female,No,One Year,Bank Transfer,DSL,67.0,4,25.5,487,No,0
+C281,Male,Yes,Month-to-Month,Credit Card,DSL,57.0,3,20.4,433,No,0
+C500,Male,No,Month-to-Month,UPI,Fiber,35.0,3,16.4,583,No,0
+C329,Male,No,Month-to-Month,Bank Transfer,Fiber,43.0,1,20.7,598,No,0
+C001,Female,No,One Year,Cash,Fiber,15.0,7,23.8,668,Yes,1
+C600,Female,No,One Year,Unknown,Fiber,47.0,2,21.7,656,No,0
+C340,Male,No,Month-to-Month,Credit Card,Fiber,53.0,5,20.4,602,Yes,1
+C183,Female,No,Month-to-Month,Credit Card,Fiber,31.0,5,11.4,568,Yes,1
+C097,Male,Yes,One Year,Bank Transfer,DSL,44.0,1,25.3,508,No,0
+C056,Female,No,One Year,Bank Transfer,Fiber,70.0,2,21.2,593,Yes,1
+C351,Male,Yes,One Year,Bank Transfer,DSL,69.0,1,30.3,505,No,0
+C040,Female,No,Month-to-Month,Bank Transfer,No Internet,2.0,5,11.3,309,Yes,1
+C523,Female,No,Month-to-Month,Cash,Fiber,7.0,1,25.3,661,No,0
+C811,Male,No,One Year,Credit Card,Fiber,51.0,5,24.2,656,Yes,1
+C823,Female,No,Month-to-Month,Unknown,DSL,35.78341013824885,4,8.7,344,Yes,1
+C305,Female,No,One Year,UPI,Fiber,44.0,4,21.1,653,No,0
+C216,Male,No,Two Year,UPI,No Internet,37.0,5,7.7,312,No,0
+C299,Male,No,Two Year,UPI,No Internet,24.0,0,19.1,440,No,0
+C372,Male,No,Two Year,UPI,Fiber,37.0,0,24.4,674,No,0
+C539,Female,No,Month-to-Month,Cash,Fiber,35.0,2,3.5,511,No,0
+C681,Male,No,One Year,Cash,Fiber,7.0,7,10.5,536,Yes,1
+C238,Male,Yes,Month-to-Month,Bank Transfer,DSL,58.0,2,11.4,351,No,0
+C377,Male,No,Month-to-Month,UPI,DSL,16.0,6,23.7,458,Yes,1
+C089,Male,No,Month-to-Month,Unknown,Fiber,36.0,2,16.6,614,No,0
+C642,Male,No,Month-to-Month,Cash,DSL,28.0,2,16.8,446,No,0
+C530,Male,No,Month-to-Month,Bank Transfer,Fiber,46.0,3,18.7,635,No,0
+C871,Male,Yes,Two Year,Credit Card,DSL,47.0,0,17.3,472,No,0
+C269,Male,No,One Year,Credit Card,Fiber,52.0,6,22.9,606,No,0
+C039,Female,No,Two Year,UPI,Fiber,62.0,0,21.4,650,No,0
+C153,Female,Yes,Month-to-Month,Credit Card,No Internet,55.0,7,17.0,359,No,0
+C080,Male,No,One Year,UPI,DSL,63.0,3,26.3,547,No,0
+C430,Male,No,One Year,Bank Transfer,Fiber,61.0,2,14.1,543,No,0
+C242,Female,No,Month-to-Month,Bank Transfer,Fiber,40.0,1,13.6,580,No,0
+C831,Female,No,Month-to-Month,Credit Card,No Internet,5.0,3,22.6,433,No,0
+C346,Male,No,Two Year,UPI,Fiber,12.0,2,25.1,661,Yes,1
+C175,Female,No,Month-to-Month,Credit Card,DSL,60.0,6,19.3,459,No,0
+C773,Male,No,Month-to-Month,Cash,DSL,17.0,5,23.9,475,Yes,1
+C507,Female,Yes,Month-to-Month,Credit Card,No Internet,50.0,0,19.7,411,No,0
+C672,Male,Yes,One Year,Bank Transfer,DSL,3.0,3,16.9,453,No,0
+C025,Male,Yes,One Year,UPI,No Internet,63.0,4,30.6,509,No,0
+C162,Female,No,Month-to-Month,Credit Card,DSL,39.0,3,18.4,480,Yes,1
+C120,Female,No,Month-to-Month,UPI,Fiber,28.0,7,19.3,578,Yes,1
+C059,Male,No,One Year,Cash,No Internet,30.0,6,9.5,355,No,0
+C263,Female,No,One Year,Bank Transfer,Fiber,40.0,1,29.1,663,No,0
+C571,Female,No,Month-to-Month,Cash,DSL,45.0,0,23.1,466,No,0
+C169,Female,No,Month-to-Month,Credit Card,DSL,62.0,0,28.2,509,No,0
+C082,Female,Yes,Two Year,Cash,Fiber,41.0,3,18.8,608,No,0
+C620,Female,No,One Year,Bank Transfer,DSL,11.0,1,31.9,591,No,0
+C719,Female,No,Month-to-Month,UPI,DSL,67.0,7,19.0,480,No,0
+C806,Female,No,One Year,Bank Transfer,Fiber,52.0,4,24.9,638,No,0
+C682,Female,No,Month-to-Month,UPI,No Internet,23.0,6,22.6,445,Yes,1
+C690,Male,No,One Year,UPI,No Internet,48.0,5,18.9,377,No,0
+C704,Female,No,One Year,UPI,Fiber,66.0,5,21.4,582,No,0
+C084,Male,No,One Year,UPI,DSL,72.0,5,15.6,442,No,0
+C093,Male,No,One Year,Bank Transfer,DSL,38.0,4,28.4,502,No,0
+C302,Male,No,Month-to-Month,UPI,Fiber,39.0,5,26.0,627,Yes,1
+C020,Female,No,Month-to-Month,Cash,No Internet,45.0,2,30.8,466,No,0
+C559,Male,No,One Year,Bank Transfer,DSL,35.78341013824885,3,8.0,364,No,0
+C186,Male,No,One Year,Credit Card,Fiber,31.0,6,20.6,649,No,0
+C228,Male,No,Month-to-Month,Cash,DSL,46.0,5,20.1,499,Yes,1
+C210,Male,No,One Year,Bank Transfer,Fiber,45.0,3,26.6,694,No,0
+C334,Male,Yes,Month-to-Month,UPI,Fiber,23.0,6,17.0,563,Yes,1
+C608,Female,No,Month-to-Month,UPI,No Internet,33.0,7,14.7,397,Yes,1
+C528,Male,No,Month-to-Month,UPI,DSL,9.0,5,26.1,514,No,0
+C232,Male,No,Month-to-Month,Credit Card,DSL,53.0,7,17.1,424,Yes,1
+C509,Female,No,Month-to-Month,Cash,Fiber,8.0,0,37.0,714,No,0
+C429,Female,No,Two Year,UPI,DSL,34.0,2,22.4,511,No,0
+C315,Male,Yes,One Year,Bank Transfer,No Internet,38.0,1,30.5,507,No,0
+C618,Female,No,Month-to-Month,Bank Transfer,DSL,14.0,6,25.7,477,Yes,1
+C552,Female,No,One Year,UPI,No Internet,53.0,4,31.2,532,No,0
+C239,Female,No,Month-to-Month,Credit Card,DSL,63.0,5,21.9,512,Yes,1
+C138,Male,No,One Year,Cash,Fiber,69.0,2,15.8,562,No,0
+C026,Male,Yes,Two Year,Credit Card,No Internet,33.0,2,24.5,444,No,0
+C803,Male,No,Month-to-Month,Credit Card,DSL,16.0,2,19.3,443,No,0
+C341,Female,No,Two Year,Credit Card,Fiber,21.0,6,27.1,647,No,0
+C062,Male,No,Month-to-Month,Credit Card,Fiber,35.78341013824885,2,14.9,574,No,0
+C308,Male,No,Month-to-Month,UPI,Fiber,69.0,3,28.1,701,Yes,1
+C159,Female,No,One Year,Credit Card,No Internet,6.0,6,26.2,449,No,0
+C524,Female,No,Two Year,Bank Transfer,Fiber,10.0,7,23.6,642,No,0
+C472,Male,No,Month-to-Month,Cash,Fiber,17.0,4,25.7,639,No,0
+C018,Male,No,One Year,Credit Card,Fiber,20.0,2,11.2,578,No,0
+C068,Female,No,One Year,UPI,DSL,20.0,3,19.3,485,No,0
+C866,Male,No,One Year,Credit Card,DSL,2.0,1,11.7,388,No,0
+C669,Male,No,One Year,Unknown,Fiber,8.0,1,18.6,568,No,0
+C113,Female,No,Month-to-Month,Cash,Fiber,32.0,3,8.8,547,No,0
+C753,Male,No,Two Year,Cash,Fiber,23.0,3,18.5,565,Yes,1
+C619,Female,No,Month-to-Month,Cash,Fiber,54.0,4,19.6,612,No,0
+C517,Female,No,Month-to-Month,Cash,No Internet,28.0,0,16.0,392,Yes,1
+C837,Male,No,One Year,Unknown,No Internet,59.0,1,16.7,409,No,0
+C103,Male,No,Month-to-Month,UPI,No Internet,42.0,5,20.9,456,No,0
+C416,Male,Yes,One Year,Credit Card,Fiber,24.0,5,17.1,622,No,0
+C751,Female,No,Month-to-Month,Cash,No Internet,43.0,0,14.9,372,No,0
+C474,Male,No,Month-to-Month,UPI,Fiber,36.0,3,22.4,608,Yes,1
+C755,Male,No,One Year,Credit Card,DSL,37.0,7,19.2,487,No,0
+C767,Male,No,One Year,Bank Transfer,DSL,50.0,5,23.8,525,No,0
+C292,Female,Yes,Month-to-Month,Bank Transfer,No Internet,42.0,0,17.5,375,No,0
+C264,Female,No,One Year,Bank Transfer,No Internet,51.0,3,16.7,375,No,0
+C252,Female,No,Month-to-Month,UPI,Fiber,5.0,5,25.4,613,No,0
+C606,Female,No,Month-to-Month,Bank Transfer,No Internet,49.0,5,22.1,422,Yes,1
+C804,Female,Yes,One Year,Cash,Fiber,39.0,5,11.8,523,No,0
+C002,Female,No,One Year,Bank Transfer,DSL,53.0,4,7.4,391,Yes,1
+C550,Male,No,Month-to-Month,Cash,DSL,12.0,7,19.9,487,Yes,1
+C376,Male,No,Month-to-Month,Credit Card,Fiber,62.0,2,16.2,578,No,0
+C848,Female,No,Month-to-Month,UPI,No Internet,19.0,4,29.2,515,No,0
+C739,Female,Yes,Month-to-Month,Bank Transfer,DSL,70.0,3,13.6,414,No,0
+C368,Male,No,One Year,Cash,Fiber,1.0,3,15.6,603,No,0
+C403,Male,No,Month-to-Month,UPI,Fiber,58.0,4,21.8,651,Yes,1
+C732,Male,Yes,Two Year,Bank Transfer,Fiber,29.0,4,23.2,649,No,0
+C003,Female,No,Month-to-Month,Credit Card,No Internet,43.0,4,18.6,416,Yes,1
+C096,Female,No,One Year,Credit Card,Fiber,31.0,1,28.6,645,No,0
+C536,Female,No,Month-to-Month,Bank Transfer,DSL,33.0,0,22.9,489,No,0
+C497,Male,Yes,One Year,Cash,DSL,22.0,1,20.1,482,No,0
+C747,Male,Yes,Month-to-Month,UPI,No Internet,38.0,3,17.2,381,No,0
+C805,Female,No,Month-to-Month,UPI,Fiber,36.0,3,25.0,677,No,0
+C285,Female,No,Two Year,Unknown,Fiber,16.0,3,23.5,648,No,0
+C212,Female,No,Month-to-Month,UPI,No Internet,6.0,0,18.9,363,No,0
+C411,Female,No,Month-to-Month,Credit Card,DSL,11.0,1,26.4,548,No,0
+C646,Female,No,One Year,UPI,Fiber,46.0,7,11.5,520,No,0
+C174,Male,No,Month-to-Month,UPI,Fiber,52.0,6,18.7,614,Yes,1
+C288,Female,No,One Year,UPI,Fiber,25.0,5,21.5,628,No,0
+C689,Male,No,One Year,Credit Card,No Internet,54.0,4,16.8,361,Yes,1
+C143,Male,No,Month-to-Month,UPI,Fiber,27.0,2,27.8,637,No,0
+C413,Female,No,Two Year,UPI,Fiber,19.0,1,10.8,546,No,0
+C193,Female,No,Two Year,Unknown,DSL,32.0,1,17.8,449,No,0
+C402,Female,Yes,One Year,UPI,No Internet,44.0,2,18.0,410,No,0
+C230,Male,No,One Year,Cash,Fiber,62.0,6,25.2,682,No,0
+C761,Female,No,One Year,UPI,DSL,23.0,0,20.9,498,No,0
+C218,Male,No,Month-to-Month,Credit Card,DSL,24.0,5,16.8,444,No,0
+C598,Male,No,Month-to-Month,Bank Transfer,DSL,62.0,5,27.7,548,Yes,1
+C155,Male,No,One Year,Credit Card,No Internet,7.0,7,13.3,325,No,0
+C431,Male,Yes,Month-to-Month,Bank Transfer,Fiber,25.0,6,23.9,656,Yes,1
+C404,Male,No,One Year,Cash,DSL,1.0,7,13.3,430,No,0
+C182,Male,No,Month-to-Month,Credit Card,DSL,69.0,1,29.9,510,No,0
+C336,Male,Yes,Month-to-Month,UPI,No Internet,31.0,3,7.6,336,No,0
+C075,Female,Yes,Two Year,UPI,No Internet,40.0,1,24.0,409,No,0
+C415,Male,No,Two Year,UPI,No Internet,12.0,4,13.6,358,No,0
+C436,Female,No,Month-to-Month,UPI,DSL,10.0,2,22.9,509,No,0
+C626,Female,No,Two Year,Cash,No Internet,33.0,1,25.5,491,No,0
+C641,Male,Yes,One Year,Credit Card,Fiber,60.0,2,31.0,673,No,0
+C234,Female,No,Month-to-Month,Credit Card,No Internet,13.0,1,19.7,399,No,0
+C021,Male,No,One Year,Cash,Fiber,27.0,0,31.6,666,No,0
+C777,Female,No,Month-to-Month,UPI,Fiber,37.0,7,19.1,603,Yes,1
+C849,Female,Yes,Two Year,Credit Card,DSL,32.0,0,11.2,372,No,0
+C610,Female,No,Month-to-Month,UPI,Fiber,70.0,6,3.8,464,Yes,1
+C590,Male,No,One Year,Bank Transfer,DSL,9.0,6,21.3,452,No,0
+C031,Male,Yes,One Year,Credit Card,No Internet,8.0,0,34.4,522,Yes,1
+C291,Male,No,Month-to-Month,Cash,DSL,62.0,5,26.3,485,No,0
+C253,Female,No,One Year,Bank Transfer,DSL,10.0,6,27.1,530,No,0
+C070,Female,No,Month-to-Month,Bank Transfer,Fiber,18.0,6,10.6,557,Yes,1
+C088,Female,Yes,Month-to-Month,Credit Card,DSL,32.0,0,22.9,512,No,0
+C115,Female,No,Month-to-Month,UPI,DSL,47.0,4,28.6,552,Yes,1
+C549,Male,No,Two Year,Bank Transfer,Fiber,7.0,3,25.0,656,No,0
+C092,Male,Yes,Month-to-Month,UPI,DSL,48.0,2,13.4,384,Yes,1
+C466,Male,No,Month-to-Month,Bank Transfer,DSL,60.0,3,20.9,495,No,0
+C709,Male,No,Month-to-Month,Cash,No Internet,28.0,7,40.0,585,Yes,1
+C168,Female,No,Month-to-Month,Credit Card,No Internet,65.0,4,28.6,443,Yes,1
+C408,Male,No,Month-to-Month,Credit Card,DSL,21.0,0,15.0,448,No,0
+C617,Female,Yes,Two Year,Credit Card,No Internet,71.0,2,32.7,525,No,0
+C321,Male,No,Month-to-Month,Credit Card,Fiber,64.0,6,29.4,700,Yes,1
+C835,Female,Yes,Two Year,Bank Transfer,DSL,69.0,0,17.8,414,No,0
+C586,Female,Yes,One Year,Cash,Fiber,35.0,4,27.4,648,No,0
+C078,Male,Yes,Month-to-Month,Bank Transfer,Fiber,35.78341013824885,0,24.1,667,No,0
+C705,Female,No,Two Year,Credit Card,No Internet,63.0,3,15.9,369,No,0
+C567,Female,Yes,Two Year,UPI,No Internet,8.0,2,36.9,563,No,0
+C532,Female,No,One Year,UPI,No Internet,55.0,1,21.5,439,No,0
+C599,Female,No,One Year,Credit Card,No Internet,37.0,3,17.1,356,No,0
+C691,Female,No,One Year,Cash,DSL,53.0,1,32.4,586,No,0
+C258,Male,No,Two Year,UPI,DSL,43.0,3,21.3,475,No,0
+C256,Female,No,Month-to-Month,Cash,DSL,18.0,0,14.9,380,Yes,1
+C728,Male,No,Month-to-Month,Cash,DSL,36.0,2,14.2,418,No,0
+C829,Female,No,Two Year,Credit Card,DSL,59.0,0,23.7,470,No,0
+C706,Male,Yes,Month-to-Month,Bank Transfer,Fiber,12.0,5,12.4,570,Yes,1
+C498,Male,Yes,Month-to-Month,Credit Card,DSL,37.0,1,26.6,550,No,0
+C131,Male,No,Two Year,Cash,Fiber,37.0,7,6.0,510,No,0
+C101,Female,No,Month-to-Month,Credit Card,DSL,39.0,6,26.1,510,Yes,1
+C172,Female,Yes,Month-to-Month,Cash,Fiber,35.78341013824885,4,20.2,602,Yes,1
+C850,Male,No,Two Year,Bank Transfer,DSL,6.0,2,32.3,592,No,0
+C703,Female,No,Two Year,Bank Transfer,No Internet,66.0,2,28.1,435,No,0
+C794,Female,No,One Year,Credit Card,DSL,63.0,4,17.3,437,No,0
+C454,Female,No,Month-to-Month,Cash,DSL,30.0,7,29.9,555,Yes,1
+C656,Female,Yes,One Year,Credit Card,DSL,17.0,6,25.0,474,No,0
+C789,Male,No,Month-to-Month,Cash,Fiber,35.78341013824885,7,20.2,644,Yes,1
+C201,Female,No,Month-to-Month,Credit Card,DSL,63.0,1,18.1,449,No,0
+C203,Female,Yes,One Year,Cash,No Internet,50.0,4,14.4,353,Yes,1
+C713,Male,No,One Year,Credit Card,Fiber,1.0,0,22.2,662,No,0
+C661,Male,No,Month-to-Month,Cash,DSL,67.0,2,14.6,418,Yes,1
+C456,Female,No,Two Year,Bank Transfer,DSL,71.0,2,33.2,534,No,0
+C634,Male,No,Month-to-Month,UPI,Fiber,21.0,3,15.7,570,No,0
+C137,Male,No,Two Year,UPI,No Internet,70.0,7,24.5,439,No,0
+C521,Male,No,Month-to-Month,Cash,DSL,19.0,1,26.0,512,No,0
+C660,Female,Yes,Month-to-Month,Credit Card,DSL,22.0,1,20.7,456,No,0
+C570,Male,Yes,Month-to-Month,Cash,DSL,51.0,0,7.9,363,No,0
+C379,Female,No,Month-to-Month,UPI,DSL,23.0,4,13.6,422,Yes,1
+C707,Female,No,Month-to-Month,Cash,DSL,29.0,6,21.1,459,Yes,1
+C271,Male,No,Month-to-Month,Credit Card,DSL,59.0,5,11.4,373,No,0
+C607,Female,No,Month-to-Month,Credit Card,Fiber,29.0,6,26.6,623,Yes,1
+C064,Male,No,Month-to-Month,Cash,No Internet,22.0,0,22.2,436,Yes,1
+C394,Male,No,Month-to-Month,Cash,Fiber,31.0,6,24.9,615,Yes,1
+C071,Male,Yes,Month-to-Month,Cash,DSL,51.0,2,25.4,533,No,0
+C535,Male,No,Month-to-Month,Bank Transfer,Fiber,3.0,2,13.9,526,Yes,1
+C272,Female,No,Month-to-Month,Credit Card,No Internet,15.0,2,15.5,334,No,0
+C544,Male,No,Month-to-Month,UPI,DSL,11.0,4,13.9,418,Yes,1
+C161,Male,No,Two Year,Cash,Fiber,66.0,2,18.4,599,No,0
+C793,Male,No,Two Year,Bank Transfer,No Internet,41.0,0,26.9,438,No,0
+C170,Female,No,Month-to-Month,Bank Transfer,No Internet,19.0,2,20.8,441,No,0
+C037,Male,Yes,Two Year,Bank Transfer,DSL,11.0,6,23.3,484,No,0
+C244,Male,No,Month-to-Month,UPI,No Internet,41.0,0,25.7,450,No,0
+C083,Male,No,One Year,Credit Card,Fiber,53.0,4,20.5,581,No,0
+C261,Female,No,Month-to-Month,Credit Card,Fiber,11.0,7,21.2,619,Yes,1
+C373,Female,Yes,One Year,UPI,Fiber,16.0,6,14.4,581,No,0
+C023,Female,Yes,Two Year,UPI,Fiber,24.0,2,18.5,634,No,0
+C338,Male,No,Two Year,Bank Transfer,DSL,67.0,4,12.1,424,No,0
+C309,Male,No,Two Year,Bank Transfer,DSL,38.0,2,20.7,430,No,0
+C752,Female,No,One Year,Credit Card,DSL,31.0,0,14.9,389,No,0
+C508,Male,No,Month-to-Month,Credit Card,No Internet,36.0,6,25.5,489,Yes,1
+C221,Female,Yes,Month-to-Month,Credit Card,No Internet,20.0,7,16.9,366,Yes,1
+C014,Male,No,Month-to-Month,Bank Transfer,Fiber,17.0,0,31.4,684,No,0
+C874,Male,No,Two Year,Credit Card,DSL,38.0,0,30.9,535,No,0
+C673,Female,No,Month-to-Month,Cash,No Internet,33.0,2,23.7,403,No,0
+C585,Male,No,Two Year,Cash,Fiber,56.0,4,31.7,719,No,0
+C512,Female,Yes,Month-to-Month,Credit Card,DSL,44.0,5,22.0,497,Yes,1
+C178,Male,No,One Year,Credit Card,Fiber,7.0,6,13.8,555,No,0
+C277,Female,No,Month-to-Month,Bank Transfer,DSL,70.0,0,10.5,360,No,0
+C548,Female,No,Two Year,UPI,Fiber,68.0,0,32.9,699,No,0
+C720,Female,No,Month-to-Month,UPI,No Internet,11.0,3,33.2,504,No,0
+C477,Female,Yes,Month-to-Month,UPI,No Internet,59.0,2,7.9,313,No,0
+C226,Male,No,Month-to-Month,Cash,Fiber,56.0,6,21.8,656,No,0
+C633,Female,No,Two Year,Credit Card,Fiber,64.0,0,26.7,690,No,0
+C217,Male,Yes,One Year,Bank Transfer,DSL,57.0,5,21.2,487,No,0
+C030,Female,Yes,Two Year,Cash,DSL,43.0,7,19.8,481,No,0
+C701,Female,No,Month-to-Month,Cash,DSL,63.0,3,22.5,473,No,0
+C723,Female,No,Month-to-Month,Cash,Fiber,42.0,3,21.2,611,No,0
+C181,Female,Yes,Month-to-Month,Bank Transfer,DSL,70.0,2,14.2,387,Yes,1
+C746,Male,No,Two Year,Credit Card,Fiber,22.0,2,19.8,578,No,0
+C460,Female,No,Month-to-Month,Bank Transfer,DSL,8.0,1,16.1,444,No,0
+C833,Female,No,Month-to-Month,Bank Transfer,Fiber,46.0,0,13.3,585,No,0
+C678,Female,No,Month-to-Month,Bank Transfer,Fiber,39.0,2,21.6,583,No,0
+C639,Male,No,Month-to-Month,Credit Card,Fiber,5.0,0,20.5,585,No,0
+C475,Female,Yes,Month-to-Month,Bank Transfer,Fiber,26.0,5,31.8,733,Yes,1
+C265,Female,No,Month-to-Month,Cash,Fiber,45.0,7,16.5,555,Yes,1
+C065,Male,No,One Year,Cash,No Internet,57.0,0,16.3,405,No,0
+C839,Male,Yes,One Year,Credit Card,Fiber,4.0,2,14.9,597,No,0
+C215,Female,No,One Year,Cash,Fiber,12.0,5,26.9,704,No,0
+C856,Male,No,One Year,Bank Transfer,DSL,63.0,5,24.8,475,No,0
+C838,Female,No,One Year,UPI,Fiber,30.0,1,36.9,766,No,0
+C176,Male,No,Month-to-Month,Bank Transfer,Fiber,16.0,3,17.3,596,Yes,1
+C399,Male,No,Two Year,Bank Transfer,Fiber,38.0,7,10.9,553,No,0
+C173,Female,Yes,Month-to-Month,Credit Card,DSL,22.0,6,10.9,368,Yes,1
+C333,Female,No,One Year,UPI,DSL,31.0,4,26.2,498,No,0
+C033,Female,No,Month-to-Month,Cash,DSL,34.0,2,22.4,507,No,0
+C032,Female,No,Month-to-Month,UPI,DSL,64.0,6,17.0,460,Yes,1
+C745,Male,Yes,Month-to-Month,Credit Card,Fiber,11.0,7,24.5,653,Yes,1
+C236,Male,No,Two Year,UPI,No Internet,42.0,1,16.3,403,No,0
+C375,Male,Yes,Month-to-Month,Bank Transfer,Fiber,47.0,1,21.8,625,No,0
+C398,Male,No,One Year,Cash,DSL,50.0,1,27.2,525,No,0
+C409,Female,No,One Year,Credit Card,Fiber,39.0,7,33.1,729,No,0
+C700,Female,No,Month-to-Month,Unknown,DSL,55.0,1,23.2,453,No,0
+C686,Female,No,Two Year,Credit Card,DSL,47.0,4,15.7,412,No,0
+C419,Female,No,Two Year,Cash,Fiber,29.0,2,18.6,618,No,0
+C390,Female,Yes,Two Year,Bank Transfer,No Internet,20.0,7,25.3,417,No,0
+C872,Male,Yes,Month-to-Month,Cash,Fiber,62.0,1,19.9,645,No,0
+C816,Female,No,Month-to-Month,UPI,DSL,6.0,7,21.4,467,No,0
+C551,Male,No,Two Year,Unknown,DSL,70.0,3,16.9,427,No,0
+C266,Male,No,One Year,Unknown,No Internet,57.0,7,28.5,440,No,0
+C864,Female,No,Month-to-Month,Cash,Fiber,27.0,7,37.7,734,Yes,1
+C015,Female,Yes,Two Year,Bank Transfer,Fiber,5.0,3,40.0,735,Yes,1
+C095,Female,No,Month-to-Month,Bank Transfer,DSL,8.0,6,2.9,325,Yes,1
+C529,Male,Yes,One Year,UPI,Fiber,45.0,7,16.3,588,No,0
+C392,Female,No,Month-to-Month,UPI,Fiber,48.0,4,20.1,575,Yes,1
+C730,Female,No,Month-to-Month,Cash,Fiber,50.0,2,21.2,622,No,0
+C802,Female,No,Two Year,UPI,DSL,32.0,5,18.6,443,No,0
+C079,Male,Yes,Month-to-Month,Credit Card,DSL,8.0,4,16.5,466,Yes,1
+C604,Female,No,One Year,Bank Transfer,Fiber,71.0,1,10.8,500,No,0
+C388,Female,No,Two Year,UPI,No Internet,40.0,1,15.9,338,No,0
+C184,Female,Yes,Month-to-Month,Bank Transfer,Fiber,17.0,7,21.0,580,Yes,1
+C450,Male,No,Month-to-Month,Unknown,No Internet,38.0,2,22.4,454,No,0
+C381,Male,No,Month-to-Month,Bank Transfer,Fiber,16.0,1,12.5,572,No,0
+C836,Female,No,Two Year,UPI,Fiber,57.0,7,17.0,555,No,0
+C492,Female,Yes,Month-to-Month,UPI,Fiber,15.0,3,22.3,656,No,0
+C780,Female,No,Month-to-Month,Credit Card,No Internet,55.0,5,24.9,414,Yes,1
+C191,Female,No,One Year,UPI,DSL,58.0,0,14.2,423,No,0
+C622,Female,No,Month-to-Month,UPI,No Internet,23.0,6,20.9,383,Yes,1
+C365,Female,No,One Year,UPI,DSL,31.0,2,21.6,451,No,0
+C136,Female,No,Month-to-Month,Bank Transfer,Fiber,28.0,3,14.1,590,No,0
+C246,Male,No,One Year,Cash,Fiber,11.0,3,16.9,613,No,0
+C275,Male,Yes,Month-to-Month,Credit Card,Fiber,21.0,6,24.5,677,No,0
+C148,Male,Yes,One Year,Bank Transfer,Fiber,9.0,6,35.9,731,No,0
+C106,Male,No,One Year,Credit Card,DSL,27.0,4,16.5,444,No,0
+C295,Male,No,Two Year,UPI,No Internet,28.0,5,8.7,296,No,0
+C325,Female,No,One Year,Credit Card,Fiber,63.0,4,26.2,649,Yes,1
+C771,Female,No,Two Year,Bank Transfer,DSL,22.0,3,28.3,505,No,0
+C800,Female,No,Month-to-Month,Bank Transfer,Fiber,62.0,6,23.9,674,No,0
+C540,Male,Yes,Month-to-Month,Cash,No Internet,20.0,7,14.6,401,Yes,1
+C692,Female,No,Month-to-Month,Bank Transfer,Fiber,39.0,3,22.5,665,No,0
+C677,Male,No,One Year,UPI,Fiber,31.0,3,12.1,509,No,0
+C111,Female,No,Month-to-Month,Bank Transfer,Fiber,61.0,2,23.2,615,No,0
+C769,Male,No,One Year,Credit Card,No Internet,43.0,1,26.2,474,No,0
+C827,Male,No,Month-to-Month,Cash,No Internet,5.0,3,20.0,409,No,0
+C006,Female,No,Month-to-Month,UPI,DSL,10.0,2,20.8,467,No,0
+C145,Female,No,One Year,UPI,Fiber,6.0,0,20.5,626,No,0
+C104,Female,No,One Year,Bank Transfer,DSL,29.0,6,19.3,451,No,0
+C211,Male,Yes,Month-to-Month,Bank Transfer,DSL,30.0,4,22.5,483,Yes,1
+C447,Male,Yes,Two Year,Credit Card,DSL,52.0,3,11.6,374,No,0
+C042,Male,No,One Year,Bank Transfer,DSL,63.0,4,25.8,478,No,0
+C363,Female,No,Month-to-Month,Bank Transfer,DSL,28.0,0,27.8,540,No,0
+C650,Female,Yes,One Year,Cash,No Internet,55.0,4,18.1,422,No,0
+C378,Female,No,One Year,Cash,Fiber,51.0,2,12.4,532,No,0
+C255,Female,No,Month-to-Month,Bank Transfer,DSL,66.0,7,25.8,502,Yes,1
+C147,Female,No,One Year,Bank Transfer,Fiber,62.0,1,26.6,657,No,0
+C638,Male,No,Month-to-Month,Bank Transfer,No Internet,4.0,5,26.2,439,Yes,1
+C087,Male,No,One Year,UPI,DSL,20.0,5,20.4,447,No,0
+C543,Female,No,Month-to-Month,Bank Transfer,Fiber,11.0,4,30.8,714,Yes,1
+C432,Female,Yes,Month-to-Month,Bank Transfer,Fiber,54.0,7,19.3,564,No,0
+C066,Female,Yes,One Year,UPI,Fiber,60.0,0,16.6,581,No,0
+C716,Male,No,Two Year,UPI,DSL,14.0,1,18.4,464,No,0
+C206,Female,No,Month-to-Month,Cash,Fiber,13.0,1,27.1,703,No,0
+C045,Male,No,One Year,Cash,DSL,62.0,4,24.8,476,No,0
+C028,Female,No,Month-to-Month,Cash,DSL,8.0,4,26.8,536,Yes,1
+C081,Male,Yes,Month-to-Month,Credit Card,Fiber,31.0,3,29.2,646,No,0
+C438,Male,No,Two Year,Bank Transfer,Fiber,57.0,6,20.3,624,No,0
+C114,Female,No,Month-to-Month,Credit Card,No Internet,50.0,3,22.0,412,Yes,1
+C205,Male,No,One Year,UPI,Fiber,24.0,1,18.0,616,No,0
+C520,Male,No,One Year,Bank Transfer,Fiber,48.0,4,7.9,514,No,0
+C721,Male,No,One Year,UPI,No Internet,56.0,4,17.5,364,No,0
+C671,Male,No,Month-to-Month,Credit Card,DSL,67.0,0,23.0,459,No,0
+C625,Female,No,Month-to-Month,UPI,Fiber,25.0,5,24.5,618,Yes,1
+C412,Male,No,One Year,UPI,No Internet,21.0,7,20.5,440,No,0
+C744,Female,No,Month-to-Month,Cash,DSL,41.0,5,11.5,355,Yes,1
+C741,Female,No,One Year,Cash,DSL,19.0,3,21.8,445,No,0
+C009,Male,No,Month-to-Month,Cash,Fiber,36.0,2,24.9,656,No,0
+C074,Male,No,Month-to-Month,Cash,Fiber,29.0,0,22.1,623,No,0
+C401,Male,No,Month-to-Month,Cash,DSL,11.0,2,21.1,483,No,0
+C119,Female,Yes,Two Year,Cash,DSL,54.0,3,27.3,510,No,0
+C702,Female,No,Month-to-Month,UPI,DSL,30.0,7,13.1,365,Yes,1
+C207,Female,No,Two Year,Cash,Fiber,22.0,0,21.4,610,No,0
+C868,Female,No,One Year,Bank Transfer,DSL,2.0,0,24.7,472,No,0
